@@ -1,0 +1,43 @@
+name: Atualizar tabela da Premier League
+
+on:
+  schedule:
+    # A cada hora, no minuto 17 (horário UTC). Evita o minuto 0, quando o GitHub atrasa mais.
+    - cron: "17 * * * *"
+  workflow_dispatch: # botão "Run workflow" na aba Actions, para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tabela-pl
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Buscar a classificação
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+        run: python scripts/atualizar_tabela_pl.py
+
+      - name: Salvar no repositório (só se mudou)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pl-tabela.json
+          if git diff --staged --quiet; then
+            echo "Nada mudou."
+          else
+            git commit -m "Tabela da Premier League atualizada"
+            git pull --rebase
+            git push
+          fi

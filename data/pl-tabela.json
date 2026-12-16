@@ -1,0 +1,168 @@
+{
+ "temporada": "2026/27",
+ "rodada": 15,
+ "final": false,
+ "times": [
+  {
+   "cod": "ARS",
+   "pos": 1,
+   "pts": 34,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "MCI",
+   "pos": 2,
+   "pts": 28,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "BHA",
+   "pos": 3,
+   "pts": 27,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "LIV",
+   "pos": 4,
+   "pts": 26,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "BRE",
+   "pos": 5,
+   "pts": 25,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "HUL",
+   "pos": 6,
+   "pts": 24,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "LEE",
+   "pos": 7,
+   "pts": 24,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "CHE",
+   "pos": 8,
+   "pts": 23,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "AVL",
+   "pos": 9,
+   "pts": 22,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "NEW",
+   "pos": 10,
+   "pts": 22,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "BOU",
+   "pos": 11,
+   "pts": 22,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "TOT",
+   "pos": 12,
+   "pts": 20,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "EVE",
+   "pos": 13,
+   "pts": 18,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "NFO",
+   "pos": 14,
+   "pts": 15,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "COV",
+   "pos": 15,
+   "pts": 15,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "FUL",
+   "pos": 16,
+   "pts": 13,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "SUN",
+   "pos": 17,
+   "pts": 13,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "IPS",
+   "pos": 18,
+   "pts": 12,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "MUN",
+   "pos": 19,
+   "pts": 11,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  },
+  {
+   "cod": "CRY",
+   "pos": 20,
+   "pts": 11,
+   "j": 15,
+   "sg": null,
+   "escudo": ""
+  }
+ ],
+ "atualizado": "2026-12-16T21:00:00Z"
+}
