@@ -44,9 +44,11 @@ def baixar(chave):
     for tentativa in range(1, TENTATIVAS + 1):
         try:
             with urllib.request.urlopen(pedido, timeout=30) as r:
-                restantes = r.headers.get("X-RequestsAvailable")
+                restantes = r.headers.get("X-RequestsAvailable") or r.headers.get("X-Requests-Available-Minute")
                 zera = r.headers.get("X-RequestCounter-Reset")
                 print(f"Resposta 200. Requisições restantes: {restantes}, contador zera em {zera}s.")
+                limites = {k: v for k, v in r.headers.items() if "request" in k.lower()}
+                print(f"Cabeçalhos de limite recebidos: {limites}")
                 return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
             zera = e.headers.get("X-RequestCounter-Reset") if e.headers else None
