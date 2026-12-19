@@ -39,13 +39,21 @@
    "cod": "BRE",
    "pos": 5,
    "pts": 25,
-   "j": 15,
-   "sg": 15,
+   "j": 16,
+   "sg": 12,
    "escudo": "https://crests.football-data.org/402.png"
   },
   {
-   "cod": "HUL",
+   "cod": "NEW",
    "pos": 6,
+   "pts": 25,
+   "j": 16,
+   "sg": 4,
+   "escudo": "https://crests.football-data.org/67.png"
+  },
+  {
+   "cod": "HUL",
+   "pos": 7,
    "pts": 24,
    "j": 15,
    "sg": 7,
@@ -53,7 +61,7 @@
   },
   {
    "cod": "LEE",
-   "pos": 7,
+   "pos": 8,
    "pts": 24,
    "j": 15,
    "sg": 7,
@@ -61,7 +69,7 @@
   },
   {
    "cod": "CHE",
-   "pos": 8,
+   "pos": 9,
    "pts": 23,
    "j": 15,
    "sg": 3,
@@ -69,19 +77,11 @@
   },
   {
    "cod": "AVL",
-   "pos": 9,
+   "pos": 10,
    "pts": 22,
    "j": 15,
    "sg": 4,
    "escudo": "https://crests.football-data.org/58.png"
-  },
-  {
-   "cod": "NEW",
-   "pos": 10,
-   "pts": 22,
-   "j": 15,
-   "sg": 1,
-   "escudo": "https://crests.football-data.org/67.png"
   },
   {
    "cod": "BOU",
@@ -164,5 +164,5 @@
    "escudo": "https://crests.football-data.org/354.png"
   }
  ],
- "atualizado": "2026-12-17T08:07:40Z"
+ "atualizado": "2026-12-19T14:29:51Z"
 }
