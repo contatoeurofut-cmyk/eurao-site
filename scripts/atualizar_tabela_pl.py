@@ -128,7 +128,7 @@ def classificar(jogos):
     return {cod: i + 1 for i, cod in enumerate(ordem)}
 
 
-def historico(resposta_jogos, oficial):
+def historico(resposta_jogos, oficial, jogos_oficiais):
     """Classificação no fim de cada rodada, a partir dos resultados.
 
     Uma rodada conta como encerrada quando, no máximo, 2 dos seus jogos ainda não foram
@@ -153,9 +153,15 @@ def historico(resposta_jogos, oficial):
 
     # Conferência: a classificação refeita com todos os jogos deve bater com a oficial
     atual = classificar([f[1:] for f in feitos])
+    jogos_por_time = {c: 0 for c in CLUBES}
+    for f in feitos:
+        jogos_por_time[f[1]] += 1; jogos_por_time[f[2]] += 1
+    atrasados = [c for c in CLUBES if jogos_por_time[c] != jogos_oficiais[c]]
     diferentes = [c for c in CLUBES if atual[c] != oficial[c]]
-    if diferentes:
-        print(f"Aviso: a tabela refeita difere da oficial em {len(diferentes)} times ({', '.join(sorted(diferentes))}), provavelmente por desempate.")
+    if atrasados:
+        print(f"Conferência adiada: a lista de resultados ainda não tem o último jogo de {', '.join(sorted(atrasados))} (atualiza na próxima hora).")
+    elif diferentes:
+        print(f"Aviso: a tabela refeita difere da oficial em {len(diferentes)} times ({', '.join(sorted(diferentes))}), por critério de desempate.")
     else:
         print("Conferência ok: a tabela refeita com os resultados bate com a oficial.")
 
@@ -196,7 +202,7 @@ def main():
             antigo = None
     oficial = {t["cod"]: t["pos"] for t in novo["times"]}
     if jogos:
-        novo["historico"] = historico(jogos, oficial)
+        novo["historico"] = historico(jogos, oficial, {t["cod"]: t["j"] for t in novo["times"]})
     elif antigo and antigo.get("historico"):
         novo["historico"] = antigo["historico"]
     agora = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
