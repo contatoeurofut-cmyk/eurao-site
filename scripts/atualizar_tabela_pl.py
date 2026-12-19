@@ -7,7 +7,7 @@ A cada execução o arquivo guarda o horário da verificação; "atualizado" só
 (chave inválida, time não reconhecido, resposta estranha), o script para com erro
 e o arquivo antigo continua no ar.
 
-Teste local sem a API:  python scripts/atualizar_tabela_pl.py --arquivo resposta.json
+Teste local sem a API:  python scripts/atualizar_tabela_pl.py --arquivo tabela.json [jogos.json]
 """
 import json
 import os
@@ -18,7 +18,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-URL = "https://api.football-data.org/v4/competitions/PL/standings?season=2026"
+URL_TABELA = "https://api.football-data.org/v4/competitions/PL/standings?season=2026"
+URL_JOGOS = "https://api.football-data.org/v4/competitions/PL/matches?season=2026"
 SAIDA = Path(__file__).resolve().parent.parent / "data" / "pl-tabela.json"
 TENTATIVAS = 3
 ESPERA_MAXIMA = 90  # segundos
@@ -33,14 +34,14 @@ CLUBES = {
 }
 
 
-def baixar(chave):
+def baixar(chave, url):
     """Busca a classificação respeitando o limite de requisições da football-data.org.
 
     A API informa nos cabeçalhos X-RequestsAvailable (quantas requisições ainda restam)
     e X-RequestCounter-Reset (em quantos segundos o contador zera). Se não restar nenhuma,
     ou se a API responder 429, esperamos o tempo indicado antes de tentar de novo.
     """
-    pedido = urllib.request.Request(URL, headers={"X-Auth-Token": chave, "User-Agent": "eurao-site"})
+    pedido = urllib.request.Request(url, headers={"X-Auth-Token": chave, "User-Agent": "eurao-site"})
     for tentativa in range(1, TENTATIVAS + 1):
         try:
             with urllib.request.urlopen(pedido, timeout=30) as r:
@@ -113,14 +114,77 @@ def montar(resposta):
     }
 
 
+def classificar(jogos):
+    """Monta a classificação a partir de uma lista de jogos (casa, fora, gols_casa, gols_fora).
+    Critérios: pontos, saldo de gols, gols marcados (o suficiente para o gráfico)."""
+    t = {cod: {"pts": 0, "sg": 0, "gp": 0} for cod in CLUBES}
+    for casa, fora, gc, gf in jogos:
+        t[casa]["gp"] += gc; t[fora]["gp"] += gf
+        t[casa]["sg"] += gc - gf; t[fora]["sg"] += gf - gc
+        if gc > gf: t[casa]["pts"] += 3
+        elif gf > gc: t[fora]["pts"] += 3
+        else: t[casa]["pts"] += 1; t[fora]["pts"] += 1
+    ordem = sorted(CLUBES, key=lambda c: (-t[c]["pts"], -t[c]["sg"], -t[c]["gp"], c))
+    return {cod: i + 1 for i, cod in enumerate(ordem)}
+
+
+def historico(resposta_jogos, oficial):
+    """Classificação no fim de cada rodada, a partir dos resultados.
+
+    Uma rodada conta como encerrada quando, no máximo, 2 dos seus jogos ainda não foram
+    disputados (adiados). Jogo adiado entra na sua rodada original assim que é disputado.
+    """
+    por_rodada, feitos = {}, []
+    for j in resposta_jogos.get("matches", []):
+        r = j.get("matchday")
+        if not r:
+            continue
+        por_rodada.setdefault(r, [0, 0])
+        por_rodada[r][0] += 1
+        if j.get("status") not in ("FINISHED", "AWARDED"):
+            continue
+        casa = codigo_do_time(j["homeTeam"].get("name", "")) or codigo_do_time(j["homeTeam"].get("shortName", ""))
+        fora = codigo_do_time(j["awayTeam"].get("name", "")) or codigo_do_time(j["awayTeam"].get("shortName", ""))
+        placar = (j.get("score") or {}).get("fullTime") or {}
+        if not casa or not fora or placar.get("home") is None or placar.get("away") is None:
+            continue
+        por_rodada[r][1] += 1
+        feitos.append((r, casa, fora, placar["home"], placar["away"]))
+
+    # Conferência: a classificação refeita com todos os jogos deve bater com a oficial
+    atual = classificar([f[1:] for f in feitos])
+    diferentes = [c for c in CLUBES if atual[c] != oficial[c]]
+    if diferentes:
+        print(f"Aviso: a tabela refeita difere da oficial em {len(diferentes)} times ({', '.join(sorted(diferentes))}), provavelmente por desempate.")
+    else:
+        print("Conferência ok: a tabela refeita com os resultados bate com a oficial.")
+
+    rodadas = []
+    for r in sorted(por_rodada):
+        total, jogados = por_rodada[r]
+        if total < 8 or jogados < total - 2:
+            break
+        pos = classificar([f[1:] for f in feitos if f[0] <= r])
+        rodadas.append({"r": r, "pos": pos})
+    print(f"Histórico: {len(rodadas)} rodadas encerradas ({len(feitos)} jogos disputados).")
+    return rodadas
+
+
 def main():
-    if len(sys.argv) == 3 and sys.argv[1] == "--arquivo":
+    jogos = None
+    if len(sys.argv) >= 3 and sys.argv[1] == "--arquivo":
         resposta = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))
+        if len(sys.argv) == 4:
+            jogos = json.loads(Path(sys.argv[3]).read_text(encoding="utf-8"))
     else:
         chave = os.environ.get("FOOTBALL_DATA_API_KEY", "").strip()
         if not chave:
             sys.exit("Falta o secret FOOTBALL_DATA_API_KEY (Settings > Secrets and variables > Actions).")
-        resposta = baixar(chave)
+        resposta = baixar(chave, URL_TABELA)
+        try:
+            jogos = baixar(chave, URL_JOGOS)
+        except SystemExit as e:
+            print(f"Aviso: não consegui baixar os jogos ({e}). O histórico anterior foi mantido.")
 
     novo = montar(resposta)
 
@@ -130,8 +194,13 @@ def main():
             antigo = json.loads(SAIDA.read_text(encoding="utf-8"))
         except ValueError:
             antigo = None
+    oficial = {t["cod"]: t["pos"] for t in novo["times"]}
+    if jogos:
+        novo["historico"] = historico(jogos, oficial)
+    elif antigo and antigo.get("historico"):
+        novo["historico"] = antigo["historico"]
     agora = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
-    campos = ("rodada", "final", "times")
+    campos = ("rodada", "final", "times", "historico")
     mudou = not (antigo and all(antigo.get(c) == novo[c] for c in campos))
     # "atualizado": quando a classificação mudou pela última vez.
     # "verificado": quando a classificação foi conferida pela última vez (toda hora). É o horário que o site mostra.
