@@ -29,7 +29,7 @@ jobs:
           FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
         run: python scripts/atualizar_tabela_pl.py
 
-      - name: Salvar no repositório (só se mudou)
+      - name: Salvar no repositório
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -37,7 +37,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "Nada mudou."
           else
-            git commit -m "Tabela da Premier League atualizada"
+            git commit -m "Tabela da Premier League verificada"
             git pull --rebase
             git push
           fi

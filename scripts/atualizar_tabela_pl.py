@@ -3,7 +3,7 @@
 Roda no GitHub Actions (workflow "Atualizar tabela da Premier League"), uma vez por hora.
 A chave da API fica no secret FOOTBALL_DATA_API_KEY e nunca é impressa.
 
-O arquivo só é reescrito quando a classificação muda. Se algo der errado
+A cada execução o arquivo guarda o horário da verificação; "atualizado" só muda quando a classificação muda. Se algo der errado
 (chave inválida, time não reconhecido, resposta estranha), o script para com erro
 e o arquivo antigo continua no ar.
 
@@ -130,15 +130,19 @@ def main():
             antigo = json.loads(SAIDA.read_text(encoding="utf-8"))
         except ValueError:
             antigo = None
+    agora = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     campos = ("rodada", "final", "times")
-    if antigo and all(antigo.get(c) == novo[c] for c in campos):
-        print("A classificação não mudou. Nada a salvar.")
-        return
-
-    novo["atualizado"] = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+    mudou = not (antigo and all(antigo.get(c) == novo[c] for c in campos))
+    # "atualizado": quando a classificação mudou pela última vez.
+    # "verificado": quando a classificação foi conferida pela última vez (toda hora). É o horário que o site mostra.
+    novo["atualizado"] = agora if mudou else antigo.get("atualizado", agora)
+    novo["verificado"] = agora
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
     SAIDA.write_text(json.dumps(novo, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     lider = novo["times"][0]["cod"]
+    if not mudou:
+        print("A classificação não mudou. Só o horário da verificação foi salvo.")
+        return
     print(f"Tabela salva: rodada {novo['rodada']}, líder {lider}, final={novo['final']}.")
 
 
