@@ -6,9 +6,9 @@
   {
    "cod": "ARS",
    "pos": 1,
-   "pts": 34,
-   "j": 15,
-   "sg": 13,
+   "pts": 37,
+   "j": 16,
+   "sg": 14,
    "escudo": "https://crests.football-data.org/57.png"
   },
   {
@@ -159,8 +159,8 @@
    "cod": "MUN",
    "pos": 20,
    "pts": 11,
-   "j": 15,
-   "sg": -13,
+   "j": 16,
+   "sg": -14,
    "escudo": "https://crests.football-data.org/66.png"
   }
  ],
@@ -566,6 +566,6 @@
    }
   }
  ],
- "atualizado": "2026-12-20T17:01:51Z",
- "verificado": "2026-12-20T17:55:53Z"
+ "atualizado": "2026-12-20T18:55:34Z",
+ "verificado": "2026-12-20T18:55:34Z"
 }
