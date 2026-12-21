@@ -52,8 +52,16 @@
    "escudo": "https://crests.football-data.org/402.png"
   },
   {
-   "cod": "NEW",
+   "cod": "AVL",
    "pos": 7,
+   "pts": 25,
+   "j": 16,
+   "sg": 6,
+   "escudo": "https://crests.football-data.org/58.png"
+  },
+  {
+   "cod": "NEW",
+   "pos": 8,
    "pts": 25,
    "j": 16,
    "sg": 4,
@@ -61,7 +69,7 @@
   },
   {
    "cod": "HUL",
-   "pos": 8,
+   "pos": 9,
    "pts": 24,
    "j": 16,
    "sg": 6,
@@ -69,27 +77,19 @@
   },
   {
    "cod": "CHE",
-   "pos": 9,
+   "pos": 10,
    "pts": 23,
-   "j": 15,
-   "sg": 3,
+   "j": 16,
+   "sg": 1,
    "escudo": "https://crests.football-data.org/61.png"
   },
   {
    "cod": "BOU",
-   "pos": 10,
+   "pos": 11,
    "pts": 23,
    "j": 16,
    "sg": 0,
    "escudo": "https://crests.football-data.org/bournemouth.png"
-  },
-  {
-   "cod": "AVL",
-   "pos": 11,
-   "pts": 22,
-   "j": 15,
-   "sg": 4,
-   "escudo": "https://crests.football-data.org/58.png"
   },
   {
    "cod": "TOT",
@@ -549,11 +549,11 @@
     "LIV": 4,
     "LEE": 5,
     "BRE": 6,
-    "NEW": 7,
-    "HUL": 8,
-    "CHE": 9,
-    "BOU": 10,
-    "AVL": 11,
+    "AVL": 7,
+    "NEW": 8,
+    "HUL": 9,
+    "CHE": 10,
+    "BOU": 11,
     "TOT": 12,
     "NFO": 13,
     "EVE": 14,
@@ -566,6 +566,6 @@
    }
   }
  ],
- "atualizado": "2026-12-20T18:55:34Z",
- "verificado": "2026-12-21T21:49:46Z"
+ "atualizado": "2026-12-21T22:48:41Z",
+ "verificado": "2026-12-21T22:48:41Z"
 }
