@@ -35,18 +35,31 @@
    "status": "planejado",
    "video": "",
    "linha": 3
-  }
- ],
- "pendentes": [
+  },
   {
-   "linha": 4,
-   "link": "https://www.flashscore.com/match/football/brighton-2XrRecc3/tottenham-UDg08Ohm/?mid=GWmGwKBC",
-   "motivo": "jogo não encontrado; preencha as colunas cinzas"
+   "id": 560719,
+   "inicio": "2026-12-29T19:30:00Z",
+   "mandante": "Tottenham",
+   "visitante": "Brighton",
+   "siglaMandante": "TOT",
+   "siglaVisitante": "BHA",
+   "escudoMandante": "https://crests.football-data.org/73.png",
+   "escudoVisitante": "https://crests.football-data.org/397.png",
+   "competicao": "Premier League",
+   "encerrado": false,
+   "aoVivo": false,
+   "golsMandante": null,
+   "golsVisitante": null,
+   "status": "planejado",
+   "video": "",
+   "linha": 4
   }
  ],
+ "pendentes": [],
  "vinculos": {
   "bournemouth otpndwrc tottenham udg08ohm": 560709,
-  "manchester united ppjdr086 nottingham usushczr": 560703
+  "manchester united ppjdr086 nottingham usushczr": 560703,
+  "brighton 2xrrecc3 tottenham udg08ohm": 560719
  },
- "atualizado": "2026-12-24T02:19:01Z"
+ "atualizado": "2026-12-24T02:19:59Z"
 }
