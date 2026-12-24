@@ -1,0 +1,52 @@
+{
+ "jogos": [
+  {
+   "id": 560709,
+   "inicio": "2026-12-26T15:00:00Z",
+   "mandante": "Tottenham",
+   "visitante": "Bournemouth",
+   "siglaMandante": "TOT",
+   "siglaVisitante": "BOU",
+   "escudoMandante": "https://crests.football-data.org/73.png",
+   "escudoVisitante": "https://crests.football-data.org/bournemouth.png",
+   "competicao": "Premier League",
+   "encerrado": false,
+   "aoVivo": false,
+   "golsMandante": null,
+   "golsVisitante": null,
+   "status": "confirmado",
+   "video": "",
+   "linha": 2
+  },
+  {
+   "id": 560703,
+   "inicio": "2026-12-27T16:30:00Z",
+   "mandante": "Manchester United",
+   "visitante": "Nottingham Forest",
+   "siglaMandante": "MUN",
+   "siglaVisitante": "NOT",
+   "escudoMandante": "https://crests.football-data.org/66.png",
+   "escudoVisitante": "https://crests.football-data.org/351.png",
+   "competicao": "Premier League",
+   "encerrado": false,
+   "aoVivo": false,
+   "golsMandante": null,
+   "golsVisitante": null,
+   "status": "planejado",
+   "video": "",
+   "linha": 3
+  }
+ ],
+ "pendentes": [
+  {
+   "linha": 4,
+   "link": "https://www.flashscore.com/match/football/brighton-2XrRecc3/tottenham-UDg08Ohm/?mid=GWmGwKBC",
+   "motivo": "jogo não encontrado; preencha as colunas cinzas"
+  }
+ ],
+ "vinculos": {
+  "bournemouth otpndwrc tottenham udg08ohm": 560709,
+  "manchester united ppjdr086 nottingham usushczr": 560703
+ },
+ "atualizado": "2026-12-24T02:19:01Z"
+}
