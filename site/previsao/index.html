@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Previsão Premier League: Pedro contra a Comunidade | Eurão</title>
+<meta name="description" content="Pedro contra a Comunidade do Eurão: quem errou menos na previsão da Premier League 2026/27. Classificação atualizada automaticamente.">
+<meta property="og:title" content="Previsão Premier League: Pedro contra a Comunidade">
+<meta property="og:description" content="Quem está errando menos na previsão da Premier League 2026/27? Acompanhe ao vivo.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d3dff">
+<link rel="icon" href="img/eurao-icone.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800;1,900&family=Barlow:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0d3dff;--blue2:#0c75e8;--cyan:#00c7fe;--mint:#00ff99;--teal:#0be8d6;--gold:#ffcc33;--ink:#0a1240;--panel:rgba(6,11,44,.88);--soft:#c9d2ff;--red:#ff5c6c;--ok:#2be37f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;font-family:'Barlow',system-ui,sans-serif;color:#fff;background:#2f4ce6 url(img/fundo.jpg) center top/cover no-repeat}
+a{color:var(--mint)}a:hover{color:#fff}
+button{font:inherit}
+.page{max-width:1248px;margin:0 auto;padding:0 24px 64px;padding-left:max(24px,env(safe-area-inset-left));padding-right:max(24px,env(safe-area-inset-right));display:flex;flex-direction:column;gap:32px}
+.pn{background:var(--panel);border:1px solid rgba(255,255,255,.08);border-radius:20px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.anton{font-family:'Anton',sans-serif;font-weight:400}
+.cond{font-family:'Barlow Condensed',sans-serif}
+.pill{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border-radius:999px;background:rgba(6,11,44,.6);font-weight:600;font-size:16px;color:#fff;border:0}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(0,255,153,.25)}
+
+/* topo */
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:24px}
+.logo{display:inline-flex;min-height:44px;align-items:center}
+.logo img{height:34px;width:auto;display:block}
+.top-r{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.help-btn{cursor:pointer;background:#fff;color:var(--ink);font-weight:700}
+.help-btn .q{width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:17px}
+
+/* manchete */
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px;padding-top:8px}
+.kicker{margin:0;padding-bottom:14px;font:italic 800 26px/1 'Barlow Condensed',sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{margin:0;padding-bottom:.4em;font:400 clamp(46px,10.5vw,124px)/1 'Anton',sans-serif;text-transform:uppercase;text-shadow:0 6px 30px rgba(4,10,60,.35)}
+.brush{position:relative;display:inline-block;line-height:1}
+.nw{white-space:nowrap}
+.brush svg{position:absolute;left:-3%;width:106%;bottom:-.34em;height:.38em;overflow:visible}
+.slab{display:inline-block;background:var(--gold);color:var(--ink);font:400 clamp(34px,7vw,64px)/1 'Anton',sans-serif;padding:12px 34px 14px;border-radius:14px;transform:rotate(-1.5deg);box-shadow:0 10px 30px rgba(4,10,60,.3)}
+
+/* duelo */
+.duel{display:flex;flex-wrap:wrap;align-items:stretch;gap:24px;padding-top:12px}
+.side{flex:1 1 380px;display:flex}
+.side.is-lead{flex:1.35 1 470px}
+.face{position:relative;flex:1;border-radius:24px;padding:28px;display:flex;align-items:center;gap:28px;box-shadow:0 14px 40px rgba(4,10,60,.3)}
+.is-lead .face{padding:40px 32px 32px}
+.face.p{background:linear-gradient(140deg,var(--blue),var(--blue2));color:#fff}
+.face.c{background:linear-gradient(140deg,var(--mint),var(--teal));color:#032a20}
+.av{width:150px;height:150px;flex:none;object-fit:cover}
+.is-lead .av{width:176px;height:176px}
+.av.p{border-radius:50%;border:5px solid rgba(255,255,255,.9)}
+.av.c{border-radius:28%;box-shadow:0 8px 24px rgba(3,42,32,.25)}
+.who{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.who .nm{font:400 56px/1 'Anton',sans-serif}
+.who .sc{font:400 136px/.92 'Anton',sans-serif}
+.who .sc small{margin-left:.1em;font:800 .19em/1 'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.is-lead .who .nm{font-size:62px}
+.is-lead .who .sc{font-size:176px}
+.face.c .who .nm{font-size:52px}
+.is-lead .face.c .who .nm{font-size:60px}
+.crown{position:absolute;top:-22px;left:32px;display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--gold);font:800 20px/1 'Barlow Condensed',sans-serif;letter-spacing:.06em;padding:10px 16px;border-radius:999px}
+.vs{flex:0 0 90px;align-self:center;text-align:center;font:400 64px/1 'Anton',sans-serif;text-shadow:0 4px 20px rgba(4,10,60,.35)}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+.is-lead{position:relative;isolation:isolate;border-radius:24px}
+.is-lead::before{content:'';position:absolute;inset:-6px;border-radius:30px;z-index:-1;background:conic-gradient(from var(--a),transparent 0deg 190deg,var(--gold) 280deg,#fff7d1 315deg,var(--gold) 340deg,transparent 360deg),rgba(255,204,51,.45);animation:run 3s linear infinite}
+.is-lead::after{content:'';position:absolute;inset:-6px;border-radius:30px;z-index:-2;box-shadow:0 0 30px 6px rgba(255,204,51,.5);animation:pulse 2s ease-in-out infinite}
+@keyframes run{to{--a:360deg}}
+@keyframes pulse{50%{box-shadow:0 0 60px 16px rgba(255,204,51,.85)}}
+
+/* quem errou menos */
+.split{padding:28px 32px;display:flex;flex-direction:column;gap:20px}
+.split h2,.sec-h{margin:0;font:400 34px/1 'Anton',sans-serif;text-transform:uppercase}
+.bar{display:flex;height:18px;border-radius:9px;overflow:hidden;gap:4px}
+.stats{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.stat{display:flex;align-items:center;gap:12px}
+.stat b{font:400 56px/1 'Anton',sans-serif}
+.stat span{font:700 20px/1.2 'Barlow Condensed',sans-serif}
+
+/* tabela */
+.tsec{display:flex;flex-direction:column;gap:14px}
+.tsec-h{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px}
+.tsec-h h2{margin:0;font:400 48px/1 'Anton',sans-serif;text-transform:uppercase;text-shadow:0 4px 20px rgba(4,10,60,.35)}
+.twrap{overflow:hidden}
+.band{display:flex;font:italic 800 22px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.band>div{padding:14px 18px;display:flex;align-items:center}
+.b-real{width:42%;background:#0a1440;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.b-p{width:29%;background:var(--blue);border-left:4px solid var(--cyan);justify-content:center;text-align:center}
+.b-c{width:29%;background:var(--mint);color:#032a20;border-left:4px solid #00c27a;justify-content:center;text-align:center}
+.b-upd{font:600 15px/1 'Barlow',sans-serif;text-transform:none;letter-spacing:0;color:#dfe4ff;background:rgba(255,255,255,.1);padding:7px 12px;border-radius:999px;white-space:nowrap}
+.t{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0}
+.t th,.t td{padding:0 14px;height:64px;border-bottom:1px solid rgba(255,255,255,.08);font:700 24px/1 'Barlow Condensed',sans-serif;color:#fff;text-align:left}
+.t thead th{height:46px;font:700 15px/1 'Barlow',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);background:#070d33}
+.t tbody tr:last-child>*{border-bottom:0}
+.t tfoot>tr>*{height:76px;background:#070d33;border-top:2px solid rgba(255,255,255,.16);border-bottom:0}
+.t .pc{background:rgba(13,61,255,.2)}.t .cc{background:rgba(0,255,153,.07)}
+.t .pc1{border-left:4px solid var(--cyan)}.t .cc1{border-left:4px solid var(--mint)}
+.t .ctr{text-align:center}
+.c-pos{width:7%}.c-club{width:27%}.c-pts{width:8%}.c-pv{width:14.5%}.c-er{width:14.5%}
+.t thead .pc,.t thead .cc{color:#fff}
+.club{display:flex;align-items:center;gap:14px;min-width:0}
+.club .nr{display:flex;align-items:baseline;min-width:0}
+.club .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.club .mp{display:none}
+.crest{width:40px;height:40px;flex:none;object-fit:contain}
+.crest-f{width:40px;height:40px;flex:none;border-radius:50%;border:2px solid rgba(255,255,255,.4);display:inline-flex;align-items:center;justify-content:center;font:800 12px/1 'Barlow Condensed',sans-serif}
+.p1{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--gold);color:#2a1a00;align-items:center;justify-content:center}
+.er{display:inline-flex;flex-direction:column;align-items:center;gap:4px}
+.er .mpv{display:none;font:600 13px/1 'Barlow',sans-serif;color:var(--soft)}
+.ch{min-width:52px;min-height:44px;padding:4px 6px;border:0;border-radius:8px;background:none;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font:800 28px/1 'Barlow Condensed',sans-serif;color:var(--red);cursor:help;-webkit-tap-highlight-color:transparent}
+.ch .u{display:block;width:30px;height:4px;border-radius:2px;background:transparent}
+.ch.wp .u{background:var(--cyan)}.ch.wc .u{background:var(--mint)}
+.ch.ok{color:var(--ok)}
+.ch:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.tot .cm{display:none}
+.mv{flex:none;margin-left:8px;font:700 14px/1 'Barlow',sans-serif;white-space:nowrap}
+.mv.up{color:var(--ok)}.mv.dn{color:var(--red)}
+.dlt{display:block;margin-top:7px;font:600 13px/1 'Barlow',sans-serif;letter-spacing:0;white-space:nowrap}
+.mv-note{margin:2px 4px 0;font-size:15px;color:#fff;opacity:.9;text-shadow:0 2px 10px rgba(4,10,60,.35)}
+.chart{padding:28px 32px;display:flex;flex-direction:column;gap:16px}
+.chart-h{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px}
+.chart-h .sub2{margin:8px 0 0;font-size:17px;color:var(--soft)}
+.leg{display:flex;gap:18px;font:700 18px/1 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.leg i{display:inline-block;width:20px;height:4px;border-radius:2px;margin-right:7px;vertical-align:middle}
+#chart{position:relative;touch-action:pan-y}
+#chart svg{display:block;width:100%}
+#chart text{font-family:'Barlow',sans-serif;font-weight:600;fill:#aeb9f5;font-size:13px}
+.ctip{position:absolute;top:0;pointer-events:none;background:#fff;color:var(--ink);border-radius:10px;padding:8px 11px;font:600 14px/1.4 'Barlow',sans-serif;box-shadow:0 10px 26px rgba(0,0,0,.35);white-space:nowrap;opacity:0;transition:opacity .1s}
+.ctip.on{opacity:1}
+.ctip b{font-weight:800}
+.tot{font:400 38px/1 'Anton',sans-serif!important}
+.lead-pill{display:inline-flex;align-items:center;gap:6px;background:var(--ink);color:var(--gold);font:800 17px/1 'Barlow Condensed',sans-serif;letter-spacing:.06em;padding:8px 12px;border-radius:999px;border:1px solid rgba(255,204,51,.5)}
+
+/* caixas de baixo */
+.extras{display:flex;flex-wrap:wrap;gap:24px;align-items:stretch}
+.box{flex:1 1 460px;padding:30px 32px;display:flex;flex-direction:column;gap:24px}
+.box h2{margin:0;font:400 40px/1 'Anton',sans-serif;text-transform:uppercase}
+.box .sub{margin:8px 0 0;font-size:18px;color:var(--soft)}
+.grp{display:flex;flex-direction:column;gap:14px;padding-left:18px}
+.grp-h{display:flex;align-items:baseline;gap:14px}
+.grp-h b{font:400 72px/1 'Anton',sans-serif}
+.grp-h span{font:800 24px/1 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.cchip{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:999px;background:rgba(255,255,255,.08);font:700 20px/1 'Barlow Condensed',sans-serif}
+.cchip .crest,.cchip .crest-f{width:34px;height:34px;font-size:11px}
+.none{font-size:17px;color:var(--soft)}
+.miss{display:flex;flex-direction:column;gap:12px;padding-left:20px}
+.miss-l{font:800 18px/1 'Barlow Condensed',sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.miss-r{display:flex;align-items:center;gap:14px}
+.miss-r .crest,.miss-r .crest-f{width:48px;height:48px}
+.miss-n{font:800 30px/1 'Barlow Condensed',sans-serif}
+.miss-d{margin-top:6px;font-size:17px;color:#dfe4ff}
+.miss-err{font:400 48px/1 'Anton',sans-serif;color:var(--red)}
+.track{position:relative;height:66px;margin:4px 6px 0}
+.track.near{height:96px}
+.rail,.seg{position:absolute;top:43px;height:8px;border-radius:4px}
+.rail{left:0;right:0;background:rgba(255,255,255,.14)}
+.seg{background:linear-gradient(90deg,#ff9393,#d40808)}
+.pin{position:absolute;top:37px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px var(--gold)}
+.tp{position:absolute;white-space:nowrap;font:800 16px/1 'Barlow Condensed',sans-serif;letter-spacing:.03em;padding:7px 10px;border-radius:8px}
+
+.origem{padding:30px 32px;display:flex;flex-direction:column;gap:22px}
+.origem h2{margin:0;font:400 40px/1 'Anton',sans-serif;text-transform:uppercase}
+.origem .sub{margin:8px 0 0;font-size:18px;color:var(--soft)}
+.og-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.og{display:flex;align-items:center;gap:18px;padding:14px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);color:#fff;text-decoration:none;transition:background-color .15s,transform .15s}
+.og:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);color:#fff}
+.og .th{position:relative;flex:none;width:150px;aspect-ratio:16/9;border-radius:10px;background:#0a1440 center/cover no-repeat;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.og .th.ig{width:96px;aspect-ratio:4/5;background-position:center top}
+.og .th svg{width:40px;height:40px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+.og b{display:block;font:800 24px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.og small{display:block;margin-top:6px;font-size:16px;color:var(--soft)}
+.foot{padding:20px 28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:16px;color:var(--soft)}
+.foot p{margin:0}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+.foot a{display:inline-flex;min-height:32px;align-items:center}
+
+/* explicação ao passar o mouse / tocar */
+#tip{position:fixed;z-index:60;width:min(300px,calc(100vw - 24px));padding:14px 16px;border-radius:12px;background:#fff;color:var(--ink);font:500 16px/1.45 'Barlow',sans-serif;box-shadow:0 12px 32px rgba(0,0,0,.4);pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s}
+#tip.on{opacity:1;transform:none}
+
+/* como funciona */
+dialog{width:min(600px,calc(100vw - 24px));max-height:calc(100vh - 32px);padding:0;border:0;border-radius:24px;background:#0a1240;color:#fff;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+dialog::backdrop{background:rgba(3,6,28,.75)}
+.hw{padding:36px;display:flex;flex-direction:column;gap:26px}
+.hw h2{margin:0;font:400 48px/1 'Anton',sans-serif;text-transform:uppercase}
+.st{display:flex;gap:16px;align-items:flex-start}
+.st>.n{flex:none;width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;font:400 22px/1 'Anton',sans-serif}
+.st>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:14px;padding-top:6px}
+.st p{margin:0;font-size:19px;line-height:1.5}
+.ex{background:rgba(255,255,255,.06);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.ex p{font-size:17px;color:#dfe4ff}
+.boxes{display:flex;gap:6px}
+.bx{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+.bx i{font-style:normal;width:18px;height:18px;border-radius:50%;background:#ff4c4c;color:#fff;font:800 12px/18px 'Barlow',sans-serif;text-align:center}
+.bx i.e{background:none}
+.bx b{width:100%;height:52px;border-radius:10px;background:#ffc6c6;color:#4d0000;display:flex;align-items:center;justify-content:center;font:800 22px/1 'Barlow Condensed',sans-serif}
+.bx small{font:700 13px/1 'Barlow',sans-serif;height:13px}
+.note{border-radius:16px;background:rgba(255,204,51,.12);border:1px solid rgba(255,204,51,.4);padding:18px 20px}
+.note p{margin:0;font-size:17px;line-height:1.5}
+.got{min-height:56px;border:0;border-radius:14px;background:var(--gold);color:var(--ink);font:400 26px/1 'Anton',sans-serif;letter-spacing:.03em;cursor:pointer}
+
+@media (prefers-reduced-motion: reduce){.is-lead::before,.is-lead::after{animation:none}#tip{transition:none}}
+
+/* celular */
+@media (max-width: 760px){
+ .page{gap:24px;padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}
+ .top{padding-top:16px}
+ .logo img{height:26px}
+ .top-r .pill{font-size:14px;min-height:40px;padding:0 12px}
+ .help-btn{min-height:44px!important}
+ .kicker{font-size:18px;padding-bottom:6px}
+ .hero h1{font-size:clamp(40px,13vw,72px);line-height:1.32;padding-bottom:.25em}
+ .lg{display:none}
+ .b-p,.b-c{font-size:13px;padding:10px 7px!important}
+ .hero{gap:14px}
+ .slab{padding:10px 22px 12px}
+ .duel{flex-direction:column;gap:14px}
+ .side,.side.is-lead{flex:none}
+ .face{padding:20px;gap:18px}
+ .is-lead .face{padding:30px 20px 22px}
+ .av{width:92px;height:92px}.is-lead .av{width:108px;height:108px}
+ .av.p{border-width:4px}
+ .who .nm,.face.c .who .nm{font-size:30px}
+ .is-lead .who .nm,.is-lead .face.c .who .nm{font-size:34px}
+ .who .sc{font-size:84px}.is-lead .who .sc{font-size:104px}
+ .crown{top:-18px;left:20px;font-size:17px;padding:8px 13px}
+ .vs{flex:none;font-size:36px}
+ .split{padding:22px 20px}
+ .split h2,.sec-h{font-size:26px}
+ .stats{flex-direction:column;gap:10px}
+ .stat b{font-size:44px;min-width:34px;text-align:center}
+ .stat br{display:none}
+ .tsec-h h2{font-size:32px}
+ .tsec-h .pill{font-size:14px;min-height:36px}
+ .band{font-size:14px}
+ .band>div{padding:10px 10px}
+ .b-real{width:56%;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px}
+ .b-p,.b-c{width:22%;border-left-width:3px}
+ .b-upd{font-size:11px;padding:4px 8px}
+ .c-pos{width:11%}.c-club{width:45%}.c-er{width:22%}
+ .c-pts,.c-pv,.t .pv,.t .ptsc{display:none}
+ .t th,.t td{padding:0 6px;height:72px;font-size:19px}
+ .er{gap:3px}
+ .t thead th{font-size:11px;letter-spacing:.06em;height:38px}
+ .t .pc1,.t .cc1{border-left-width:3px}
+ .club{gap:9px}
+ .club .mp{display:block;font:600 12px/1 'Barlow',sans-serif;color:var(--soft);margin-top:3px}
+ .crest,.crest-f{width:30px;height:30px;font-size:10px}
+ .p1{width:30px;height:30px}
+ .er .mpv{display:block}
+ .ch{min-width:44px;font-size:23px;padding:2px 4px;gap:5px}
+ .ch svg{width:24px;height:24px}
+ .ch .u{width:24px;height:3px}
+ .tot{font-size:28px!important}
+ .mv{margin-left:5px;font-size:12px}
+ .dlt{font-size:11px;margin-top:5px}
+ .mv-note{font-size:13px}
+ .chart{padding:22px 16px 18px}
+ .chart-h .sub2{font-size:15px}
+ .leg{font-size:16px}
+ #chart text{font-size:11px}
+ .tot .cm{display:inline-flex;vertical-align:middle;margin-right:3px;color:var(--gold)}
+ .tot .cm svg{width:17px;height:17px}
+ .brush svg{bottom:-.24em;height:.3em}
+ .lead-pill{display:none}
+ .box{padding:24px 20px;gap:20px}
+ .box h2{font-size:32px}
+ .box .sub{font-size:16px}
+ .grp-h b{font-size:56px}
+ .cchip{font-size:17px}
+ .miss-n{font-size:25px}
+ .miss-d{font-size:15px}
+ .miss-err{font-size:38px}
+ .tp{font-size:13px;padding:6px 8px}
+ .foot{padding:18px 20px;font-size:14px}
+ .origem{padding:24px 20px}
+ .origem h2{font-size:32px}
+ .origem .sub{font-size:16px}
+ .og .th{width:120px}
+ .og .th.ig{width:80px}
+ .og b{font-size:20px}
+ .og small{font-size:14px}
+ .hw{padding:24px 20px;gap:20px}
+ .hw h2{font-size:36px}
+ .st p{font-size:17px}
+ .boxes{gap:4px}
+ .bx b{height:42px;font-size:17px}
+}
+@media (max-width: 380px){
+ .stat span{font-size:17px}
+ .b-upd{display:none}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="top">
+<a class="logo" href="/" aria-label="Eurão, página inicial"><img src="img/eurao-logo.png" alt="Eurão" width="193" height="34"></a>
+<div class="top-r">
+<span class="pill"><span class="dot"></span><span id="upd-long">Atualizado</span></span>
+<span class="pill" id="rodada" hidden></span>
+<button type="button" class="pill help-btn" id="help-open"><span class="q" aria-hidden="true">?</span>Como funciona</button>
+</div>
+</header>
+
+<section class="hero">
+<p class="kicker">Previsão Premier League 2026/27</p>
+<h1 id="title"></h1>
+<div class="slab" id="slab"></div>
+</section>
+
+<section class="duel" id="duel" aria-label="Placar"></section>
+
+<section class="tsec">
+<div class="tsec-h">
+<h2>A tabela, time por time</h2>
+<span class="pill" id="hint">Passe o mouse nos números para entender</span>
+</div>
+<div class="pn twrap">
+<div class="band" aria-hidden="true">
+<div class="b-real"><span>Tabela real</span><span class="b-upd" id="upd-short"></span></div>
+<div class="b-p"><span class="lg">Previsão&nbsp;</span>Pedro</div>
+<div class="b-c"><span class="lg">Previsão&nbsp;</span>Comunidade</div>
+</div>
+<table class="t">
+<caption class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Classificação real da Premier League comparada com as previsões de Pedro e da Comunidade</caption>
+<thead><tr>
+<th scope="col" class="c-pos ctr">#</th>
+<th scope="col" class="c-club">Clube</th>
+<th scope="col" class="c-pts ctr ptsc">Pts</th>
+<th scope="col" class="c-pv pc pc1 ctr pv">Palpite</th>
+<th scope="col" class="c-er pc ctr">Erros</th>
+<th scope="col" class="c-pv cc cc1 ctr pv">Palpite</th>
+<th scope="col" class="c-er cc ctr">Erros</th>
+</tr></thead>
+<tbody id="rows"></tbody>
+<tfoot id="foot"></tfoot>
+</table>
+</div>
+<p class="mv-note" id="mv-note" hidden></p>
+</section>
+
+<section class="pn chart" id="chart-sec" hidden>
+<div class="chart-h">
+<div><h2 class="sec-h">A disputa rodada a rodada</h2><p class="sub2">Total de erros no fim de cada rodada. Quem está mais alto está na frente.</p></div>
+<div class="leg" aria-hidden="true"><span><i style="background:var(--cyan)"></i>Pedro</span><span><i style="background:var(--mint)"></i>Comunidade</span></div>
+</div>
+<div id="chart"></div>
+</section>
+
+<section class="pn split">
+<h2>Quem errou menos</h2>
+<div class="bar" id="bar" aria-hidden="true"></div>
+<div class="stats" id="stats"></div>
+</section>
+
+<section class="extras">
+<div class="pn box">
+<div><h2>Na mosca</h2><p class="sub">Times em que acertaram a posição exata</p></div>
+<div id="hits" style="display:flex;flex-direction:column;gap:24px"></div>
+</div>
+<div class="pn box">
+<div><h2>Os maiores erros</h2><p class="sub">Onde cada um ficou mais longe da tabela de hoje</p></div>
+<div id="misses" style="display:flex;flex-direction:column;gap:28px"></div>
+</div>
+</section>
+
+<section class="pn origem">
+<div><h2>Onde tudo começou</h2><p class="sub">As previsões foram feitas antes da temporada começar</p></div>
+<div class="og-links">
+<a class="og" href="https://www.youtube.com/watch?v=v8LgQd4mkf0" target="_blank" rel="noopener noreferrer"><span class="th" style="background-image:url(https://i.ytimg.com/vi/v8LgQd4mkf0/hqdefault.jpg)"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/><path fill="#fff" d="M9.545 15.568V8.432L15.818 12z"/></svg></span><span><b>Assista ao vídeo</b><small>Previsão pra Premier League 2026/27</small></span></a>
+<a class="og" href="https://www.instagram.com/p/DdR0mY8FO69/" target="_blank" rel="noopener noreferrer"><span class="th ig" style="background-image:url(img/arte-original.jpg)"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span><span><b>Veja o post original</b><small>Pedro contra a Comunidade no Instagram</small></span></a>
+</div>
+</section>
+
+<footer class="pn foot">
+<p>Classificação oficial da Premier League, atualizada automaticamente. <a href="https://www.football-data.org/" rel="noopener">Football data provided by the Football-Data.org API</a></p>
+<nav aria-label="Links"><a href="/">Início</a><a href="https://www.youtube.com/@EuraoOficial" rel="noopener">YouTube</a><a href="https://www.instagram.com/euraooficial" rel="noopener">Instagram</a></nav>
+</footer>
+</div>
+
+<dialog id="help" aria-labelledby="help-t">
+<div class="hw">
+<h2 id="help-t">Como funciona?</h2>
+<div class="st"><span class="n">1</span><div><p>Antes da temporada começar, <strong>Pedro</strong> e a <strong>Comunidade</strong> montaram a sua tabela: quem fica em 1º, quem fica em 2º, e assim até o 20º.</p></div></div>
+<div class="st"><span class="n">2</span><div><p>Agora a gente compara com a tabela de verdade. <strong>Cada lugar de distância é 1 erro.</strong></p>
+<div class="ex"><p style="margin:0">Pedro colocou o Chelsea em 2º. Imagine que o Chelsea está em 8º.</p>
+<div class="boxes" aria-hidden="true">
+<div class="bx"><i class="e"></i><b style="background:var(--blue);color:#fff">2º</b><small style="color:var(--cyan)">PEDRO</small></div>
+<div class="bx"><i>1</i><b>3º</b><small></small></div>
+<div class="bx"><i>2</i><b>4º</b><small></small></div>
+<div class="bx"><i>3</i><b>5º</b><small></small></div>
+<div class="bx"><i>4</i><b>6º</b><small></small></div>
+<div class="bx"><i>5</i><b>7º</b><small></small></div>
+<div class="bx"><i>6</i><b style="background:#fff;box-shadow:0 0 0 4px var(--gold)">8º</b><small style="color:var(--gold)">REAL</small></div>
+</div>
+<p style="margin:0;font:800 22px/1.2 'Barlow Condensed',sans-serif;color:#fff">6 lugares de distância = <span style="display:inline-block;white-space:nowrap;background:#ff6363;color:#300000;padding:2px 10px;border-radius:8px">6 erros</span></p></div></div></div>
+<div class="st"><span class="n">3</span><div><div style="display:flex;align-items:center;gap:14px"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" fill="none" stroke="#2be37f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><p>Acertou o lugar certinho? <strong>Nenhum erro!</strong></p></div></div></div>
+<div class="st"><span class="n">4</span><div><p>No fim, juntamos os erros dos 20 times. É igual prova na escola: <strong style="color:var(--gold)">quem errar menos, ganha.</strong></p></div></div>
+<div class="note"><p><strong>Zero é perfeito.</strong> Cada número da tabela é quantos erros a previsão teve naquele time. Quanto menor o número, melhor.</p></div>
+<button type="button" class="got" id="help-close">ENTENDI!</button>
+</div>
+</dialog>
+
+<div id="tip" role="tooltip" aria-hidden="true"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  // Onde o site busca a classificação. O GitHub Actions atualiza esse arquivo a cada hora.
+  var FONTE = "https://raw.githubusercontent.com/contatoeurofut-cmyk/eurao-site/main/data/pl-tabela.json";
+
+  // Cópia da última classificação conhecida: aparece na hora e serve de reserva se a busca falhar.
+  var RESERVA = {"temporada":"2026/27","rodada":16,"final":false,"times":[{"cod":"ARS","pos":1,"pts":34,"j":15,"sg":13,"escudo":"https://crests.football-data.org/57.png"},{"cod":"MCI","pos":2,"pts":28,"j":15,"sg":10,"escudo":"https://crests.football-data.org/65.png"},{"cod":"BHA","pos":3,"pts":27,"j":15,"sg":17,"escudo":"https://crests.football-data.org/397.png"},{"cod":"LIV","pos":4,"pts":26,"j":15,"sg":6,"escudo":"https://crests.football-data.org/64.png"},{"cod":"BRE","pos":5,"pts":25,"j":16,"sg":12,"escudo":"https://crests.football-data.org/402.png"},{"cod":"NEW","pos":6,"pts":25,"j":16,"sg":4,"escudo":"https://crests.football-data.org/67.png"},{"cod":"HUL","pos":7,"pts":24,"j":15,"sg":7,"escudo":"https://crests.football-data.org/322.png"},{"cod":"LEE","pos":8,"pts":24,"j":15,"sg":7,"escudo":"https://crests.football-data.org/341.png"},{"cod":"CHE","pos":9,"pts":23,"j":15,"sg":3,"escudo":"https://crests.football-data.org/61.png"},{"cod":"AVL","pos":10,"pts":22,"j":15,"sg":4,"escudo":"https://crests.football-data.org/58.png"},{"cod":"BOU","pos":11,"pts":22,"j":15,"sg":0,"escudo":"https://crests.football-data.org/bournemouth.png"},{"cod":"TOT","pos":12,"pts":20,"j":15,"sg":1,"escudo":"https://crests.football-data.org/73.png"},{"cod":"EVE","pos":13,"pts":18,"j":15,"sg":-4,"escudo":"https://crests.football-data.org/62.png"},{"cod":"NFO","pos":14,"pts":15,"j":15,"sg":-5,"escudo":"https://crests.football-data.org/351.png"},{"cod":"COV","pos":15,"pts":15,"j":15,"sg":-17,"escudo":"https://crests.football-data.org/1076.png"},{"cod":"FUL","pos":16,"pts":13,"j":15,"sg":-5,"escudo":"https://crests.football-data.org/63.png"},{"cod":"SUN","pos":17,"pts":13,"j":15,"sg":-11,"escudo":"https://crests.football-data.org/71.png"},{"cod":"IPS","pos":18,"pts":12,"j":15,"sg":-13,"escudo":"https://crests.football-data.org/349.png"},{"cod":"MUN","pos":19,"pts":11,"j":15,"sg":-13,"escudo":"https://crests.football-data.org/66.png"},{"cod":"CRY","pos":20,"pts":11,"j":15,"sg":-16,"escudo":"https://crests.football-data.org/354.png"}],"historico":[{"r":1,"pos":{"BHA":1,"ARS":2,"BRE":3,"EVE":4,"HUL":5,"CHE":6,"IPS":7,"MCI":8,"LEE":9,"LIV":10,"NEW":11,"FUL":12,"BOU":13,"SUN":14,"NFO":15,"CRY":16,"MUN":17,"COV":18,"TOT":19,"AVL":20}},{"r":2,"pos":{"MCI":1,"ARS":2,"HUL":3,"CHE":4,"BRE":5,"NEW":6,"EVE":7,"LEE":8,"BHA":9,"MUN":10,"SUN":11,"IPS":12,"LIV":13,"BOU":14,"NFO":15,"FUL":16,"COV":17,"CRY":18,"AVL":19,"TOT":20}},{"r":3,"pos":{"MCI":1,"ARS":2,"HUL":3,"CHE":4,"BRE":5,"LIV":6,"NEW":7,"EVE":8,"LEE":9,"BHA":10,"MUN":11,"SUN":12,"CRY":13,"IPS":14,"BOU":15,"NFO":16,"AVL":17,"TOT":18,"FUL":19,"COV":20}},{"r":4,"pos":{"ARS":1,"MCI":2,"LEE":3,"HUL":4,"BHA":5,"CHE":6,"BRE":7,"LIV":8,"EVE":9,"IPS":10,"NFO":11,"NEW":12,"MUN":13,"SUN":14,"BOU":15,"CRY":16,"TOT":17,"FUL":18,"AVL":19,"COV":20}},{"r":5,"pos":{"MCI":1,"ARS":2,"BHA":3,"BRE":4,"LEE":5,"LIV":6,"EVE":7,"HUL":8,"NEW":9,"CHE":10,"IPS":11,"MUN":12,"NFO":13,"SUN":14,"CRY":15,"AVL":16,"BOU":17,"COV":18,"FUL":19,"TOT":20}},{"r":6,"pos":{"MCI":1,"ARS":2,"BHA":3,"BRE":4,"EVE":5,"CHE":6,"LEE":7,"HUL":8,"LIV":9,"IPS":10,"NEW":11,"CRY":12,"MUN":13,"COV":14,"NFO":15,"AVL":16,"SUN":17,"BOU":18,"TOT":19,"FUL":20}},{"r":7,"pos":{"MCI":1,"ARS":2,"BHA":3,"CHE":4,"LIV":5,"BRE":6,"LEE":7,"EVE":8,"HUL":9,"IPS":10,"NEW":11,"AVL":12,"MUN":13,"CRY":14,"BOU":15,"TOT":16,"COV":17,"FUL":18,"NFO":19,"SUN":20}},{"r":8,"pos":{"MCI":1,"ARS":2,"BHA":3,"LIV":4,"CHE":5,"BRE":6,"LEE":7,"NEW":8,"AVL":9,"HUL":10,"EVE":11,"IPS":12,"BOU":13,"TOT":14,"FUL":15,"MUN":16,"CRY":17,"NFO":18,"COV":19,"SUN":20}},{"r":9,"pos":{"ARS":1,"MCI":2,"BHA":3,"CHE":4,"LIV":5,"BRE":6,"EVE":7,"BOU":8,"TOT":9,"AVL":10,"HUL":11,"LEE":12,"NEW":13,"IPS":14,"FUL":15,"COV":16,"MUN":17,"CRY":18,"NFO":19,"SUN":20}},{"r":10,"pos":{"ARS":1,"BHA":2,"MCI":3,"LIV":4,"CHE":5,"EVE":6,"BOU":7,"BRE":8,"LEE":9,"AVL":10,"TOT":11,"NEW":12,"HUL":13,"IPS":14,"FUL":15,"NFO":16,"COV":17,"MUN":18,"SUN":19,"CRY":20}},{"r":11,"pos":{"ARS":1,"BHA":2,"MCI":3,"LIV":4,"BOU":5,"BRE":6,"LEE":7,"CHE":8,"EVE":9,"TOT":10,"HUL":11,"AVL":12,"NEW":13,"COV":14,"FUL":15,"IPS":16,"NFO":17,"SUN":18,"MUN":19,"CRY":20}},{"r":12,"pos":{"ARS":1,"MCI":2,"BHA":3,"LIV":4,"BOU":5,"BRE":6,"LEE":7,"TOT":8,"HUL":9,"EVE":10,"CHE":11,"NEW":12,"AVL":13,"NFO":14,"IPS":15,"COV":16,"FUL":17,"SUN":18,"MUN":19,"CRY":20}},{"r":13,"pos":{"ARS":1,"MCI":2,"LIV":3,"BHA":4,"BOU":5,"BRE":6,"LEE":7,"TOT":8,"CHE":9,"NEW":10,"HUL":11,"AVL":12,"EVE":13,"COV":14,"NFO":15,"FUL":16,"IPS":17,"SUN":18,"MUN":19,"CRY":20}},{"r":14,"pos":{"ARS":1,"MCI":2,"LIV":3,"BHA":4,"LEE":5,"BRE":6,"CHE":7,"BOU":8,"HUL":9,"TOT":10,"AVL":11,"NEW":12,"EVE":13,"COV":14,"NFO":15,"FUL":16,"IPS":17,"SUN":18,"MUN":19,"CRY":20}},{"r":15,"pos":{"ARS":1,"MCI":2,"BHA":3,"LIV":4,"BRE":5,"HUL":6,"LEE":7,"CHE":8,"AVL":9,"NEW":10,"BOU":11,"TOT":12,"EVE":13,"NFO":14,"COV":15,"FUL":16,"SUN":17,"IPS":18,"MUN":19,"CRY":20}}],"atualizado":"2026-12-19T15:10:37Z","verificado":"2026-12-19T15:10:37Z"};
+
+  // Previsões feitas no começo da temporada (não mudam): código, nome, Pedro, Comunidade, cores do escudo reserva
+  var CLUBES = {
+    ARS: ["Arsenal", 1, 1, "#EF0107", "#fff"], CHE: ["Chelsea", 2, 3, "#034694", "#fff"],
+    LIV: ["Liverpool", 3, 2, "#C8102E", "#fff"], MUN: ["Man United", 4, 5, "#DA291C", "#FBE122"],
+    MCI: ["Man City", 5, 4, "#6CABDD", "#0b1f3a"], AVL: ["Aston Villa", 6, 6, "#670E36", "#95BFE5"],
+    TOT: ["Tottenham", 7, 7, "#ffffff", "#132257"], CRY: ["C. Palace", 8, 12, "#1B458F", "#fff"],
+    BHA: ["Brighton", 9, 8, "#0057B8", "#fff"], NEW: ["Newcastle", 10, 9, "#241F20", "#fff"],
+    BOU: ["Bournemouth", 11, 10, "#DA291C", "#fff"], BRE: ["Brentford", 12, 11, "#E30613", "#fff"],
+    LEE: ["Leeds United", 13, 14, "#ffffff", "#1D428A"], NFO: ["N. Forest", 14, 13, "#DD0000", "#fff"],
+    EVE: ["Everton", 15, 15, "#003399", "#fff"], FUL: ["Fulham", 16, 17, "#ffffff", "#111"],
+    IPS: ["Ipswich Town", 17, 18, "#0044A9", "#fff"], SUN: ["Sunderland", 18, 16, "#EB172B", "#fff"],
+    COV: ["Coventry City", 19, 20, "#59CBE8", "#0b1f3a"], HUL: ["Hull City", 20, 19, "#F5A12D", "#1a1a1a"]
+  };
+
+  var IMG = { feliz: "img/pedro-feliz.jpg", triste: "img/pedro-triste.jpg", eurao: "img/eurao-icone.jpg" };
+  var COR = { blue: "#0d3dff", cyan: "#00c7fe", mint: "#00ff99", gold: "#ffcc33" };
+  var CHECK = '<svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" fill="none" stroke="#2be37f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var CROWN = '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z" fill="currentColor"/></svg>';
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function erros(n) { return n === 1 ? "1 erro" : n + " erros"; }
+  function aMenos(n) { return n === 1 ? "1 ERRO A MENOS" : n + " ERROS A MENOS"; }
+
+  function escudo(cod, url) {
+    var c = CLUBES[cod];
+    var reserva = '<span class="crest-f" style="background:' + c[3] + ';color:' + c[4] + '">' + cod + '</span>';
+    if (url && /^https:\/\/crests\.football-data\.org\/[\w.-]+$/.test(url)) {
+      return '<img class="crest" src="' + esc(url) + '" alt="" loading="lazy" data-cod="' + cod + '">';
+    }
+    return reserva;
+  }
+
+  function dataBR(iso, curta) {
+    var d = new Date(iso);
+    if (isNaN(d)) return "";
+    var o = { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit" };
+    var dia = new Intl.DateTimeFormat("pt-BR", o).format(d);
+    if (curta) return dia;
+    var h = new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(d);
+    return dia + " às " + h.replace(":", "h");
+  }
+
+  function brush(cor) {
+    return '<svg aria-hidden="true" viewBox="0 0 1000 100" preserveAspectRatio="none">' +
+      '<path d="M12 42 C120 26 260 18 420 20 C600 22 800 14 986 6 C996 14 999 30 994 44 C990 52 996 58 988 64 C800 68 610 74 430 76 C270 78 140 84 24 94 C8 88 2 66 6 56 C8 50 4 46 12 42 Z" fill="' + cor + '"/>' +
+      '<path d="M60 40 C260 28 520 24 900 14 C860 22 560 32 300 38 C200 40 120 42 60 46 Z" fill="#fff" opacity=".3"/>' +
+      '<path d="M90 70 C300 62 560 58 820 50 C640 60 380 68 120 76 Z" fill="#fff" opacity=".2"/>' +
+      '<path d="M300 58 C500 52 700 48 940 40 C760 50 520 56 320 62 Z" fill="#0a1240" opacity=".12"/>' +
+      '<path d="M972 70 C984 66 998 70 996 78 C990 84 976 82 970 78 Z" fill="' + cor + '" opacity=".85"/>' +
+      '<path d="M940 84 C948 82 956 84 954 89 C948 92 940 90 940 84 Z" fill="' + cor + '" opacity=".7"/></svg>';
+  }
+
+  function calcular(dados) {
+    var linhas = dados.times.filter(function (t) { return CLUBES[t.cod]; }).map(function (t) {
+      var c = CLUBES[t.cod];
+      return { cod: t.cod, nome: c[0], pos: t.pos, pts: t.pts, escudo: t.escudo,
+        pp: c[1], cp: c[2], pe: Math.abs(c[1] - t.pos), ce: Math.abs(c[2] - t.pos) };
+    }).sort(function (a, b) { return a.pos - b.pos; });
+    var pt = 0, ct = 0, pw = 0, cw = 0, tie = 0;
+    linhas.forEach(function (l) { pt += l.pe; ct += l.ce; if (l.pe < l.ce) pw++; else if (l.ce < l.pe) cw++; else tie++; });
+    return { linhas: linhas, pt: pt, ct: ct, pw: pw, cw: cw, tie: tie, lider: ct < pt ? "c" : pt < ct ? "p" : null };
+  }
+
+  function seta(d) {
+    if (!d) return "";
+    return d > 0 ? '<span class="mv up" aria-label="subiu ' + d + '">▲' + d + '</span>' : '<span class="mv dn" aria-label="caiu ' + (-d) + '">▼' + (-d) + '</span>';
+  }
+
+  function totaisEm(pos) {
+    var p = 0, c = 0;
+    Object.keys(CLUBES).forEach(function (k) { p += Math.abs(CLUBES[k][1] - pos[k]); c += Math.abs(CLUBES[k][2] - pos[k]); });
+    return { p: p, c: c };
+  }
+
+  function mudanca(n) {
+    if (n > 0) return '<span class="dlt" style="color:var(--red)">' + n + ' a mais</span>';
+    if (n < 0) return '<span class="dlt" style="color:var(--ok)">' + (-n) + ' a menos</span>';
+    return '<span class="dlt" style="color:var(--soft)">igual</span>';
+  }
+
+  // Gráfico: uma linha para cada lado, um ponto por rodada encerrada
+  var PONTOS = [];
+  function grafico() {
+    var sec = $("chart-sec"), box = $("chart");
+    if (PONTOS.length < 2) { sec.hidden = true; return; }
+    sec.hidden = false;
+    var W = Math.max(box.clientWidth, 280), mob = W < 560, H = mob ? 230 : 300;
+    var m = { l: mob ? 30 : 40, r: mob ? 30 : 44, t: 14, b: 30 };
+    var w = W - m.l - m.r, h = H - m.t - m.b, n = PONTOS.length;
+    var vals = []; PONTOS.forEach(function (q) { vals.push(q.p, q.c); });
+    var vmin = Math.min.apply(null, vals), vmax = Math.max.apply(null, vals);
+    var pad = Math.max(2, Math.round((vmax - vmin) * 0.12));
+    var lo = Math.max(0, vmin - pad), hi = vmax + pad;
+    var passo = [1, 2, 5, 10, 20, 25, 50, 100].filter(function (st) { return (hi - lo) / st <= 5; })[0] || 100;
+    function X(i) { return m.l + i * w / (n - 1); }
+    function Y(v) { return m.t + (v - lo) / (hi - lo) * h; } // menos erros fica em cima
+    var g = "";
+    for (var v = Math.ceil(lo / passo) * passo; v <= hi; v += passo) {
+      g += '<line x1="' + m.l + '" x2="' + (W - m.r) + '" y1="' + Y(v) + '" y2="' + Y(v) + '" stroke="rgba(255,255,255,.08)"/>' +
+        '<text x="' + (m.l - 8) + '" y="' + (Y(v) + 4) + '" text-anchor="end">' + v + '</text>';
+    }
+    var cada = n <= 10 ? 1 : mob ? 5 : (n <= 20 ? 2 : 5);
+    PONTOS.forEach(function (q, i) {
+      var ultimo = i === n - 1;
+      if (!(i === 0 || ultimo || q.r % cada === 0)) return;
+      if (!ultimo && i !== 0 && n - 1 - i < (mob ? 3 : 2)) return; // não encostar no último rótulo
+      g += '<text x="' + X(i) + '" y="' + (H - 8) + '" text-anchor="middle">' + q.r + 'ª</text>';
+    });
+    function linha(k, cor) {
+      return '<path d="M' + PONTOS.map(function (q, i) { return X(i).toFixed(1) + "," + Y(q[k]).toFixed(1); }).join("L") +
+        '" fill="none" stroke="' + cor + '" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>';
+    }
+    var u = PONTOS[n - 1], yp = Y(u.p), yc = Y(u.c);
+    if (Math.abs(yp - yc) < 16) { var meio = (yp + yc) / 2, sh = yp <= yc ? -8 : 8; yp = meio + sh; yc = meio - sh; }
+    var lider = u.c < u.p ? "c" : "p";
+    g += (lider === "c" ? linha("p", COR.cyan) + linha("c", COR.mint) : linha("c", COR.mint) + linha("p", COR.cyan)) +
+      '<circle cx="' + X(n - 1) + '" cy="' + Y(u.p) + '" r="5" fill="' + COR.cyan + '"/><circle cx="' + X(n - 1) + '" cy="' + Y(u.c) + '" r="5" fill="' + COR.mint + '"/>' +
+      '<text x="' + (X(n - 1) + 10) + '" y="' + (yp + 5) + '" style="fill:' + COR.cyan + ';font-weight:800;font-size:15px">' + u.p + '</text>' +
+      '<text x="' + (X(n - 1) + 10) + '" y="' + (yc + 5) + '" style="fill:' + COR.mint + ';font-weight:800;font-size:15px">' + u.c + '</text>' +
+      '<line id="guia" x1="0" x2="0" y1="' + m.t + '" y2="' + (m.t + h) + '" stroke="rgba(255,255,255,.45)" stroke-dasharray="3 4" visibility="hidden"/>' +
+      '<rect x="' + m.l + '" y="0" width="' + w + '" height="' + H + '" fill="transparent" id="alvo"/>';
+    box.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" height="' + H + '" role="img" aria-label="Total de erros de Pedro e da Comunidade no fim de cada rodada">' + g + '</svg><div class="ctip" id="ctip"></div>';
+    var alvo = $("alvo"), guia = $("guia"), tip = $("ctip");
+    function mostrar(e) {
+      var r = box.getBoundingClientRect(), x = (e.clientX - r.left) * (W / r.width);
+      var i = Math.max(0, Math.min(n - 1, Math.round((x - m.l) / (w / (n - 1))))), q = PONTOS[i];
+      guia.setAttribute("x1", X(i)); guia.setAttribute("x2", X(i)); guia.setAttribute("visibility", "visible");
+      tip.innerHTML = "<b>Fim da " + q.r + "ª rodada</b><br>" + '<span style="color:#0a3be0">Pedro ' + q.p + "</span>&nbsp;&nbsp;" + '<span style="color:#008f57">Comunidade ' + q.c + "</span>";
+      tip.classList.add("on");
+      var px = X(i) * (r.width / W), tw = tip.offsetWidth;
+      tip.style.left = Math.min(Math.max(px - tw / 2, 0), r.width - tw) + "px";
+    }
+    function esconderG() { guia.setAttribute("visibility", "hidden"); tip.classList.remove("on"); }
+    alvo.addEventListener("pointermove", mostrar);
+    alvo.addEventListener("pointerdown", mostrar);
+    alvo.addEventListener("pointerleave", esconderG);
+  }
+  var redim;
+  window.addEventListener("resize", function () { clearTimeout(redim); redim = setTimeout(grafico, 150); });
+
+  function dica(lado, l) {
+    var quem = lado === "p" ? "Pedro" : "A Comunidade", quemMin = lado === "p" ? "Pedro" : "a Comunidade", outro = lado === "p" ? "a Comunidade" : "Pedro";
+    var pred = lado === "p" ? l.pp : l.cp, err = lado === "p" ? l.pe : l.ce, oerr = lado === "p" ? l.ce : l.pe;
+    if (err === 0 && oerr === 0) return quem + " colocou o " + l.nome + " em " + pred + "º, e ele está mesmo em " + l.pos + "º: nenhum erro. Pedro e Comunidade acertaram na mosca.";
+    var t = err === 0
+      ? quem + " colocou o " + l.nome + " em " + pred + "º, e ele está mesmo em " + l.pos + "º. Acertou em cheio: nenhum erro aqui!"
+      : quem + " colocou o " + l.nome + " em " + pred + "º. Hoje ele está em " + l.pos + "º. São " + err + " lugares de distância, então " + erros(err) + ".";
+    if (err < oerr) t += " O traço colorido embaixo do número mostra que " + quemMin + " errou menos que " + outro + " neste time.";
+    else if (err === oerr) t += " Aqui os dois erraram igual.";
+    else t += " Neste time, " + outro + " errou menos.";
+    return t;
+  }
+
+  function chip(lado, l) {
+    var err = lado === "p" ? l.pe : l.ce, oerr = lado === "p" ? l.ce : l.pe;
+    var t = esc(dica(lado, l));
+    var pred = lado === "p" ? l.pp : l.cp;
+    var cls = "ch" + (err === 0 ? " ok" : "") + (err < oerr ? (lado === "p" ? " wp" : " wc") : "");
+    var dentro = err === 0 ? CHECK : String(err);
+    return '<span class="er"><button type="button" class="' + cls + '" data-tip="' + t + '" aria-label="' + t + '">' + dentro + '<span class="u"></span></button><span class="mpv">previu ' + pred + 'º</span></span>';
+  }
+
+  function cartao(lado, r, final) {
+    var lider = r.lider === lado, tot = lado === "p" ? r.pt : r.ct;
+    var img = lado === "p"
+      ? '<img class="av p" src="' + (r.lider === "c" ? IMG.triste : IMG.feliz) + '" alt="Pedro">'
+      : '<img class="av c" src="' + IMG.eurao + '" alt="Eurão">';
+    var coroa = lider ? '<span class="crown">' + CROWN + (final ? "CAMPEÃO" : "LÍDER") + '</span>' : "";
+    return '<div class="side' + (lider ? " is-lead" : "") + '"><div class="face ' + lado + '">' + coroa + img +
+      '<div class="who"><div class="nm">' + (lado === "p" ? "PEDRO" : "COMUNIDADE") + '</div><div class="sc">' + tot + '<small>erros</small></div></div></div></div>';
+  }
+
+  function pct(p) { return (p - 1) / 19 * 100; }
+  function etiqueta(p, texto, bg, fg, topo) {
+    var x = p <= 3 ? "-12%" : p >= 18 ? "-88%" : "-50%";
+    return '<span class="tp" style="top:' + topo + 'px;left:' + pct(p).toFixed(2) + '%;transform:translateX(' + x + ');background:' + bg + ';color:' + fg + '">' + texto + '</span>';
+  }
+
+  function maiorErro(lado, r) {
+    var campo = lado === "p" ? "pe" : "ce", prev = lado === "p" ? "pp" : "cp";
+    var l = r.linhas.reduce(function (a, b) { return b[campo] > a[campo] ? b : a; }, r.linhas[0]);
+    var err = l[campo], pred = l[prev];
+    var corLado = lado === "p" ? COR.cyan : COR.mint;
+    var rot = lado === "p" ? "Maior erro do Pedro" : "Maior erro da Comunidade";
+    if (err === 0) return '<div class="miss" style="border-left:4px solid ' + corLado + '"><span class="miss-l" style="color:' + corLado + '">' + rot + '</span><p class="none" style="margin:0">Nenhum erro até agora!</p></div>';
+    var lo = Math.min(pred, l.pos), hi = Math.max(pred, l.pos), perto = hi - lo < 4;
+    var bg = lado === "p" ? COR.blue : COR.mint, fg = lado === "p" ? "#fff" : "#032a20";
+    return '<div class="miss" style="border-left:4px solid ' + corLado + '">' +
+      '<span class="miss-l" style="color:' + corLado + '">' + rot + '</span>' +
+      '<div class="miss-r">' + escudo(l.cod, l.escudo) +
+      '<div style="flex:1 1 auto;min-width:0"><div class="miss-n">' + l.nome + '</div><div class="miss-d">Previu ' + pred + 'º e hoje está em ' + l.pos + 'º</div></div>' +
+      '<span class="miss-err" aria-label="' + erros(err) + '">' + err + '</span></div>' +
+      '<div class="track' + (perto ? " near" : "") + '"><div class="rail"></div>' +
+      '<div class="seg" style="left:' + pct(lo).toFixed(2) + '%;width:' + (pct(hi) - pct(lo)).toFixed(2) + '%"></div>' +
+      '<span class="pin" style="left:' + pct(l.pos).toFixed(2) + '%"></span>' +
+      etiqueta(pred, "PREVISÃO " + pred + "º", bg, fg, 0) +
+      etiqueta(l.pos, "HOJE " + l.pos + "º", COR.gold, "#2a1a00", perto ? 66 : 0) + '</div></div>';
+  }
+
+  function naMosca(lado, r) {
+    var lista = r.linhas.filter(function (l) { return (lado === "p" ? l.pe : l.ce) === 0; });
+    var corLado = lado === "p" ? COR.cyan : COR.mint;
+    var chips = lista.length
+      ? lista.map(function (l) { return '<span class="cchip">' + escudo(l.cod, l.escudo) + l.nome + '</span>'; }).join("")
+      : '<span class="none">Nenhum acerto exato ainda</span>';
+    return '<div class="grp" style="border-left:4px solid ' + corLado + '"><div class="grp-h"><b style="color:' + corLado + '">' + lista.length + '</b><span>' + (lado === "p" ? "Pedro" : "Comunidade") + '</span></div><div class="chips">' + chips + '</div></div>';
+  }
+
+  function desenhar(dados) {
+    var r = calcular(dados);
+    if (r.linhas.length !== 20) return;
+    var final = !!dados.final;
+
+    var quando = dados.verificado || dados.atualizado;
+    $("upd-long").textContent = final ? "Temporada encerrada" : "Atualizado em " + dataBR(quando);
+    $("upd-short").textContent = "Atualizado em " + dataBR(quando, true);
+    var rod = $("rodada");
+    if (final) { rod.textContent = "Classificação final"; rod.hidden = false; }
+    else if (dados.rodada) { rod.textContent = "Rodada " + dados.rodada + " de 38"; rod.hidden = false; }
+
+    var gap = Math.abs(r.pt - r.ct);
+    if (r.lider) {
+      var palavra = r.lider === "c" ? "COMUNIDADE" : "PEDRO";
+      $("title").innerHTML = '<span class="brush">' + palavra + brush(r.lider === "c" ? COR.mint : COR.cyan) + '</span> <span class="nw">' + (final ? "VENCEU" : "NA FRENTE") + '</span>';
+      $("slab").textContent = "COM " + aMenos(gap);
+    } else {
+      $("title").innerHTML = '<span class="brush">EMPATE' + brush(COR.gold) + '</span>';
+      $("slab").textContent = "OS DOIS COM " + erros(r.pt).toUpperCase();
+    }
+
+    $("duel").innerHTML = cartao("p", r, final) + '<div class="vs" aria-hidden="true">VS</div>' + cartao("c", r, final);
+
+    $("bar").innerHTML = '<div style="flex:' + r.pw + ';background:' + COR.blue + '"></div><div style="flex:' + r.tie + ';background:rgba(255,255,255,.3)"></div><div style="flex:' + r.cw + ';background:' + COR.mint + '"></div>';
+    $("stats").innerHTML =
+      '<div class="stat"><b style="color:' + COR.cyan + '">' + r.pw + '</b><span>times em que<br> Pedro errou menos</span></div>' +
+      '<div class="stat"><b>' + r.tie + '</b><span>times em que<br> os dois empataram</span></div>' +
+      '<div class="stat"><b style="color:' + COR.mint + '">' + r.cw + '</b><span>times em que a<br> Comunidade errou menos</span></div>';
+
+    var H = dados.historico || [], base = null, nota = "";
+    if (H.length) {
+      var atual = {}; r.linhas.forEach(function (l) { atual[l.cod] = l.pos; });
+      var ult = H[H.length - 1];
+      var igual = Object.keys(CLUBES).every(function (k) { return atual[k] === ult.pos[k]; });
+      if (!igual) { base = ult.pos; nota = "Setas: quem subiu ou caiu desde o fim da " + ult.r + "ª rodada."; }
+      else if (H.length > 1) { base = H[H.length - 2].pos; nota = "Setas: quem subiu ou caiu na " + ult.r + "ª rodada."; }
+    }
+    $("mv-note").textContent = nota; $("mv-note").hidden = !base;
+    PONTOS = H.map(function (h) { var t = totaisEm(h.pos); return { r: h.r, p: t.p, c: t.c }; });
+    grafico();
+
+    $("rows").innerHTML = r.linhas.map(function (l) {
+      return '<tr><td class="ctr">' + (l.pos === 1 ? '<span class="p1">1</span>' : l.pos) + '</td>' +
+        '<th scope="row"><div class="club">' + escudo(l.cod, l.escudo) + '<div style="min-width:0"><div class="nr"><span class="n">' + l.nome + '</span>' + seta(base ? base[l.cod] - l.pos : 0) + '</div><div class="mp">' + l.pts + ' pts</div></div></div></th>' +
+        '<td class="ctr ptsc">' + l.pts + '</td>' +
+        '<td class="pc pc1 ctr pv">' + l.pp + 'º</td><td class="pc ctr">' + chip("p", l) + '</td>' +
+        '<td class="cc cc1 ctr pv">' + l.cp + 'º</td><td class="cc ctr">' + chip("c", l) + '</td></tr>';
+    }).join("");
+    var pill = '<span class="lead-pill">' + CROWN + (final ? "CAMPEÃO" : "LÍDER") + '</span>';
+    $("foot").innerHTML = '<tr><td></td><th scope="row" style="font:700 16px/1.1 \'Barlow\',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#c9d2ff">Total de erros</th><td class="ptsc"></td>' +
+      '<td class="pc pc1 ctr pv">' + (r.lider === "p" ? pill : "") + '</td><td class="pc ctr tot" style="color:' + (r.lider === "p" ? COR.gold : "#fff") + '">' + (r.lider === "p" ? '<span class="cm">' + CROWN + '</span>' : "") + r.pt + '</td>' +
+      '<td class="cc cc1 ctr pv">' + (r.lider === "c" ? pill : "") + '</td><td class="cc ctr tot" style="color:' + (r.lider === "c" ? COR.gold : "#fff") + '">' + (r.lider === "c" ? '<span class="cm">' + CROWN + '</span>' : "") + r.ct + '</td></tr>';
+
+    $("hits").innerHTML = naMosca("p", r) + naMosca("c", r);
+    $("misses").innerHTML = maiorErro("p", r) + maiorErro("c", r);
+  }
+
+  // Escudo que não carregar vira o círculo com as cores do clube
+  document.addEventListener("error", function (e) {
+    var el = e.target;
+    if (el && el.classList && el.classList.contains("crest")) {
+      var c = CLUBES[el.getAttribute("data-cod")];
+      if (!c) return;
+      var s = document.createElement("span");
+      s.className = "crest-f"; s.style.background = c[3]; s.style.color = c[4]; s.textContent = el.getAttribute("data-cod");
+      el.replaceWith(s);
+    }
+  }, true);
+
+  // Explicação ao passar o mouse (computador) ou tocar (celular)
+  var tip = $("tip"), atual = null;
+  function mostrar(el) {
+    atual = el;
+    tip.textContent = el.getAttribute("data-tip");
+    tip.classList.add("on");
+    var r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight, vw = document.documentElement.clientWidth;
+    var left = Math.min(Math.max(r.left + r.width / 2 - w / 2, 12), vw - w - 12);
+    var top = r.top - h - 12;
+    if (top < 12) top = r.bottom + 12;
+    tip.style.left = left + "px"; tip.style.top = top + "px";
+  }
+  function esconder() { atual = null; tip.classList.remove("on"); }
+  var rows = $("rows");
+  rows.addEventListener("pointerover", function (e) { var b = e.target.closest("[data-tip]"); if (b && e.pointerType === "mouse") mostrar(b); });
+  rows.addEventListener("pointerout", function (e) { var b = e.target.closest("[data-tip]"); if (b && e.pointerType === "mouse" && !b.contains(e.relatedTarget)) esconder(); });
+  rows.addEventListener("click", function (e) { var b = e.target.closest("[data-tip]"); if (!b) return; if (atual === b) esconder(); else mostrar(b); e.stopPropagation(); });
+  rows.addEventListener("focusin", function (e) { var b = e.target.closest("[data-tip]"); if (b && b.matches(":focus-visible")) mostrar(b); });
+  rows.addEventListener("focusout", esconder);
+  document.addEventListener("click", function () { if (atual) esconder(); });
+  window.addEventListener("scroll", function () { if (atual) esconder(); }, { passive: true });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") esconder(); });
+  if (window.matchMedia && window.matchMedia("(hover: none)").matches) $("hint").textContent = "Toque nos números para entender";
+
+  // Como funciona
+  var help = $("help");
+  $("help-open").addEventListener("click", function () { if (help.showModal) help.showModal(); else help.setAttribute("open", ""); });
+  $("help-close").addEventListener("click", function () { help.close ? help.close() : help.removeAttribute("open"); });
+  help.addEventListener("click", function (e) { if (e.target === help) help.close(); });
+
+  // Desenha a reserva na hora e depois troca pela versão mais nova
+  desenhar(RESERVA);
+  var ctrl = window.AbortController ? new AbortController() : null;
+  var prazo = setTimeout(function () { if (ctrl) ctrl.abort(); }, 8000);
+  fetch(FONTE, { cache: "no-cache", signal: ctrl ? ctrl.signal : undefined })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      clearTimeout(prazo);
+      if (d && d.times && d.times.length === 20 && ((d.verificado || d.atualizado || "") >= (RESERVA.verificado || RESERVA.atualizado || ""))) desenhar(d);
+    })
+    .catch(function () { clearTimeout(prazo); });
+})();
+</script>
+</body>
+</html>
