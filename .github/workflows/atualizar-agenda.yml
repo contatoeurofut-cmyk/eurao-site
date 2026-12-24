@@ -1,0 +1,43 @@
+name: Atualizar agenda
+
+on:
+  schedule:
+    # A cada 15 minutos (horário UTC), fora dos minutos redondos, quando o GitHub atrasa mais.
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch: # botão "Run workflow" na aba Actions, para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agenda
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Ler a planilha e buscar os jogos
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+        run: python scripts/atualizar_agenda.py
+
+      - name: Salvar no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/agenda.json
+          if git diff --staged --quiet; then
+            echo "Nada mudou."
+          else
+            git commit -m "Agenda atualizada"
+            git pull --rebase
+            git push
+          fi

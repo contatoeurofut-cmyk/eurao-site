@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda | Comentários do Eurão</title>
+<meta name="description" content="Os jogos que viram vídeo no canal Comentários do Eurão, no horário de quem visita.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#060a1d;color:#fff;font-family:'Archivo',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:#fff;text-decoration:none}
+  .fundo{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+  main{position:relative;z-index:1;max-width:820px;margin:0 auto;padding:56px 24px 72px}
+  header{display:flex;flex-direction:column;gap:28px;margin-bottom:40px}
+  .logo{height:64px;width:auto;max-width:280px;object-fit:contain;object-position:left center;display:block}
+  .logo-texto{font-size:22px;font-weight:900;font-stretch:105%;letter-spacing:.01em}
+  .topo{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px}
+  h1{margin:0;font-size:72px;line-height:.9;font-weight:900;font-stretch:112%;letter-spacing:-.02em}
+  .intro{display:flex;flex-direction:column;gap:6px;margin-bottom:6px;max-width:320px;font-size:14px;line-height:1.45;color:rgba(255,255,255,.62)}
+  .intro p{margin:0}.intro p:first-child{color:#fff;font-weight:600}
+  .canal{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:26px 28px;margin-bottom:56px;background:#d4004a;border-radius:4px;transition:background .15s}
+  .canal:hover{background:#b8003f}
+  .canal-a{display:flex;align-items:center;gap:18px}
+  .canal-b{display:flex;flex-direction:column;gap:4px}
+  .canal-t{font-size:26px;font-weight:900;font-stretch:105%;line-height:1;letter-spacing:.01em}
+  .canal-s{font-size:15px;font-weight:600}
+  h2{margin:0 0 4px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+  .sec{margin-bottom:64px}
+  .dia{padding:28px 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5)}
+  .linha{display:grid;grid-template-columns:112px minmax(0,1fr) 220px;align-items:center;column-gap:24px;padding:18px 0;border-top:1px solid rgba(255,255,255,.1)}
+  .grande{font-size:34px;font-weight:700;font-stretch:70%;font-variant-numeric:tabular-nums;line-height:1}
+  .pequeno{font-size:11px;color:rgba(255,255,255,.45);margin-top:6px;font-variant-numeric:tabular-nums}
+  .vivo{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#ff3d7a;margin-top:6px}
+  .comp{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:6px}
+  .times{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:20px;font-weight:600;line-height:1.25}
+  .time{display:inline-flex;align-items:center;gap:10px}
+  .x{color:rgba(255,255,255,.4);font-weight:400}
+  .escudo{width:28px;height:28px;flex:none;object-fit:contain}
+  .sigla{width:28px;height:28px;flex:none;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);display:inline-flex;align-items:center;justify-content:center;font-size:8px;font-weight:800;color:rgba(255,255,255,.75)}
+  .lado{justify-self:end;text-align:right}
+  .status{font-size:16px;font-weight:800}
+  .status.confirmado{color:#00ff99}.status.planejado{color:rgba(255,255,255,.78)}
+  .video{display:inline-flex;align-items:center;gap:14px;min-height:44px}
+  .thumb{display:block;width:128px;height:72px;border-radius:6px;object-fit:cover;background:#0d1430}
+  .assista{font-size:15px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px}
+  .video:hover .assista{color:#00c7fe}
+  .botao-wrap{border-top:1px solid rgba(255,255,255,.1);padding-top:32px;display:flex;justify-content:center}
+  .botao{min-height:48px;padding:0 28px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:0;font:800 13px 'Archivo',sans-serif;letter-spacing:.18em;cursor:pointer}
+  .botao:hover{border-color:#fff}
+  .aviso{padding:28px 0;color:rgba(255,255,255,.6);font-size:15px;border-top:1px solid rgba(255,255,255,.1)}
+  footer{font-size:13px;color:rgba(255,255,255,.5)}
+  footer a{border-bottom:1px solid #00c7fe}
+  @media (max-width:640px){
+    main{padding:40px 18px 56px}
+    h1{font-size:56px}
+    .linha{grid-template-columns:84px minmax(0,1fr);column-gap:16px;row-gap:12px}
+    .grande{font-size:30px}
+    .canal-seta{display:none}
+    .lado{grid-column:1/-1;justify-self:start;text-align:left}
+    .canal{padding:22px 20px}.canal-t{font-size:20px}.canal-s{font-size:13px}
+    .times{font-size:18px}
+  }
+  @media (prefers-reduced-motion:reduce){.canal{transition:none}}
+</style>
+</head>
+<body>
+<svg class="fundo" aria-hidden="true" viewBox="0 0 1280 1300" preserveAspectRatio="xMidYMin slice">
+  <path d="M1120 40 L1150 150 L1260 180 L1150 210 L1120 320 L1090 210 L980 180 L1090 150 Z" fill="#0d3dff" opacity="0.16"/>
+  <path d="M1010 260 L1022 304 L1066 316 L1022 328 L1010 372 L998 328 L954 316 L998 304 Z" fill="#0be8d6" opacity="0.12"/>
+  <path d="M90 820 L118 924 L222 952 L118 980 L90 1084 L62 980 L-42 952 L62 924 Z" fill="#0c75e8" opacity="0.12"/>
+  <path d="M200 1120 L208 1150 L238 1158 L208 1166 L200 1196 L192 1166 L162 1158 L192 1150 Z" fill="#00c7fe" opacity="0.14"/>
+</svg>
+<main>
+  <header>
+    <img class="logo" src="logo-comentarios-eurao.png" alt="Comentários do Eurão" onerror="this.outerHTML='<span class=&quot;logo-texto&quot;>Comentários do Eurão</span>'">
+    <div class="topo">
+      <h1>Agenda</h1>
+      <div class="intro">
+        <p>Os jogos que viram vídeo no canal.</p>
+        <p id="fuso">Horário local.</p>
+        <p>O vídeo sai cerca de 1 hora após o fim do jogo.</p>
+      </div>
+    </div>
+  </header>
+
+  <a class="canal" href="https://www.youtube.com/@ComentariosEurao" target="_blank" rel="noopener">
+    <span class="canal-a">
+      <svg aria-hidden="true" viewBox="0 0 48 34" width="48" height="34" style="flex:none"><rect x="1.5" y="1.5" width="45" height="31" rx="9" fill="none" stroke="#fff" stroke-width="3"/><path d="M19 10l13 7-13 7z" fill="#fff"/></svg>
+      <span class="canal-b"><span class="canal-t">INSCREVA-SE NO CANAL</span><span class="canal-s">youtube.com/@ComentariosEurao</span></span>
+    </span>
+    <svg class="canal-seta" aria-hidden="true" viewBox="0 0 24 24" width="30" height="30" style="flex:none"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="square"/></svg>
+  </a>
+
+  <section class="sec" aria-labelledby="h-prox">
+    <h2 id="h-prox" style="color:#00c7fe">Próximos</h2>
+    <div id="proximos"><div class="aviso">Carregando a agenda…</div></div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-enc">
+    <h2 id="h-enc" style="color:rgba(255,255,255,.75)">Encerrados</h2>
+    <div id="encerrados"></div>
+    <div id="antigos" hidden></div>
+    <div class="botao-wrap" id="botao-wrap" hidden><button type="button" class="botao" id="botao">CARREGAR ANTIGOS</button></div>
+  </section>
+
+  <footer>Vídeos completos em <a href="https://www.youtube.com/@ComentariosEurao" target="_blank" rel="noopener">youtube.com/@ComentariosEurao</a></footer>
+</main>
+
+<script>
+(function () {
+  var DADOS = 'https://raw.githubusercontent.com/contatoeurofut-cmyk/eurao-site/main/data/agenda.json';
+  var SEMANA = 7 * 864e5;
+  var agora = Date.now();
+
+  // Fuso de quem visita
+  var fuso = 'UTC';
+  try { fuso = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'; } catch (e) {}
+  var cidade = fuso.split('/').pop().replace(/_/g, ' ');
+  var dif = -new Date().getTimezoneOffset() / 60;
+  var utc = 'UTC' + (dif >= 0 ? '+' : '\u2212') + Math.abs(dif);
+  document.getElementById('fuso').textContent = cidade === 'UTC' ? 'Horário UTC.' : 'Horário de ' + cidade + ' (' + utc + ').';
+
+  function esc(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function chaveDia(t) { return new Date(t).toDateString(); }
+  function rotuloDia(t) {
+    var completo = new Date(t).toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' });
+    var resto = completo.split(', ').pop();
+    if (chaveDia(t) === chaveDia(agora)) return 'Hoje, ' + resto;
+    if (chaveDia(t) === chaveDia(agora + 864e5)) return 'Amanhã, ' + resto;
+    if (chaveDia(t) === chaveDia(agora - 864e5)) return 'Ontem, ' + resto;
+    return completo;
+  }
+  function hora(t) { return new Date(t).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }); }
+  function idYoutube(u) {
+    var m = String(u || '').match(/(?:youtu\.be\/|[?&]v=|\/shorts\/|\/live\/|\/embed\/)([A-Za-z0-9_-]{11})/);
+    return m ? m[1] : null;
+  }
+  function escudo(url, sigla, nome) {
+    var s = esc(sigla || nome.slice(0, 3).toUpperCase());
+    if (url) return '<img class="escudo" src="' + esc(url) + '" alt="" loading="lazy" onerror="this.outerHTML=\'<span class=&quot;sigla&quot; aria-hidden=&quot;true&quot;>' + s + '</span>\'">';
+    return '<span class="sigla" aria-hidden="true">' + s + '</span>';
+  }
+  function statusHtml(j) {
+    return j.status === 'confirmado'
+      ? '<span class="status confirmado">confirmado \u2705</span>'
+      : '<span class="status planejado">planejado \u23f3</span>';
+  }
+  function videoHtml(j) {
+    var id = idYoutube(j.video);
+    var thumb = id ? '<img class="thumb" src="https://i.ytimg.com/vi/' + id + '/mqdefault.jpg" alt="" loading="lazy">' : '';
+    return '<a class="video" href="' + esc(j.video) + '" target="_blank" rel="noopener" aria-label="Assista ao vídeo de ' + esc(j.mandante) + ' x ' + esc(j.visitante) + '">' + thumb +
+      '<span class="assista">assista <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg></span></a>';
+  }
+  function linhaHtml(j) {
+    var esquerda;
+    if (j.encerrado) {
+      esquerda = '<div><div class="grande">' + esc(j.golsMandante) + '\u2013' + esc(j.golsVisitante) + '</div><div class="pequeno">fim, ' + hora(j.t) + '</div></div>';
+    } else {
+      esquerda = '<div><div class="grande">' + hora(j.t) + '</div>' + (j.aoVivo ? '<div class="vivo">ao vivo</div>' : '') + '</div>';
+    }
+    var meio = '<div style="min-width:0">' + (j.competicao ? '<div class="comp">' + esc(j.competicao) + '</div>' : '') +
+      '<div class="times"><span class="time">' + escudo(j.escudoMandante, j.siglaMandante, j.mandante) + esc(j.mandante) + '</span>' +
+      '<span class="x">x</span><span class="time">' + escudo(j.escudoVisitante, j.siglaVisitante, j.visitante) + esc(j.visitante) + '</span></div></div>';
+    var lado = '<div class="lado">' + (j.encerrado && j.video ? videoHtml(j) : statusHtml(j)) + '</div>';
+    return '<div class="linha">' + esquerda + meio + lado + '</div>';
+  }
+  function lista(jogos) {
+    var html = '', ultimo = null;
+    jogos.forEach(function (j) {
+      var k = chaveDia(j.t);
+      if (k !== ultimo) { html += '<div class="dia">' + esc(rotuloDia(j.t)) + '</div>'; ultimo = k; }
+      html += linhaHtml(j);
+    });
+    return html;
+  }
+
+  fetch(DADOS + '?t=' + Math.floor(agora / 60000), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      var jogos = (d.jogos || []).map(function (j) { j.t = Date.parse(j.inicio); return j; }).filter(function (j) { return !isNaN(j.t); });
+      // Um jogo sem placar cujo horário já passou há mais de 3 horas conta como encerrado (placar ainda não chegou)
+      var proximos = jogos.filter(function (j) { return !j.encerrado && j.t > agora - 3 * 3600e3; }).sort(function (a, b) { return a.t - b.t; });
+      var feitos = jogos.filter(function (j) { return proximos.indexOf(j) < 0; }).sort(function (a, b) { return b.t - a.t; });
+      var recentes = feitos.filter(function (j) { return j.t >= agora - SEMANA; });
+      var antigos = feitos.filter(function (j) { return j.t < agora - SEMANA; });
+
+      document.getElementById('proximos').innerHTML = proximos.length ? lista(proximos) : '<div class="aviso">Nenhum jogo marcado por enquanto. Volte mais tarde!</div>';
+      document.getElementById('encerrados').innerHTML = recentes.length ? lista(recentes) : '<div class="aviso">Nenhum jogo nos últimos 7 dias.</div>';
+      if (antigos.length) {
+        var caixa = document.getElementById('antigos');
+        caixa.innerHTML = lista(antigos);
+        var wrap = document.getElementById('botao-wrap'), botao = document.getElementById('botao');
+        wrap.hidden = false;
+        botao.addEventListener('click', function () {
+          caixa.hidden = !caixa.hidden;
+          botao.textContent = caixa.hidden ? 'CARREGAR ANTIGOS' : 'OCULTAR ANTIGOS';
+        });
+      }
+    })
+    .catch(function () {
+      document.getElementById('proximos').innerHTML = '<div class="aviso">Não foi possível carregar a agenda agora. Tente de novo em alguns minutos.</div>';
+    });
+})();
+</script>
+</body>
+</html>

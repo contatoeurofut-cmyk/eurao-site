@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Conferir agenda | Eurão</title>
+<style>
+  body{margin:0;background:#060a1d;color:#fff;font-family:system-ui,sans-serif}
+  main{max-width:720px;margin:0 auto;padding:48px 20px}
+  h1{margin:0 0 8px;font-size:28px}
+  p{color:rgba(255,255,255,.7);line-height:1.5}
+  ul{list-style:none;padding:0;margin:24px 0}
+  li{padding:16px 0;border-top:1px solid rgba(255,255,255,.12)}
+  .n{font-weight:800;color:#00c7fe}
+  .link{word-break:break-all;color:rgba(255,255,255,.85)}
+  .motivo{font-size:14px;color:#ffb3c9;margin-top:4px}
+  .ok{color:#00ff99;font-weight:700}
+  a{color:#00c7fe}
+</style>
+</head>
+<body>
+<main>
+  <h1>Conferir agenda</h1>
+  <p>Linhas da planilha que o robô não conseguiu transformar em jogo. Elas não aparecem na <a href="../">Agenda</a> até serem corrigidas: troque o link ou preencha as colunas cinzas (data, hora, mandante, visitante, competicao).</p>
+  <div id="lista"><p>Carregando…</p></div>
+  <p id="hora"></p>
+</main>
+<script>
+fetch('https://raw.githubusercontent.com/contatoeurofut-cmyk/eurao-site/main/data/agenda.json?t=' + Date.now(), { cache: 'no-store' })
+  .then(function (r) { return r.json(); })
+  .then(function (d) {
+    var el = document.getElementById('lista');
+    var p = d.pendentes || [];
+    if (!p.length) { el.innerHTML = '<p class="ok">Tudo certo: nenhuma linha pendente.</p>'; }
+    else {
+      var ul = document.createElement('ul');
+      p.forEach(function (x) {
+        var li = document.createElement('li');
+        li.innerHTML = '<div><span class="n">Linha ' + x.linha + '</span></div><div class="link"></div><div class="motivo"></div>';
+        li.querySelector('.link').textContent = x.link || '(sem link)';
+        li.querySelector('.motivo').textContent = x.motivo;
+        ul.appendChild(li);
+      });
+      el.innerHTML = ''; el.appendChild(ul);
+    }
+    if (d.atualizado) document.getElementById('hora').textContent = 'Última mudança: ' + new Date(d.atualizado).toLocaleString('pt-BR');
+  })
+  .catch(function () { document.getElementById('lista').innerHTML = '<p>Não foi possível carregar agora.</p>'; });
+</script>
+</body>
+</html>
