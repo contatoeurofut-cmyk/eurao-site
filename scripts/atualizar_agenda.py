@@ -132,11 +132,12 @@ def encontrar(link, partidas, agora):
     palavras = palavras_do_link(link)
     if not palavras:
         return None
+    # Em quantos CLUBES diferentes cada palavra aparece (um clube joga várias vezes na janela)
+    clubes = {m[lado].get("name") for m in partidas for lado in ("homeTeam", "awayTeam")}
     contagem = {}
-    for m in partidas:
-        for lado in ("homeTeam", "awayTeam"):
-            for p in set(p for p in normalizar(m[lado].get("name")) if p not in GENERICAS):
-                contagem[p] = contagem.get(p, 0) + 1
+    for nome_clube in clubes:
+        for p in set(p for p in normalizar(nome_clube) if p not in GENERICAS):
+            contagem[p] = contagem.get(p, 0) + 1
     candidatos = []
     for m in partidas:
         casa = melhor_forma(palavras, formas_do_time(m["homeTeam"], contagem))
