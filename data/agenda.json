@@ -53,13 +53,81 @@
    "status": "planejado",
    "video": "",
    "linha": 4
+  },
+  {
+   "id": 560737,
+   "inicio": "2027-01-06T19:30:00Z",
+   "mandante": "Fulham",
+   "visitante": "Tottenham",
+   "siglaMandante": "FUL",
+   "siglaVisitante": "TOT",
+   "escudoMandante": "https://crests.football-data.org/63.png",
+   "escudoVisitante": "https://crests.football-data.org/73.png",
+   "competicao": "Premier League",
+   "encerrado": false,
+   "aoVivo": false,
+   "golsMandante": null,
+   "golsVisitante": null,
+   "status": "planejado",
+   "video": "",
+   "linha": 6
+  },
+  {
+   "id": 558458,
+   "inicio": "2027-01-09T17:00:00Z",
+   "mandante": "Roma",
+   "visitante": "Milan",
+   "siglaMandante": "ROM",
+   "siglaVisitante": "MIL",
+   "escudoMandante": "https://crests.football-data.org/100.png",
+   "escudoVisitante": "https://crests.football-data.org/98.png",
+   "competicao": "Serie A",
+   "encerrado": false,
+   "aoVivo": false,
+   "golsMandante": null,
+   "golsVisitante": null,
+   "status": "planejado",
+   "video": "",
+   "linha": 7
+  },
+  {
+   "id": 558453,
+   "inicio": "2027-01-10T19:45:00Z",
+   "mandante": "Inter",
+   "visitante": "Juventus",
+   "siglaMandante": "INT",
+   "siglaVisitante": "JUV",
+   "escudoMandante": "https://crests.football-data.org/108.png",
+   "escudoVisitante": "https://crests.football-data.org/109.png",
+   "competicao": "Serie A",
+   "encerrado": false,
+   "aoVivo": false,
+   "golsMandante": null,
+   "golsVisitante": null,
+   "status": "planejado",
+   "video": "",
+   "linha": 8
   }
  ],
- "pendentes": [],
+ "pendentes": [
+  {
+   "linha": 5,
+   "link": "https://www.sofascore.com/pt/football/match/tottenham-hotspur-manchester-city/rI#id:16363765",
+   "motivo": "jogo não encontrado; preencha as colunas cinzas"
+  },
+  {
+   "linha": 9,
+   "link": "https://www.sofascore.com/pt/football/match/mansfield-town-tottenham-hotspur/Isvb#id:17510449",
+   "motivo": "jogo não encontrado; preencha as colunas cinzas"
+  }
+ ],
  "vinculos": {
   "bournemouth otpndwrc tottenham udg08ohm": 560709,
   "manchester united ppjdr086 nottingham usushczr": 560703,
-  "brighton 2xrrecc3 tottenham udg08ohm": 560719
+  "brighton 2xrrecc3 tottenham udg08ohm": 560719,
+  "fulham tottenham hotspur ist 16363774": 560737,
+  "as roma ac milan rdbsceb 16285165": 558458,
+  "inter juventus mdbsxdb 16285159": 558453
  },
- "atualizado": "2026-12-24T02:19:59Z"
+ "atualizado": "2026-12-25T13:55:52Z"
 }
