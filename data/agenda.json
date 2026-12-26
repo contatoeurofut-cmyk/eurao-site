@@ -55,6 +55,24 @@
    "linha": 4
   },
   {
+   "id": 560731,
+   "inicio": "2027-01-03T16:30:00Z",
+   "mandante": "Manchester City",
+   "visitante": "Tottenham",
+   "siglaMandante": "MCI",
+   "siglaVisitante": "TOT",
+   "escudoMandante": "https://crests.football-data.org/65.png",
+   "escudoVisitante": "https://crests.football-data.org/73.png",
+   "competicao": "Premier League",
+   "encerrado": false,
+   "aoVivo": false,
+   "golsMandante": null,
+   "golsVisitante": null,
+   "status": "planejado",
+   "video": "",
+   "linha": 5
+  },
+  {
    "id": 560737,
    "inicio": "2027-01-06T19:30:00Z",
    "mandante": "Fulham",
@@ -111,11 +129,6 @@
  ],
  "pendentes": [
   {
-   "linha": 5,
-   "link": "https://www.sofascore.com/pt/football/match/tottenham-hotspur-manchester-city/rI#id:16363765",
-   "motivo": "jogo não encontrado; preencha as colunas cinzas"
-  },
-  {
    "linha": 9,
    "link": "https://www.sofascore.com/pt/football/match/mansfield-town-tottenham-hotspur/Isvb#id:17510449",
    "motivo": "jogo não encontrado; preencha as colunas cinzas"
@@ -127,7 +140,8 @@
   "brighton 2xrrecc3 tottenham udg08ohm": 560719,
   "fulham tottenham hotspur ist 16363774": 560737,
   "as roma ac milan rdbsceb 16285165": 558458,
-  "inter juventus mdbsxdb 16285159": 558453
+  "inter juventus mdbsxdb 16285159": 558453,
+  "tottenham hotspur manchester city ri 16363765": 560731
  },
- "atualizado": "2026-12-25T13:55:52Z"
+ "atualizado": "2026-12-26T01:00:32Z"
 }
