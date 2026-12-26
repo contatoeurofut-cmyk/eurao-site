@@ -10,10 +10,10 @@
    "escudoMandante": "https://crests.football-data.org/73.png",
    "escudoVisitante": "https://crests.football-data.org/bournemouth.png",
    "competicao": "Premier League",
-   "encerrado": true,
+   "encerrado": false,
    "aoVivo": false,
-   "golsMandante": 1,
-   "golsVisitante": 0,
+   "golsMandante": null,
+   "golsVisitante": null,
    "status": "confirmado",
    "video": "https://youtu.be/p1LqGiGicMI",
    "linha": 2
@@ -143,5 +143,5 @@
   "inter juventus mdbsxdb 16285159": 558453,
   "tottenham hotspur manchester city ri 16363765": 560731
  },
- "atualizado": "2026-12-26T19:07:51Z"
+ "atualizado": "2026-12-26T19:53:50Z"
 }
