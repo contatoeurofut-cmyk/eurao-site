@@ -30,8 +30,8 @@
   {
    "cod": "LIV",
    "pos": 4,
-   "pts": 29,
-   "j": 16,
+   "pts": 30,
+   "j": 17,
    "sg": 7,
    "escudo": "https://crests.football-data.org/64.png"
   },
@@ -60,20 +60,20 @@
    "escudo": "https://crests.football-data.org/402.png"
   },
   {
-   "cod": "NEW",
+   "cod": "HUL",
    "pos": 8,
+   "pts": 25,
+   "j": 17,
+   "sg": 6,
+   "escudo": "https://crests.football-data.org/322.png"
+  },
+  {
+   "cod": "NEW",
+   "pos": 9,
    "pts": 25,
    "j": 16,
    "sg": 4,
    "escudo": "https://crests.football-data.org/67.png"
-  },
-  {
-   "cod": "HUL",
-   "pos": 9,
-   "pts": 24,
-   "j": 16,
-   "sg": 6,
-   "escudo": "https://crests.football-data.org/322.png"
   },
   {
    "cod": "CHE",
@@ -566,6 +566,6 @@
    }
   }
  ],
- "atualizado": "2026-12-26T17:40:30Z",
- "verificado": "2026-12-26T18:51:56Z"
+ "atualizado": "2026-12-26T19:43:48Z",
+ "verificado": "2026-12-26T19:43:48Z"
 }
