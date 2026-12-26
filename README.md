@@ -1,9 +1,22 @@
 # eurao-site
 
-Eurão's website: Eurarquia (live G/A ranking) and, later, Eurão d'Or.
+O site do Eurão (eurao.com.br) e os robôs que mantêm os dados atualizados.
 
-- `scripts/besoccer_test.py`: one-off test of reading BeSoccer from GitHub's servers.
-- `.github/workflows/besoccer-test.yml`: runs that test from the Actions tab ("Run workflow").
-- `scripts/atualizar_tabela_pl.py` + `.github/workflows/atualizar-tabela-pl.yml`: every hour, fetches the Premier League table from football-data.org (secret `FOOTBALL_DATA_API_KEY`) and saves `data/pl-tabela.json` when it changes. The Previsão PL page (eurao.com.br/previsao) reads that file.
-- `scripts/atualizar_agenda.py` + `.github/workflows/atualizar-agenda.yml`: every 15 minutes, reads the "Eurão Agenda" Google Sheet (published CSV), finds each linked match in football-data.org and saves `data/agenda.json`. The Agenda page (eurao.com.br/agenda) reads that file; rows the job can't match are listed at eurao.com.br/agenda/conferir.
-- `site/`: the whole website as it goes to Cloudflare (home page, euraodor, previsao, agenda). Zip the contents of this folder to publish.
+## Site
+
+- `site/`: o site inteiro, publicado automaticamente pelo Cloudflare a cada mudança nesta pasta.
+  - `index.html`: página inicial.
+  - `euraodor/`: Eurão d'Or (os votos de cada mês ficam no bloco `DATA` dentro da página).
+  - `previsao/`: Previsão PL, Pedro contra a Comunidade.
+  - `agenda/`: Agenda do Comentários do Eurão; `agenda/conferir/` lista linhas da planilha que o robô não entendeu.
+  - `404.html`: página de endereço inválido.
+  - `img/`: logo, ícones, fundo de estrelas e imagens de compartilhamento (`og-*.jpg`).
+- `wrangler.jsonc`: configuração do Cloudflare (publica a pasta `site`, usa `404.html` para endereços inválidos).
+- O Cloudflare só publica de novo quando algo dentro de `site/` muda; as gravações de dados dos robôs não geram publicação.
+
+## Robôs (GitHub Actions)
+
+- `atualizar-tabela-pl.yml` + `scripts/atualizar_tabela_pl.py`: a cada hora, busca a tabela da Premier League na football-data.org (secret `FOOTBALL_DATA_API_KEY`) e grava `data/pl-tabela.json`, que a Previsão PL lê.
+- `atualizar-agenda.yml` + `scripts/atualizar_agenda.py`: a cada 15 minutos, lê a planilha "Eurão Agenda" (CSV publicado), encontra cada jogo na football-data.org e grava `data/agenda.json`, que a Agenda e a página inicial leem.
+
+As páginas leem os arquivos de `data/` direto do GitHub, então os números mudam sem precisar publicar o site de novo.

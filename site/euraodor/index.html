@@ -22,7 +22,9 @@ button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .logo{display:inline-flex;flex-direction:column;gap:6px;font:700 28px/.95 'Playfair Display',serif;color:#fff;text-decoration:none}
 .logo img{display:block;height:24px;width:auto}
 .ig{font-size:13px;color:var(--mut);text-decoration:none}.ig b{color:var(--gold2)}.ig:hover b{text-decoration:underline}
-.nav{display:flex;align-items:baseline;gap:26px;margin-top:26px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+.nav{display:flex;align-items:baseline;gap:26px;margin-top:14px;overflow-x:auto;padding:16px 16px 10px 2px;scrollbar-width:none}
+.nav button.cur{position:relative}
+.nav button.cur::after{content:'NOVO';position:absolute;top:-13px;right:-15px;padding:3px 5px 2px;background:#e0102b;color:#fff;font:700 9px/1 Inter,sans-serif;letter-spacing:.08em;pointer-events:none}
 .nav::-webkit-scrollbar,.pills::-webkit-scrollbar{display:none}
 .nav button{font:500 20px 'Playfair Display',serif;color:var(--mut);white-space:nowrap;padding-bottom:6px;border-bottom:3px solid transparent;transition:color .2s}
 .nav button:hover{color:#fff}.nav button.on{color:#fff;border-color:var(--gold)}
@@ -64,7 +66,8 @@ h2{font:700 clamp(28px,5vw,40px) 'Playfair Display',serif;color:#fff;margin:44px
 .mr{display:grid;grid-template-columns:150px 1fr 280px 70px;align-items:baseline;gap:8px;width:100%;padding:14px 16px;border-bottom:1px solid rgba(255,210,63,.18);transition:background-color .2s}
 .mr:hover{background:rgba(255,193,7,.1)}
 .mm{font:italic 500 26px 'Playfair Display',serif;color:#fff}.mn{font:italic 900 44px/1 'Barlow Condensed';color:var(--gold2);text-transform:uppercase}
-.ms{font:400 13px Inter;color:#e9c98a}.mp{font:italic 900 32px 'Barlow Condensed';text-align:right}
+.ms{font:400 13px Inter;color:#e9c98a;display:flex;flex-wrap:wrap;column-gap:16px;row-gap:2px}.ms b{font-weight:700;color:#fff3c4}
+.vh em{font-style:normal;opacity:.6;margin-left:6px}.mp{font:italic 900 32px 'Barlow Condensed';text-align:right}
 .scroll{overflow-x:auto;border:1px solid rgba(255,210,63,.25)}
 .vt{min-width:760px}.vh,.vr{display:grid;grid-template-columns:230px 1fr 1fr 1fr;align-items:center}
 .vh{font:500 13px Inter;color:var(--mut);padding:10px 14px;background:rgba(11,6,4,.6)}
@@ -78,14 +81,30 @@ h2{font:700 clamp(28px,5vw,40px) 'Playfair Display',serif;color:#fff;margin:44px
 .more{display:block;margin:22px auto 0;background:var(--gold);color:var(--dk);font:italic 900 22px 'Barlow Condensed';text-transform:uppercase;padding:10px 28px 8px}
 .ft{margin-top:56px;text-align:center;font-size:13px;color:#b98a4a;line-height:1.7}.ft a{color:var(--gold2)}
 @media(max-width:720px){
- .hd{display:none}.c{display:none}.vs{display:inline}
+ .hd{display:none}.c{display:none}.vs{display:block;margin-top:2px}
  .row{grid-template-columns:34px 46px 1fr auto;gap:8px;padding:0 12px}.pt{font-size:34px}.row.top .pt{font-size:42px}
  .mr{grid-template-columns:1fr auto;row-gap:2px}.mm{grid-column:1/-1;font-size:20px}.mn{font-size:36px}.ms{grid-column:1;grid-row:3}.mp{grid-row:2;grid-column:2}
- .ph{display:none}.nav{gap:20px}.hero{min-height:200px}
+ .ph{display:none}.hero{min-height:200px}
+ .nav{gap:14px 20px;flex-wrap:wrap;overflow:visible}
+ .nav::after{content:'';flex-basis:100%;order:98}
+ .nav .all{order:99;margin-left:0}
 }
 @media(prefers-reduced-motion:reduce){.fade{animation:none}}
 </style>
 <style id="hl"></style>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icone-192.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta property="og:site_name" content="Eurão">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eurao.com.br/euraodor/">
+<meta property="og:title" content="Eurão d’Or">
+<meta property="og:description" content="O prêmio mensal de melhor jogador do mundo, votado por dez jurados. Resultados e votos de cada mês.">
+<meta property="og:image" content="https://eurao.com.br/img/og-euraodor.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <div class="pg"><div class="ghost" aria-hidden="true">D’OR</div>
@@ -785,7 +804,7 @@ const hd=()=>`<div class="hd"><span></span><span></span><span>Jogador</span><spa
 const wl=m=>m===1?'mês':'meses';
 function row(p,sub=''){
   const k=p.pos<=3?['g','s','b'][p.pos-1]:'';
-  return `<div class="row ${k}${p.pos===1?' top':''}" data-p="${E(p.name)}"><div class="rk">${p.pos}</div>${face(p.name)}<div class="nm">${pn(p.name,p.pos===1)}<small>${sub}<span class="vs">${sub?' · ':''}${p.v[0]}×1º ${p.v[1]}×2º ${p.v[2]}×3º</span></small></div><div class="c">${p.v[0]}</div><div class="c">${p.v[1]}</div><div class="c">${p.v[2]}</div><div class="pt">${p.pts}</div></div>`;
+  return `<div class="row ${k}${p.pos===1?' top':''}" data-p="${E(p.name)}"><div class="rk">${p.pos}</div>${face(p.name)}<div class="nm">${pn(p.name,p.pos===1)}<small>${sub}<span class="vs">${p.v[0]}×1º&nbsp;&nbsp;${p.v[1]}×2º&nbsp;&nbsp;${p.v[2]}×3º</span></small></div><div class="c">${p.v[0]}</div><div class="c">${p.v[1]}</div><div class="c">${p.v[2]}</div><div class="pt">${p.pts}</div></div>`;
 }
 function hero(L,cap,nums){
   const w=winners(L),n=w.map(p=>`<span class="hn" data-pn="${E(p.name)}">${E(p.name)}</span>`).join(' &amp; ');
@@ -820,15 +839,15 @@ function vSeason(s){
    +`<h2>Ranking da temporada</h2>${hd()}${L.map(p=>row(p,`lembrado em ${p.m} ${wl(p.m)}`)).join('')}`
    +`<h2>Vencedores do mês</h2>`+ms.map(m=>{
       const w=winners(tally(rowsOf(s,m))),x=ST[s+'|'+m];
-      return `<button class="mr" data-go="${s}|mensal|${m}" data-p="${E(w[0].name)}"><span class="mm">${m}</span><span class="mn">${w.map(p=>E(p.name)).join(' &amp; ')}</span><span class="ms">${x?`${x[0]} jogos · ${x[1]} gols · ${x[2]} assist.`:''}</span><span class="mp">${w[0].pts}</span></button>`}).join('');
+      return `<button class="mr" data-go="${s}|mensal|${m}" data-p="${E(w[0].name)}"><span class="mm">${m}</span><span class="mn">${w.map(p=>E(p.name)).join(' &amp; ')}</span><span class="ms">${x?`<span><b>${x[0]}</b> jogos</span><span><b>${x[1]}</b> gols</span><span><b>${x[2]}</b> assist.</span>`:''}</span><span class="mp">${w[0].pts}</span></button>`}).join('');
 }
 function vMonth(s,m){
   const R=rowsOf(s,m),L=tally(R),tot=L.reduce((a,p)=>a+p.pts,0),x=ST[s+'|'+m],t=winners(L)[0];
   const nums=[[t.pts,'pontos']].concat(x?[[x[0],'jogos'],[x[1],'gols'],[x[2],'assistências']]:[]);
   return `<div class="pills">${mon(s).map(k=>`<button class="pill${k===m?' on':''}" data-go="${s}|mensal|${k}">${k}</button>`).join('')}</div>`
-   +hero(L,`${inProg(s)&&m===LASTM?'líder de ':'vencedor de '}${m} · ${s}`,nums)
+   +hero(L,`${inProg(s)&&m===LASTM?'líder de ':'vencedor de '}${m}, temporada ${s}`,nums)
    +`<h2>Resultado do mês</h2>${hd()}${L.map(p=>row(p)).join('')}`
-   +`<h2>Votos de cada jurado</h2><div class="scroll"><div class="vt"><div class="vh"><span>Jurado</span><span>1º lugar · 5 pts</span><span>2º lugar · 3 pts</span><span>3º lugar · 1 pt</span></div>`
+   +`<h2>Votos de cada jurado</h2><div class="scroll"><div class="vt"><div class="vh"><span>Jurado</span><span>1º lugar <em>5 pts</em></span><span>2º lugar <em>3 pts</em></span><span>3º lugar <em>1 pt</em></span></div>`
    +R.map(r=>`<div class="vr">${juror(r.juror)}${r.picks.map(n=>`<div class="vc" data-p="${E(n)}">${face(n,'sm')}${pn(n)}</div>`).join('')}</div>`).join('')
    +`</div></div><div class="chk ${tot===90?'ok':'bad'}">Total distribuído: ${tot} pontos ${tot===90?'✓':'— esperado: 90'}</div>`;
 }
@@ -838,7 +857,7 @@ function vAll(){
   const btn=n>=L.length?'':`<button class="more" data-more>${nx===Infinity?`Ver todos (${L.length})`:`Ver mais ${nx-n}`}</button>`;
   return `<h2>Campeões de cada temporada</h2>`+seasons.slice().reverse().map(s=>{
     const w=winners(tally(rowsOf(s)));
-    return `<button class="mr" data-go="${s}|resumo|" data-p="${E(w[0].name)}"><span class="mm">${s}</span><span class="mn">${w.map(p=>E(p.name)).join(' &amp; ')}${CROWN}</span><span class="ms">${inProg(s)?'líder · temporada em andamento':'campeão'} · ${mon(s).length} meses</span><span class="mp">${w[0].pts}</span></button>`}).join('')
+    return `<button class="mr" data-go="${s}|resumo|" data-p="${E(w[0].name)}"><span class="mm">${s}</span><span class="mn">${w.map(p=>E(p.name)).join(' &amp; ')}${CROWN}</span><span class="ms"><span>${inProg(s)?'líder, temporada em andamento':'campeão'}</span><span><b>${mon(s).length}</b> meses</span></span><span class="mp">${w[0].pts}</span></button>`}).join('')
    +`<h2>Ranking de todos os tempos</h2>${hd()}${L.slice(0,n).map(p=>row(p,`lembrado em ${p.m} ${wl(p.m)}`)).join('')}${btn}`;
 }
 
@@ -856,7 +875,7 @@ function parse(){
 function draw(anim=true){
   const sx=['.nav','.pills'].map(q=>{const e=$(q);return e?e.scrollLeft:0});   /* mantém a rolagem lateral */
   S=parse();
-  $('#head').innerHTML=`<nav class="nav" aria-label="Temporadas">${seasons.map(s=>`<button class="${S.s===s?'on':''}" data-go="${s}|resumo|">${s}</button>`).join('')}<button class="all${S.s==='todos'?' on':''}" data-go="todos||">Todos os tempos</button></nav>`
+  $('#head').innerHTML=`<nav class="nav" aria-label="Temporadas">${seasons.map(s=>`<button class="${S.s===s?'on':''}${inProg(s)?' cur':''}" data-go="${s}|resumo|">${s}</button>`).join('')}<button class="all${S.s==='todos'?' on':''}" data-go="todos||">Todos os tempos</button></nav>`
    +(S.s==='todos'?'':`<div class="sub"><button class="${S.t==='resumo'?'on':''}" data-go="${S.s}|resumo|">Resumo</button><button class="${S.t==='mensal'?'on':''}" data-go="${S.s}|mensal|${S.m}">Mensal</button></div>`)
    +(bad.length?`<div class="warn">⚠ Conferir: meses que não somam 90 pontos — ${bad.join(', ')}</div>`:'');
   const a=$('#app');

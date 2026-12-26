@@ -1,0 +1,10 @@
+// Configuração do site no Cloudflare (Workers).
+// O site publicado é a pasta "site". Endereço que não existe mostra site/404.html.
+{
+  "name": "eurao-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  }
+}
