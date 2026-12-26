@@ -12,20 +12,20 @@
    "escudo": "https://crests.football-data.org/57.png"
   },
   {
-   "cod": "BHA",
+   "cod": "MCI",
    "pos": 2,
+   "pts": 34,
+   "j": 17,
+   "sg": 12,
+   "escudo": "https://crests.football-data.org/65.png"
+  },
+  {
+   "cod": "BHA",
+   "pos": 3,
    "pts": 33,
    "j": 17,
    "sg": 25,
    "escudo": "https://crests.football-data.org/397.png"
-  },
-  {
-   "cod": "MCI",
-   "pos": 3,
-   "pts": 31,
-   "j": 16,
-   "sg": 11,
-   "escudo": "https://crests.football-data.org/65.png"
   },
   {
    "cod": "LIV",
@@ -71,8 +71,8 @@
    "cod": "NEW",
    "pos": 9,
    "pts": 25,
-   "j": 16,
-   "sg": 4,
+   "j": 17,
+   "sg": 3,
    "escudo": "https://crests.football-data.org/67.png"
   },
   {
@@ -566,6 +566,6 @@
    }
   }
  ],
- "atualizado": "2026-12-26T19:43:48Z",
- "verificado": "2026-12-26T21:41:39Z"
+ "atualizado": "2026-12-26T22:42:49Z",
+ "verificado": "2026-12-26T22:42:49Z"
 }
