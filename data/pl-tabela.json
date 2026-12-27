@@ -6,8 +6,8 @@
   {
    "cod": "ARS",
    "pos": 1,
-   "pts": 37,
-   "j": 16,
+   "pts": 38,
+   "j": 17,
    "sg": 14,
    "escudo": "https://crests.football-data.org/57.png"
   },
@@ -148,20 +148,20 @@
    "escudo": "https://crests.football-data.org/63.png"
   },
   {
-   "cod": "IPS",
+   "cod": "CRY",
    "pos": 19,
+   "pts": 13,
+   "j": 17,
+   "sg": -16,
+   "escudo": "https://crests.football-data.org/354.png"
+  },
+  {
+   "cod": "IPS",
+   "pos": 20,
    "pts": 13,
    "j": 17,
    "sg": -17,
    "escudo": "https://crests.football-data.org/349.png"
-  },
-  {
-   "cod": "CRY",
-   "pos": 20,
-   "pts": 12,
-   "j": 16,
-   "sg": -16,
-   "escudo": "https://crests.football-data.org/354.png"
   }
  ],
  "historico": [
@@ -586,11 +586,11 @@
     "COV": 16,
     "MUN": 17,
     "FUL": 18,
-    "IPS": 19,
-    "CRY": 20
+    "CRY": 19,
+    "IPS": 20
    }
   }
  ],
- "atualizado": "2026-12-27T18:51:57Z",
- "verificado": "2026-12-27T20:44:09Z"
+ "atualizado": "2026-12-27T21:41:15Z",
+ "verificado": "2026-12-27T21:41:15Z"
 }
