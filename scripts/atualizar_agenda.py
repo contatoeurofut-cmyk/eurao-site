@@ -174,6 +174,7 @@ def jogo_da_api(m):
         "competicao": COMPETICOES.get(comp.get("code"), comp.get("name") or ""),
         "encerrado": encerrado,
         "aoVivo": m.get("status") in ("IN_PLAY", "PAUSED"),
+        "situacao": m.get("status") or "",
         "golsMandante": placar.get("home") if encerrado else None,
         "golsVisitante": placar.get("away") if encerrado else None,
     }
@@ -292,6 +293,8 @@ def main():
             continue
         if jogo["id"]:
             usados[jogo["id"]] = linha["_n"]
+            print(f"Linha {linha['_n']}: {jogo['mandante']} x {jogo['visitante']} -> {jogo.get('situacao', '?')} "
+                  f"{jogo['golsMandante']}-{jogo['golsVisitante']}")
         jogos.append(jogo)
 
     # Esquece vínculos de links que saíram da planilha
