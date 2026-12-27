@@ -60,8 +60,16 @@
    "escudo": "https://crests.football-data.org/402.png"
   },
   {
-   "cod": "HUL",
+   "cod": "CHE",
    "pos": 8,
+   "pts": 26,
+   "j": 17,
+   "sg": 3,
+   "escudo": "https://crests.football-data.org/61.png"
+  },
+  {
+   "cod": "HUL",
+   "pos": 9,
    "pts": 25,
    "j": 17,
    "sg": 6,
@@ -69,19 +77,11 @@
   },
   {
    "cod": "NEW",
-   "pos": 9,
+   "pos": 10,
    "pts": 25,
    "j": 17,
    "sg": 3,
    "escudo": "https://crests.football-data.org/67.png"
-  },
-  {
-   "cod": "CHE",
-   "pos": 10,
-   "pts": 23,
-   "j": 16,
-   "sg": 1,
-   "escudo": "https://crests.football-data.org/61.png"
   },
   {
    "cod": "TOT",
@@ -127,8 +127,8 @@
    "cod": "COV",
    "pos": 16,
    "pts": 16,
-   "j": 16,
-   "sg": -17,
+   "j": 17,
+   "sg": -19,
    "escudo": "https://crests.football-data.org/1076.png"
   },
   {
@@ -564,8 +564,33 @@
     "IPS": 19,
     "MUN": 20
    }
+  },
+  {
+   "r": 17,
+   "pos": {
+    "ARS": 1,
+    "MCI": 2,
+    "BHA": 3,
+    "LIV": 4,
+    "AVL": 5,
+    "LEE": 6,
+    "BRE": 7,
+    "CHE": 8,
+    "HUL": 9,
+    "NEW": 10,
+    "TOT": 11,
+    "BOU": 12,
+    "NFO": 13,
+    "EVE": 14,
+    "SUN": 15,
+    "COV": 16,
+    "FUL": 17,
+    "IPS": 18,
+    "CRY": 19,
+    "MUN": 20
+   }
   }
  ],
- "atualizado": "2026-12-26T22:42:49Z",
- "verificado": "2026-12-27T15:42:29Z"
+ "atualizado": "2026-12-27T16:45:33Z",
+ "verificado": "2026-12-27T16:45:33Z"
 }
