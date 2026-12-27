@@ -173,7 +173,8 @@
     var meio = '<div style="min-width:0">' + (j.competicao ? '<div class="comp">' + esc(j.competicao) + '</div>' : '') +
       '<div class="times"><span class="time">' + escudo(j.escudoMandante, j.siglaMandante, j.mandante) + esc(j.mandante) + '</span>' +
       '<span class="x">x</span><span class="time">' + escudo(j.escudoVisitante, j.siglaVisitante, j.visitante) + esc(j.visitante) + '</span></div></div>';
-    var lado = '<div class="lado">' + (j.encerrado && j.video ? videoHtml(j) : statusHtml(j)) + '</div>';
+    var passou = j.encerrado || j.t < agora - 2 * 3600e3;
+    var lado = '<div class="lado">' + (passou && j.video ? videoHtml(j) : statusHtml(j)) + '</div>';
     return '<div class="linha">' + esquerda + meio + lado + '</div>';
   }
   function lista(jogos) {

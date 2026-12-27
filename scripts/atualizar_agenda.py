@@ -41,11 +41,13 @@ PLANILHA_CSV = (
     "/pub?gid=1439354221&single=true&output=csv"
 )
 URL_PARTIDAS = "https://api.football-data.org/v4/matches?dateFrom={de}&dateTo={ate}"
+URL_POR_ID = "https://api.football-data.org/v4/matches?ids={ids}"
 SAIDA = Path(__file__).resolve().parent.parent / "data" / "agenda.json"
 BRASILIA = timezone(timedelta(hours=-3))  # o Brasil não tem horário de verão
 
-# Janelas de no máximo 10 dias (limite da football-data.org por pedido): de 10 dias atrás até 19 dias à frente.
-JANELAS = [(-10, -1), (0, 9), (10, 19)]
+# Janelas de no máximo 10 dias (limite da football-data.org por pedido), sobrepostas nas pontas
+# para nenhum dia ficar de fora: de 12 dias atrás até 21 dias à frente.
+JANELAS = [(-12, -3), (-3, 6), (6, 15), (15, 21)]
 
 COMPETICOES = {
     "PL": "Premier League", "CL": "Champions League", "PD": "LaLiga", "SA": "Serie A",
@@ -231,6 +233,29 @@ def baixar_planilha():
     return texto
 
 
+def baixar_por_id(chave, ids):
+    """Busca direto pelo número os jogos já ligados a linhas da planilha (placar e situação atuais)."""
+    achados = {}
+    ids = sorted(set(ids))
+    for i in range(0, len(ids), 50):
+        lote = ids[i:i + 50]
+        try:
+            resposta = baixar(chave, URL_POR_ID.format(ids=",".join(str(x) for x in lote)))
+        except SystemExit as e:
+            print(f"Busca pelo número falhou ({e}); tentando um por um.")
+            resposta = {"matches": []}
+            for x in lote[:8]:
+                try:
+                    resposta["matches"].append(baixar(chave, f"https://api.football-data.org/v4/matches/{x}"))
+                except SystemExit as e2:
+                    print(f"Jogo {x}: {e2}")
+        for m in resposta.get("matches", []):
+            if m.get("id"):
+                achados[m["id"]] = m
+    print(f"{len(achados)} de {len(ids)} jogos ligados atualizados pelo número.")
+    return achados
+
+
 def baixar_partidas(chave, hoje):
     partidas = {}
     for de, ate in JANELAS:
@@ -243,6 +268,7 @@ def baixar_partidas(chave, hoje):
 
 def main():
     agora = datetime.now(timezone.utc)
+    chave_api = None
     if len(sys.argv) == 4 and sys.argv[1] == "--arquivo":
         planilha = Path(sys.argv[2]).read_text(encoding="utf-8")
         partidas = json.loads(Path(sys.argv[3]).read_text(encoding="utf-8")).get("matches", [])
@@ -252,8 +278,8 @@ def main():
             sys.exit("Falta o secret FOOTBALL_DATA_API_KEY (Settings > Secrets and variables > Actions).")
         planilha = baixar_planilha()
         partidas = baixar_partidas(chave, agora.date())
+        chave_api = chave
 
-    por_id = {m["id"]: m for m in partidas}
     antigo = {}
     if SAIDA.exists():
         try:
@@ -261,6 +287,12 @@ def main():
         except ValueError:
             antigo = {}
     vinculos = dict(antigo.get("vinculos", {}))
+    por_id = {m["id"]: m for m in partidas}
+    # Jogos ligados que ficaram fora da janela de datas e ainda não têm resultado final
+    guardados_antes = {j["id"]: j for j in antigo.get("jogos", []) if j.get("id")}
+    faltando = [i for i in vinculos.values() if i not in por_id and not guardados_antes.get(i, {}).get("encerrado")]
+    if faltando and chave_api:
+        por_id.update(baixar_por_id(chave_api, faltando))
     guardados = {j["id"]: j for j in antigo.get("jogos", []) if j.get("id")}
 
     jogos, pendentes, usados = [], [], {}
@@ -272,6 +304,11 @@ def main():
             id_ = vinculos.get(chave_link)
             if id_ and id_ in por_id:
                 jogo = jogo_da_api(por_id[id_])
+                velho = guardados.get(id_)
+                if velho and velho.get("encerrado") and not jogo["encerrado"] and not jogo["aoVivo"]:
+                    # Um jogo que já terminou nunca volta a "não terminado" por oscilação da API
+                    for campo in ("encerrado", "golsMandante", "golsVisitante"):
+                        jogo[campo] = velho[campo]
             elif id_ and id_ in guardados:
                 jogo = dict(guardados[id_])  # jogo antigo, fora da janela: mantém o que já sabíamos
             else:
