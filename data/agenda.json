@@ -30,9 +30,10 @@
    "competicao": "Premier League",
    "encerrado": false,
    "aoVivo": false,
+   "situacao": "TIMED",
    "golsMandante": null,
    "golsVisitante": null,
-   "status": "planejado",
+   "status": "confirmado",
    "video": "",
    "linha": 3
   },
@@ -48,6 +49,7 @@
    "competicao": "Premier League",
    "encerrado": false,
    "aoVivo": false,
+   "situacao": "TIMED",
    "golsMandante": null,
    "golsVisitante": null,
    "status": "planejado",
@@ -66,6 +68,7 @@
    "competicao": "Premier League",
    "encerrado": false,
    "aoVivo": false,
+   "situacao": "TIMED",
    "golsMandante": null,
    "golsVisitante": null,
    "status": "planejado",
@@ -84,6 +87,7 @@
    "competicao": "Premier League",
    "encerrado": false,
    "aoVivo": false,
+   "situacao": "TIMED",
    "golsMandante": null,
    "golsVisitante": null,
    "status": "planejado",
@@ -102,6 +106,7 @@
    "competicao": "Serie A",
    "encerrado": false,
    "aoVivo": false,
+   "situacao": "TIMED",
    "golsMandante": null,
    "golsVisitante": null,
    "status": "planejado",
@@ -120,6 +125,7 @@
    "competicao": "Serie A",
    "encerrado": false,
    "aoVivo": false,
+   "situacao": "TIMED",
    "golsMandante": null,
    "golsVisitante": null,
    "status": "planejado",
@@ -143,5 +149,5 @@
   "inter juventus mdbsxdb 16285159": 558453,
   "tottenham hotspur manchester city ri 16363765": 560731
  },
- "atualizado": "2026-12-26T23:51:57Z"
+ "atualizado": "2026-12-27T15:26:35Z"
 }
