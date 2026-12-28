@@ -1,0 +1,1491 @@
+{
+ "conflitos": [
+  {
+   "q": "Q4727251",
+   "wikipedia_em_dois": [
+    "Fluminense",
+    "São Paulo"
+   ]
+  },
+  {
+   "q": "Q55364063",
+   "wikipedia_em_dois": [
+    "São Paulo",
+    "Bahia"
+   ]
+  },
+  {
+   "q": "Q108121720",
+   "wikipedia_em_dois": [
+    "Grêmio",
+    "Clube do Remo"
+   ]
+  },
+  {
+   "q": "Q16056053",
+   "wikipedia_em_dois": [
+    "Everton",
+    "Man City"
+   ]
+  },
+  {
+   "q": "Q28868192",
+   "wikipedia_em_dois": [
+    "Sunderland",
+    "Tottenham"
+   ]
+  },
+  {
+   "q": "Q28065104",
+   "wikipedia_em_dois": [
+    "Man City",
+    "Tottenham"
+   ]
+  },
+  {
+   "q": "Q135583601",
+   "wikipedia_em_dois": [
+    "Liverpool",
+    "Levante"
+   ]
+  },
+  {
+   "q": "Q56752774",
+   "wikipedia_em_dois": [
+    "Liverpool",
+    "Valencia"
+   ]
+  },
+  {
+   "q": "Q86835512",
+   "wikipedia_em_dois": [
+    "Tottenham",
+    "Fiorentina"
+   ]
+  },
+  {
+   "q": "Q44083681",
+   "wikipedia_em_dois": [
+    "Tottenham",
+    "Juventus"
+   ]
+  },
+  {
+   "q": "Q104877690",
+   "wikipedia_em_dois": [
+    "Tottenham",
+    "Juventus"
+   ]
+  },
+  {
+   "q": "Q119700600",
+   "wikipedia_em_dois": [
+    "Tottenham",
+    "1. FC Köln"
+   ]
+  },
+  {
+   "q": "Q114027518",
+   "wikipedia_em_dois": [
+    "Arsenal",
+    "Dortmund"
+   ]
+  },
+  {
+   "q": "Q61995785",
+   "nome": "Wagner Leonardo",
+   "wikipedia": "Bahia",
+   "football_data": "Grêmio"
+  },
+  {
+   "q": "Q133801098",
+   "nome": "Viery",
+   "wikipedia": "Fiorentina",
+   "football_data": "Grêmio"
+  },
+  {
+   "q": "Q39667548",
+   "nome": "Arthur",
+   "wikipedia": "Santos",
+   "football_data": "Grêmio"
+  },
+  {
+   "q": "Q48851846",
+   "nome": "Bruno Rodrigues",
+   "wikipedia": "Grêmio",
+   "football_data": "Cruzeiro"
+  },
+  {
+   "q": "Q55364063",
+   "nome": "Kanu",
+   "wikipedia": "São Paulo",
+   "football_data": "Bahia"
+  },
+  {
+   "q": "Q59207116",
+   "nome": "Luan Cândido",
+   "wikipedia": "Paranaense",
+   "football_data": "Vitória"
+  },
+  {
+   "q": "Q108121720",
+   "nome": "Jája Silva",
+   "wikipedia": "Grêmio",
+   "football_data": "Clube do Remo"
+  },
+  {
+   "q": "Q19985279",
+   "nome": "Tiquinho Soares",
+   "wikipedia": "Botafogo",
+   "football_data": "Mirassol"
+  },
+  {
+   "q": "Q30061398",
+   "nome": "Antonio Galeano",
+   "wikipedia": "Clube do Remo",
+   "football_data": "Mirassol"
+  },
+  {
+   "q": "Q21005273",
+   "nome": "Carlos Eduardo",
+   "wikipedia": "Vitória",
+   "football_data": "Mirassol"
+  },
+  {
+   "q": "Q28065104",
+   "nome": "Omar Marmoush",
+   "wikipedia": "Man City",
+   "football_data": "Tottenham"
+  },
+  {
+   "q": "Q135583601",
+   "nome": "Ifeanyi Ndukwe",
+   "wikipedia": "Liverpool",
+   "football_data": "Levante"
+  },
+  {
+   "q": "Q56752774",
+   "nome": "Harvey Elliott",
+   "wikipedia": "Liverpool",
+   "football_data": "Valencia"
+  },
+  {
+   "q": "Q86835512",
+   "nome": "Radu Drăgușin",
+   "wikipedia": "Tottenham",
+   "football_data": "Fiorentina"
+  },
+  {
+   "q": "Q44083681",
+   "nome": "Guglielmo Vicario",
+   "wikipedia": "Tottenham",
+   "football_data": "Juventus"
+  },
+  {
+   "q": "Q104877690",
+   "nome": "Pape Sarr",
+   "wikipedia": "Tottenham",
+   "football_data": "Juventus"
+  },
+  {
+   "q": "Q119700600",
+   "nome": "Mikey Moore",
+   "wikipedia": "Tottenham",
+   "football_data": "1. FC Köln"
+  },
+  {
+   "q": "Q114027518",
+   "nome": "Ethan Nwaneri",
+   "wikipedia": "Arsenal",
+   "football_data": "Dortmund"
+  },
+  {
+   "q": "Q66107406",
+   "nome": "Yann Gboho",
+   "wikipedia": "Coventry City",
+   "football_data": "Toulouse"
+  },
+  {
+   "q": "Q41353848",
+   "nome": "Arnaud Bodart",
+   "wikipedia": "Le Havre",
+   "football_data": "Lille"
+  },
+  {
+   "q": "Q138004908",
+   "nome": "Everton",
+   "wikipedia": "Chapecoense",
+   "football_data": "Nice"
+  },
+  {
+   "q": "Q102426988",
+   "nome": "Alidu Seidu",
+   "wikipedia": "Nice",
+   "football_data": "Stade Rennais"
+  }
+ ],
+ "sem_wikidata": [
+  [
+   "Fluminense",
+   "Jhonny",
+   "2002-04-16"
+  ],
+  [
+   "Fluminense",
+   "Yago",
+   "2001-08-02"
+  ],
+  [
+   "Fluminense",
+   "Luis Fernando",
+   "2005-02-18"
+  ],
+  [
+   "Fluminense",
+   "Germán Cano",
+   "1988-02-02"
+  ],
+  [
+   "Fluminense",
+   "Kevin Serna",
+   "1997-12-22"
+  ],
+  [
+   "Mineiro",
+   "Pedro",
+   "2006-05-16"
+  ],
+  [
+   "Grêmio",
+   "Athos Thawan",
+   "2005-03-29"
+  ],
+  [
+   "Grêmio",
+   "Borges",
+   "2006-06-07"
+  ],
+  [
+   "Grêmio",
+   "Vitor Ramon",
+   "2008-01-15"
+  ],
+  [
+   "Grêmio",
+   "Tiago Goncalves",
+   "2008-02-02"
+  ],
+  [
+   "Grêmio",
+   "Jefinho",
+   "2006-12-14"
+  ],
+  [
+   "Grêmio",
+   "Rafael Gomes",
+   "2008-04-15"
+  ],
+  [
+   "Grêmio",
+   "Andre",
+   "2001-12-17"
+  ],
+  [
+   "Grêmio",
+   "Smiley",
+   "2007-05-08"
+  ],
+  [
+   "Grêmio",
+   "Jeferson",
+   "2007-01-16"
+  ],
+  [
+   "Paranaense",
+   "Matheus Soares",
+   "2005-01-10"
+  ],
+  [
+   "Paranaense",
+   "Bruno Zapelli",
+   "2002-05-17"
+  ],
+  [
+   "Paranaense",
+   "Filipinho",
+   "2001-10-18"
+  ],
+  [
+   "Paranaense",
+   "Kevin Viveros",
+   "2000-04-26"
+  ],
+  [
+   "Palmeiras",
+   "Geovanne de Souza",
+   "2008-04-28"
+  ],
+  [
+   "Palmeiras",
+   "Robson Fernandes",
+   "2006-09-29"
+  ],
+  [
+   "Botafogo",
+   "Kawan",
+   "2003-04-10"
+  ],
+  [
+   "Botafogo",
+   "Huguinho",
+   "2007-06-04"
+  ],
+  [
+   "Botafogo",
+   "Kadir Barría",
+   "2007-07-18"
+  ],
+  [
+   "Cruzeiro",
+   "Kauã Moraes",
+   "2006-06-29"
+  ],
+  [
+   "Chapecoense",
+   "Victor Caetano",
+   "1997-10-19"
+  ],
+  [
+   "Chapecoense",
+   "Kauan Gomes",
+   "2003-04-07"
+  ],
+  [
+   "Chapecoense",
+   "Vinicius Eduardo",
+   "2005-02-18"
+  ],
+  [
+   "Chapecoense",
+   "Fernando da Silva",
+   "1999-11-16"
+  ],
+  [
+   "Chapecoense",
+   "Vinicius",
+   "1999-05-28"
+  ],
+  [
+   "Chapecoense",
+   "Robert Conceição",
+   "2003-07-20"
+  ],
+  [
+   "Chapecoense",
+   "Rosivan",
+   "2000-03-20"
+  ],
+  [
+   "Chapecoense",
+   "Marcinho",
+   "1995-06-08"
+  ],
+  [
+   "Chapecoense",
+   "Rubens Tadeu",
+   "2003-03-28"
+  ],
+  [
+   "Chapecoense",
+   "Franco Rossi",
+   "2002-02-26"
+  ],
+  [
+   "Chapecoense",
+   "Tulio Eduardo",
+   "2004-10-27"
+  ],
+  [
+   "Chapecoense",
+   "Juan Ferreira",
+   "2005-11-13"
+  ],
+  [
+   "São Paulo",
+   "João Pedro",
+   "2006-04-10"
+  ],
+  [
+   "São Paulo",
+   "Gustavo Santana",
+   "2005-09-02"
+  ],
+  [
+   "Bahia",
+   "Victor",
+   "2006-05-03"
+  ],
+  [
+   "Bahia",
+   "Marco Moreno",
+   "2001-02-20"
+  ],
+  [
+   "Bahia",
+   "Frederico",
+   "2006-05-23"
+  ],
+  [
+   "Bahia",
+   "Roger Gabriel",
+   "2007-02-11"
+  ],
+  [
+   "Corinthians",
+   "Felipexxx",
+   "2005-03-05"
+  ],
+  [
+   "Corinthians",
+   "Renato Santos",
+   "2004-10-11"
+  ],
+  [
+   "Corinthians",
+   "Guilherme Pellegrin",
+   "2006-07-26"
+  ],
+  [
+   "Corinthians",
+   "João Vitor",
+   "2007-01-03"
+  ],
+  [
+   "Corinthians",
+   "João Vitor",
+   "2005-03-01"
+  ],
+  [
+   "Corinthians",
+   "Yago",
+   "2006-02-05"
+  ],
+  [
+   "Corinthians",
+   "Luiz de Nardi",
+   "2007-07-13"
+  ],
+  [
+   "Corinthians",
+   "Luiz Eduardo",
+   "2007-06-26"
+  ],
+  [
+   "Corinthians",
+   "Guilherme Amorim",
+   "2008-01-15"
+  ],
+  [
+   "Corinthians",
+   "Nícollas Mello",
+   "2008-06-13"
+  ],
+  [
+   "Vasco da Gama",
+   "Phillipe Gabriel",
+   "2006-02-23"
+  ],
+  [
+   "Vasco da Gama",
+   "Renatinha",
+   "1997-10-22"
+  ],
+  [
+   "Vasco da Gama",
+   "Alison",
+   "2007-01-26"
+  ],
+  [
+   "Vasco da Gama",
+   "Gabriel Soares",
+   "2008-06-19"
+  ],
+  [
+   "Vasco da Gama",
+   "Breno Vereza",
+   "2007-09-03"
+  ],
+  [
+   "Vasco da Gama",
+   "Bruno André",
+   "2007-01-02"
+  ],
+  [
+   "Vasco da Gama",
+   "Wanyson",
+   "2006-02-15"
+  ],
+  [
+   "Vasco da Gama",
+   "Gustavinho",
+   "2006-08-30"
+  ],
+  [
+   "Vasco da Gama",
+   "Claudio Spinelli",
+   "1997-01-21"
+  ],
+  [
+   "Vasco da Gama",
+   "Tucuruí",
+   "2002-03-18"
+  ],
+  [
+   "Vasco da Gama",
+   "Lucas Eduardo",
+   "2004-01-13"
+  ],
+  [
+   "Vasco da Gama",
+   "João Pedro",
+   "2005-04-19"
+  ],
+  [
+   "Vasco da Gama",
+   "Wallace",
+   "2005-03-07"
+  ],
+  [
+   "Vasco da Gama",
+   "Leonardo Araujo",
+   "2007-01-31"
+  ],
+  [
+   "Vasco da Gama",
+   "Diego Campos",
+   "2009-01-27"
+  ],
+  [
+   "Vasco da Gama",
+   "João Vitor",
+   "2008-11-12"
+  ],
+  [
+   "Vasco da Gama",
+   "Samuel Jesús",
+   "2006-02-14"
+  ],
+  [
+   "Vasco da Gama",
+   "André Ricardo",
+   "2005-07-18"
+  ],
+  [
+   "Vitória",
+   "Fintelman",
+   "2001-07-20"
+  ],
+  [
+   "Vitória",
+   "Davi Barbosa",
+   "2006-03-02"
+  ],
+  [
+   "Vitória",
+   "Bernardo Augusto",
+   "2008-07-22"
+  ],
+  [
+   "Vitória",
+   "Matheusinho",
+   "1998-10-07"
+  ],
+  [
+   "Vitória",
+   "Riquelme Carvalho",
+   "2005-04-25"
+  ],
+  [
+   "Vitória",
+   "Andrei",
+   "2005-04-30"
+  ],
+  [
+   "Vitória",
+   "Buiu",
+   "2006-02-08"
+  ],
+  [
+   "Vitória",
+   "Kauan",
+   "2007-03-15"
+  ],
+  [
+   "Vitória",
+   "Gean",
+   "2007-06-11"
+  ],
+  [
+   "Vitória",
+   "Kauan Vitor",
+   "2006-06-15"
+  ],
+  [
+   "Vitória",
+   "João Marques",
+   "2008-06-25"
+  ],
+  [
+   "Vitória",
+   "Ivan",
+   "2006-06-29"
+  ],
+  [
+   "Vitória",
+   "Marinho",
+   "1990-05-29"
+  ],
+  [
+   "Vitória",
+   "Pablo",
+   "2003-08-03"
+  ],
+  [
+   "Vitória",
+   "Lucas Lohan",
+   "2006-07-10"
+  ],
+  [
+   "Vitória",
+   "Gustavo Marques",
+   "2007-01-16"
+  ],
+  [
+   "Vitória",
+   "Guilherme",
+   "2008-04-14"
+  ],
+  [
+   "Vitória",
+   "Italo Machado",
+   "2008-02-27"
+  ],
+  [
+   "Vitória",
+   "Cauan",
+   "2006-10-03"
+  ],
+  [
+   "Vitória",
+   "Ezequiel",
+   "2006-07-21"
+  ],
+  [
+   "Vitória",
+   "Alejandro Almaraz",
+   "2006-12-02"
+  ],
+  [
+   "Vitória",
+   "Luis Aucélio",
+   "2006-05-18"
+  ],
+  [
+   "Vitória",
+   "Nicolás Celis",
+   "2007-08-26"
+  ],
+  [
+   "Vitória",
+   "Wanderson Estrela",
+   "2008-08-07"
+  ],
+  [
+   "Vitória",
+   "Marcos Vinicius",
+   "2007-01-29"
+  ],
+  [
+   "Vitória",
+   "Emanoel",
+   "2007-12-17"
+  ],
+  [
+   "Vitória",
+   "Kévin Barbosa",
+   "2008-04-23"
+  ],
+  [
+   "Vitória",
+   "Ruan Rebola",
+   "2008-02-08"
+  ],
+  [
+   "Coritiba",
+   "Joao Benassi",
+   "2003-12-17"
+  ],
+  [
+   "Coritiba",
+   "Gustavo Salgueiro",
+   ""
+  ],
+  [
+   "Coritiba",
+   "Tissi",
+   "2007-04-22"
+  ],
+  [
+   "Coritiba",
+   "Keno",
+   "1989-09-10"
+  ],
+  [
+   "Coritiba",
+   "Fabinho",
+   "1999-11-18"
+  ],
+  [
+   "Bragantino",
+   "Gustavo Reis",
+   "2005-06-10"
+  ],
+  [
+   "Bragantino",
+   "Bruninho",
+   "2003-03-14"
+  ],
+  [
+   "Bragantino",
+   "José Herrera",
+   "2003-04-16"
+  ],
+  [
+   "Clube do Remo",
+   "João Victor",
+   "2005-08-05"
+  ],
+  [
+   "Clube do Remo",
+   "Marcos Alexandre",
+   "2006-11-25"
+  ],
+  [
+   "Clube do Remo",
+   "Kayki",
+   "2005-05-01"
+  ],
+  [
+   "Clube do Remo",
+   "Kauan Garcia",
+   "2007-04-07"
+  ],
+  [
+   "Clube do Remo",
+   "Adson",
+   "2005-02-04"
+  ],
+  [
+   "Clube do Remo",
+   "Miguel Pereira",
+   "2006-02-05"
+  ],
+  [
+   "Clube do Remo",
+   "Rafael",
+   "2006-03-11"
+  ],
+  [
+   "Clube do Remo",
+   "Filipe",
+   "2007-11-12"
+  ],
+  [
+   "Clube do Remo",
+   "Kerlon Cruz",
+   "2006-04-20"
+  ],
+  [
+   "Mirassol",
+   "Lacerda",
+   "2005-02-13"
+  ],
+  [
+   "Mirassol",
+   "Thomazella",
+   "1990-08-15"
+  ],
+  [
+   "Mirassol",
+   "Luiz Fernando",
+   "2008-02-07"
+  ],
+  [
+   "Mirassol",
+   "Marcelo Barbosa",
+   "2008-07-26"
+  ],
+  [
+   "Mirassol",
+   "Gabriel",
+   "1993-09-18"
+  ],
+  [
+   "Mirassol",
+   "Edson Carioca",
+   "1998-06-04"
+  ],
+  [
+   "Mirassol",
+   "Vinicius Bacchi",
+   "2007-07-12"
+  ],
+  [
+   "Mirassol",
+   "Giovanni Pacheco",
+   "2006-07-19"
+  ],
+  [
+   "Mirassol",
+   "André Luis",
+   "1994-03-09"
+  ],
+  [
+   "Mirassol",
+   "Glaucon",
+   "2006-04-02"
+  ],
+  [
+   "Internacional",
+   "Diego Esser",
+   "2005-04-13"
+  ],
+  [
+   "Internacional",
+   "Juninho",
+   "1995-01-02"
+  ],
+  [
+   "Santos",
+   "João Fernandes",
+   "2004-05-25"
+  ],
+  [
+   "Santos",
+   "Lucas Veríssimo",
+   "1995-07-02"
+  ],
+  [
+   "Santos",
+   "João Alencar",
+   "2007-06-25"
+  ],
+  [
+   "Santos",
+   "Miguelito",
+   "2004-04-25"
+  ],
+  [
+   "Santos",
+   "Pepê Fermino",
+   "2007-02-12"
+  ],
+  [
+   "Santos",
+   "Enzo",
+   "2005-01-06"
+  ],
+  [
+   "Chelsea",
+   "Teddy Sharman-Lowe",
+   "2003-01-19"
+  ],
+  [
+   "Everton",
+   "Tyler Dibling",
+   "2006-02-17"
+  ],
+  [
+   "Man City",
+   "Kaden Braithwaite",
+   "2008-03-25"
+  ],
+  [
+   "Man United",
+   "Harry Maguire",
+   "1993-03-05"
+  ],
+  [
+   "Sunderland",
+   "Jules Ahoka",
+   "2005-12-17"
+  ],
+  [
+   "Hull City",
+   "Nobel Mendy",
+   "2004-08-16"
+  ],
+  [
+   "Hull City",
+   "Tim Iroegbunam",
+   "2002-08-12"
+  ],
+  [
+   "Hull City",
+   "Darko Gyabi",
+   "2004-02-17"
+  ],
+  [
+   "Hull City",
+   "Sorba Thomas",
+   "1999-08-22"
+  ],
+  [
+   "Leeds United",
+   "Callum Mills",
+   "2008-09-19"
+  ],
+  [
+   "Nottingham",
+   "Ibrahim Sangaré",
+   "1997-12-02"
+  ],
+  [
+   "Crystal Palace",
+   "Walter Benítez",
+   "1993-03-19"
+  ],
+  [
+   "Crystal Palace",
+   "Adam Wharton",
+   "2004-06-02"
+  ],
+  [
+   "Brighton Hove",
+   "Ibrahim Osman",
+   "2004-12-14"
+  ],
+  [
+   "Brentford",
+   "Aaron Hickey",
+   "2002-01-01"
+  ],
+  [
+   "Brentford",
+   "El Hadji Malick Diouf",
+   "2004-12-29"
+  ],
+  [
+   "Bournemouth",
+   "Antonio Silva",
+   "2003-10-31"
+  ],
+  [
+   "Bournemouth",
+   "Daniel Jebbison",
+   "2003-07-11"
+  ],
+  [
+   "Osasuna",
+   "Iñigo Arguibide",
+   "2005-04-19"
+  ],
+  [
+   "Osasuna",
+   "Asier Osambela",
+   "2004-02-08"
+  ],
+  [
+   "Osasuna",
+   "Kike Barja",
+   "1997-04-04"
+  ],
+  [
+   "Espanyol",
+   "Omar El Hilali",
+   "2003-09-12"
+  ],
+  [
+   "Espanyol",
+   "Rafael Bauzà",
+   "2005-01-01"
+  ],
+  [
+   "Espanyol",
+   "Bryan Zaragoza",
+   "2001-04-25"
+  ],
+  [
+   "Málaga",
+   "Rafa Garrido",
+   "2004-01-01"
+  ],
+  [
+   "Málaga",
+   "Adri López",
+   "2005-02-23"
+  ],
+  [
+   "Real Madrid",
+   "Federico Valverde",
+   "1998-07-22"
+  ],
+  [
+   "Rayo Vallecano",
+   "Rayane Belaid",
+   "2005-11-02"
+  ],
+  [
+   "Levante",
+   "Marc Santos",
+   "2010-11-09"
+  ],
+  [
+   "Levante",
+   "Víctor García",
+   "1997-01-01"
+  ],
+  [
+   "Real Betis",
+   "Júnior Firpo",
+   "1996-05-10"
+  ],
+  [
+   "Real Betis",
+   "Cucho Hernández",
+   "1999-04-20"
+  ],
+  [
+   "Real Betis",
+   "José Antonio Morante",
+   "2007-06-28"
+  ],
+  [
+   "Real Sociedad",
+   "Jon Gorrotxategi",
+   "2002-02-02"
+  ],
+  [
+   "Villarreal",
+   "Nathan-Dylan Saliba",
+   "2004-02-07"
+  ],
+  [
+   "Valencia",
+   "Kayne van Oevelen",
+   "2003-08-08"
+  ],
+  [
+   "Valencia",
+   "Aaron Mayol",
+   "2008-03-04"
+  ],
+  [
+   "Valencia",
+   "David Otorbi",
+   "2007-10-16"
+  ],
+  [
+   "Celta",
+   "Hugo Burcio",
+   "2006-10-31"
+  ],
+  [
+   "Santander",
+   "José Manuel",
+   "1998-07-19"
+  ],
+  [
+   "Milan",
+   "Valeri Vladimirov",
+   "2008-06-05"
+  ],
+  [
+   "Roma",
+   "Emanuele Lulli",
+   "2007-08-17"
+  ],
+  [
+   "Roma",
+   "Antonio Arena",
+   ""
+  ],
+  [
+   "Atalanta",
+   "Thomas Pompei",
+   "2006-04-07"
+  ],
+  [
+   "Parma",
+   "Dominik Drobnič",
+   "2007-04-05"
+  ],
+  [
+   "Parma",
+   "Simone Lontani",
+   "2008-01-18"
+  ],
+  [
+   "Venezia FC",
+   "Ale Gomes",
+   "2008-01-01"
+  ],
+  [
+   "Frosinone",
+   "Lorenzo Palmisani",
+   "2004-01-01"
+  ],
+  [
+   "Sassuolo",
+   "Josh Doig",
+   "2002-01-01"
+  ],
+  [
+   "Lecce",
+   "Sebastian Esposito",
+   "2003-07-21"
+  ],
+  [
+   "Monza",
+   "Aljaž Strajnar",
+   "2007-08-16"
+  ],
+  [
+   "Como 1907",
+   "Kaiki",
+   "2002-03-08"
+  ],
+  [
+   "Como 1907",
+   "Jacobo Ramón",
+   "2005-06-06"
+  ],
+  [
+   "Hoffenheim",
+   "Leon Avdullahu",
+   "1991-03-20"
+  ],
+  [
+   "Dortmund",
+   "Ioannis Konstantelias",
+   "2003-05-10"
+  ],
+  [
+   "HSV",
+   "Nicolás Capaldo",
+   "1997-09-14"
+  ],
+  [
+   "HSV",
+   "Yussuf Poulsen",
+   "1994-06-16"
+  ],
+  [
+   "Stuttgart",
+   "Bilal El Khannouss",
+   "2005-05-09"
+  ],
+  [
+   "Bremen",
+   "Moussa N'Diaye",
+   "2002-07-18"
+  ],
+  [
+   "Bremen",
+   "Paul Erevbenagie",
+   "2007-08-09"
+  ],
+  [
+   "Mainz",
+   "Otto Ruoppi",
+   "2003-01-31"
+  ],
+  [
+   "Mainz",
+   "Silas Wamangituka",
+   "1999-10-06"
+  ],
+  [
+   "M'gladbach",
+   "Shuto Machino",
+   "2002-12-14"
+  ],
+  [
+   "Union Berlin",
+   "Andrik Markgraf",
+   "2006-09-07"
+  ],
+  [
+   "SC Paderborn",
+   "Clemens Lippmann",
+   "2006-06-28"
+  ],
+  [
+   "Toulouse",
+   "Théo Collin",
+   "2006-06-16"
+  ],
+  [
+   "Brest",
+   "Enzo Monchatre",
+   "2008-02-02"
+  ],
+  [
+   "Auxerre",
+   "Cameron Archer",
+   "2001-07-21"
+  ],
+  [
+   "Lille",
+   "Mohamed Bayo",
+   "1993-09-15"
+  ],
+  [
+   "Olympique Lyon",
+   "Cluver Sambi Mbungu",
+   "2008-11-08"
+  ],
+  [
+   "Olympique Lyon",
+   "Ángel García",
+   "2008-02-03"
+  ],
+  [
+   "PSG",
+   "Younes Idder",
+   "2008-01-18"
+  ],
+  [
+   "Troyes",
+   "Iron Gomis",
+   "1999-11-08"
+  ],
+  [
+   "Troyes",
+   "Lassana Simakha",
+   "2007-04-12"
+  ],
+  [
+   "Troyes",
+   "Enisio Carneiro",
+   "2007-07-17"
+  ],
+  [
+   "Angers SCO",
+   "Mamadou Usman Simbakoli",
+   "2001-04-19"
+  ],
+  [
+   "Angers SCO",
+   "Mamadou Diallo",
+   "2010-04-05"
+  ],
+  [
+   "Angers SCO",
+   "Ianis Sacko",
+   "2009-07-30"
+  ],
+  [
+   "Le Havre",
+   "Ahmed Touba",
+   "1999-03-13"
+  ],
+  [
+   "Le Havre",
+   "Guy Zohouri",
+   "2007-02-01"
+  ],
+  [
+   "Le Havre",
+   "Mbwana Samatta",
+   "1992-12-13"
+  ],
+  [
+   "Le Havre",
+   "Ebroni Gnoan",
+   "2005-04-18"
+  ],
+  [
+   "Le Mans",
+   "Lenny Videira",
+   "2006-07-05"
+  ],
+  [
+   "RC Lens",
+   "Souleymane Sagnan",
+   "2006-05-06"
+  ],
+  [
+   "RC Lens",
+   "Léopold Joursky",
+   "2008-10-03"
+  ],
+  [
+   "Monaco",
+   "Samuel Nibombe",
+   "2007-08-15"
+  ],
+  [
+   "Paris FC",
+   "Ibrahim Meïté",
+   "2004-07-26"
+  ]
+ ],
+ "clubes_sem_wikipedia": [
+  "Monaco"
+ ],
+ "ambiguos": [
+  [
+   "Coritiba",
+   "Fabinho",
+   "1999-11-18"
+  ],
+  [
+   "Levante",
+   "Víctor García",
+   "1997-01-01"
+  ]
+ ],
+ "resumo": {
+  "jogadores": 4001,
+  "com_foto": 2461,
+  "com_bandeira": 3968,
+  "com_posicao": 3831,
+  "clube_por_fonte": {
+   "fi": 279,
+   "wikipedia": 3240,
+   "fd": 482
+  },
+  "clubes": 285,
+  "clubes_com_escudo": 116,
+  "por_liga": {
+   "Brasileirão": 839,
+   "Premier League": 599,
+   "LaLiga": 559,
+   "Serie A": 591,
+   "Bundesliga": 525,
+   "Ligue 1": 515
+  },
+  "fonte_elenco_por_clube": {
+   "Fluminense": "en:Current squad",
+   "Mineiro": "en:First team squad",
+   "Grêmio": "en:First team squad",
+   "Paranaense": "en:Current squad",
+   "Palmeiras": "en:First-team squad",
+   "Botafogo": "en:Current squad",
+   "Cruzeiro": "en:Current squad",
+   "Chapecoense": "en:Current squad",
+   "São Paulo": "en:First-team squad",
+   "Bahia": "en:Current squad",
+   "Corinthians": "en:First-team squad",
+   "Vasco da Gama": "en:First-team squad",
+   "Vitória": "en:Current squad",
+   "Flamengo": "en:First-team squad",
+   "Coritiba": "en:Current squad",
+   "Bragantino": "en:Current squad",
+   "Clube do Remo": "en:First team squad",
+   "Mirassol": "en:Current squad",
+   "Internacional": "en:First team",
+   "Santos": "en:Current squad",
+   "Arsenal": "en:First-team squad",
+   "Aston Villa": "en:First-team squad",
+   "Chelsea": "en:First-team squad",
+   "Everton": "en:First-team squad",
+   "Fulham": "en:Current squad",
+   "Liverpool": "en:First-team squad",
+   "Man City": "en:First-team squad",
+   "Man United": "en:First-team squad",
+   "Newcastle": "en:First-team squad",
+   "Sunderland": "en:First team squad",
+   "Tottenham": "en:Current squad",
+   "Hull City": "en:Current squad",
+   "Leeds United": "en:First-team squad",
+   "Ipswich Town": "en:Current squad",
+   "Nottingham": "en:First team",
+   "Crystal Palace": "en:First-team squad",
+   "Brighton Hove": "en:First-team squad",
+   "Brentford": "en:First team squad",
+   "Bournemouth": "en:Current squad",
+   "Coventry City": "en:First-team squad",
+   "Athletic": "en:Current squad",
+   "Atleti": "en:Current squad",
+   "Osasuna": "en:Current squad",
+   "Espanyol": "en:Current squad",
+   "Barça": "en:Current squad",
+   "Getafe": "en:Current squad",
+   "Málaga": "en:First-team squad",
+   "Real Madrid": "en:Current squad",
+   "Rayo Vallecano": "en:Current squad",
+   "Levante": "en:Current squad",
+   "Real Betis": "en:First-team",
+   "Real Sociedad": "en:Current squad",
+   "Villarreal": "en:Current squad",
+   "Valencia": "en:Current squad",
+   "Alavés": "en:Current squad",
+   "Elche": "en:Current squad",
+   "Celta": "en:First-team squad",
+   "Sevilla FC": "en:Current squad",
+   "Deportivo": "en:First-team squad",
+   "Santander": "en:Current squad",
+   "Milan": "en:Current squad",
+   "Fiorentina": "en:Current squad",
+   "Roma": "en:Current squad",
+   "Atalanta": "en:Current squad",
+   "Bologna": "en:Current squad",
+   "Cagliari": "en:Current squad",
+   "Genoa": "en:Current squad",
+   "Inter": "en:Current squad",
+   "Juventus": "en:Current squad",
+   "Lazio": "en:Current squad",
+   "Parma": "en:Current squad",
+   "Napoli": "en:Current squad",
+   "Udinese": "en:Current squad",
+   "Venezia FC": "en:Current squad",
+   "Frosinone": "en:Current squad",
+   "Sassuolo": "en:Current squad",
+   "Torino": "en:Current squad",
+   "Lecce": "en:Current squad",
+   "Monza": "en:First-team squad",
+   "Como 1907": "en:Current squad",
+   "1. FC Köln": "en:Current squad",
+   "Hoffenheim": "en:Current squad",
+   "Leverkusen": "en:Current squad",
+   "Dortmund": "en:Current squad",
+   "Bayern": "en:Current squad",
+   "Schalke": "en:Current squad",
+   "HSV": "en:Current squad",
+   "Stuttgart": "en:Current squad",
+   "Bremen": "en:Current squad",
+   "Mainz": "en:Current squad",
+   "Augsburg": "en:Current squad",
+   "Freiburg": "en:Current squad",
+   "M'gladbach": "en:Current squad",
+   "Frankfurt": "en:Current squad",
+   "Union Berlin": "en:Current squad",
+   "SC Paderborn": "en:Current squad",
+   "Elversberg": "en:Current squad",
+   "RB Leipzig": "en:Current squad",
+   "Toulouse": "en:Current squad",
+   "Brest": "en:Squad",
+   "Marseille": "en:First-team squad",
+   "Auxerre": "en:Current squad",
+   "Lille": "en:Current squad",
+   "Nice": "en:Current squad",
+   "Olympique Lyon": "en:Current squad",
+   "PSG": "en:Current squad",
+   "Lorient": "en:Current squad",
+   "Stade Rennais": "en:Current squad",
+   "Troyes": "en:Current squad",
+   "Angers SCO": "en:Current squad",
+   "Le Havre": "en:Current squad",
+   "Le Mans": "en:Current squad",
+   "RC Lens": "en:Current squad",
+   "Monaco": null,
+   "Strasbourg": "en:Current squad",
+   "Paris FC": "en:Current squad"
+  },
+  "conflitos": 35,
+  "sem_wikidata": 221,
+  "ambiguos": 2
+ }
+}
