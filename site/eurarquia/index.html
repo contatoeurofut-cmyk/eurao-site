@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eurarquia: participações em gols na temporada 2026/27 | Eurão</title>
+<meta name="description" content="Eurarquia: o top 10 de gols + assistências da temporada 2026/27 nas competições de clubes, com jogadores das 7 principais ligas da Europa. Atualizado toda noite.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2424c4">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icone-192.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;font-family:'Archivo',system-ui,sans-serif;color:#fff;background:#2424c4 url(/img/fundo.jpg) center top/cover no-repeat}
+a{color:#fff}a:hover{color:#ffe14d}
+button{font:inherit}
+.page{max-width:1228px;margin:0 auto;padding:0 24px 64px;padding-left:max(24px,env(safe-area-inset-left));padding-right:max(24px,env(safe-area-inset-right))}
+
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:24px}
+.logo{display:inline-flex;min-height:44px;align-items:center}
+.logo img{height:34px;width:auto;display:block}
+.top-r{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border-radius:999px;background:rgba(10,12,60,.55);font-weight:600;font-size:15px;color:#fff;border:0}
+.pill strong{color:#ffe14d;font-weight:800}
+.replay{cursor:pointer;border:2px solid rgba(255,255,255,.55);background:transparent;font-weight:800;letter-spacing:.03em}
+.replay:hover{background:rgba(255,255,255,.12)}
+.replay svg{width:18px;height:18px}
+
+.hero{text-align:center;padding:30px 0 34px}
+.hero h1{margin:0;font-size:clamp(54px,10.8vw,150px);font-weight:900;font-stretch:125%;line-height:.9;letter-spacing:-.01em;text-shadow:0 0 26px rgba(150,150,255,.95),0 0 70px rgba(120,120,255,.7)}
+.hero p{margin:20px 0 0;font-size:clamp(12px,1.6vw,20px);font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+
+.panel{background:rgba(26,27,52,.92);border:2px solid rgba(255,255,255,.16);border-radius:28px;padding:22px 20px 18px;box-shadow:0 30px 60px rgba(10,10,80,.45)}
+.grid{display:grid;grid-template-columns:7% 50% repeat(4,minmax(0,1fr));gap:10px;align-items:center}
+.head{padding:0 0 12px}
+.head span{font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;text-align:center}
+ol{list-style:none;margin:0;padding:0}
+#top{display:flex;flex-direction:column;gap:10px}
+.row{position:relative;will-change:transform}
+.row.anim{transition:transform .75s cubic-bezier(.2,.8,.2,1),opacity .5s}
+.pos{display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:800}
+.pos b{font-size:34px;line-height:1}
+.mv{font-size:20px;line-height:1;transition:opacity .4s}
+.up{color:#8ff0b8}.down{color:#ffa3a3}.same{color:rgba(255,255,255,.65)}.new{color:#ffe14d;font-size:13px;letter-spacing:.06em}
+.card{position:relative;height:118px;border-radius:18px;border:2px solid rgba(255,255,255,.28);transition:box-shadow .35s}
+.crest{position:absolute;left:18px;top:19px;width:76px;height:76px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center;padding:12px}
+.crest img{max-width:100%;max-height:100%;display:block}
+.face{position:absolute;left:100px;bottom:0;width:112px;height:136px;display:flex;align-items:flex-end;justify-content:center}
+.face img{max-width:100%;max-height:100%;display:block}
+.face svg{width:100%;height:100%}
+.nm{position:absolute;left:226px;right:58px;top:0;bottom:0;display:flex;align-items:center;justify-content:center;font-size:clamp(26px,3.2vw,42px);font-weight:800;letter-spacing:-.025em;white-space:nowrap;overflow:hidden;text-shadow:0 3px 0 rgba(0,0,0,.25)}
+.flag{position:absolute;right:16px;top:14px;width:36px;height:24px;border-radius:4px;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.85)}
+.crown{position:absolute;left:4px;top:-8px;width:46px;transform:rotate(-20deg)}
+.medal .nm{color:#1b1505;text-shadow:0 2px 0 rgba(255,255,255,.35)}
+.medal .face svg{fill:rgba(0,0,0,.16)}
+.face svg{fill:rgba(255,255,255,.2)}
+.tile{height:118px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:clamp(34px,4.6vw,62px);font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;border:2px solid rgba(255,255,255,.14);transition:box-shadow .35s}
+.t-ga{background:linear-gradient(180deg,#3e3ef2,#1d1dbf);border-color:rgba(170,170,255,.6)}
+.lead .t-ga{color:#ffd60a}
+.t-g{background:#121216}.t-a{background:#2c2c32}.t-j{background:#766c6b}
+.hl .card{box-shadow:0 0 0 3px #ffe14d,0 0 34px rgba(255,225,77,.7)}
+.tile.hl{box-shadow:0 0 0 3px #ffe14d}
+
+.briga{margin-top:48px}
+.briga-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;margin-bottom:10px}
+.briga h2{margin:0;font-size:32px;font-weight:900;font-stretch:115%}
+.briga-h p{margin:0;font-size:14px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.mini{display:grid;grid-template-columns:64px 34px minmax(0,1fr) repeat(4,72px);gap:12px;align-items:center;min-height:56px;border-top:1px solid rgba(255,255,255,.12);font-size:18px;font-weight:700;text-align:center}
+.mini.mh{min-height:36px;border-top:0;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.mini .nmm{text-align:left;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini .mga{color:#c9c9ff;font-weight:900}
+.mini .pm{display:flex;align-items:center;justify-content:center;gap:8px}
+.mini .pm .mv{font-size:14px}
+.mini img.mc{width:30px;height:30px;object-fit:contain;background:#fff;border-radius:50%;padding:4px}
+
+.como{margin-top:48px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:28px}
+.como p{margin:0 0 10px;max-width:680px;font-size:16px;line-height:1.55;font-weight:500;color:rgba(255,255,255,.92)}
+.como p strong{color:#fff;font-weight:800}
+.como .links{display:flex;flex-direction:column;align-items:flex-end;gap:12px;font-size:16px;font-weight:700}
+.como .links img{height:30px;width:auto;display:block}
+.msg{padding:40px 10px;text-align:center;font-size:18px;font-weight:600}
+
+@media (max-width:760px){
+  .page{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
+  .top{padding-top:16px}
+  .logo img{height:26px}
+  .pill{min-height:40px;padding:0 12px;font-size:13px}
+  .hero{padding:20px 0 20px}
+  .hero p{letter-spacing:.14em}
+  .panel{border-radius:20px;padding:14px 6px 8px}
+  .grid{grid-template-columns:8% 44% repeat(4,minmax(0,1fr));gap:4px}
+  .head span{font-size:10px;letter-spacing:.03em}
+  #top{gap:4px}
+  .pos{gap:2px}.pos b{font-size:16px}.mv{font-size:12px}.new{font-size:9px}
+  .card{height:58px;border-radius:12px;border-width:1.5px}
+  .face{left:4px;width:42px;height:54px}
+  .crest{left:32px;top:auto;bottom:4px;width:22px;height:22px;padding:3px;box-shadow:0 0 0 1.5px rgba(255,255,255,.4)}
+  .nm{left:60px;right:6px;bottom:6px;justify-content:flex-start;font-size:16px;font-stretch:85%;letter-spacing:-.02em;text-shadow:0 2px 0 rgba(0,0,0,.2)}
+  .flag{top:auto;bottom:6px;right:6px;width:18px;height:12px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.85)}
+  .crown{left:-4px;top:-9px;width:24px}
+  .tile{height:58px;border-radius:10px;font-size:24px;border-width:1.5px}
+  .hl .card{box-shadow:0 0 0 2px #ffe14d,0 0 20px rgba(255,225,77,.7)}
+  .tile.hl{box-shadow:0 0 0 2px #ffe14d}
+  .briga{margin-top:26px}
+  .briga h2{font-size:22px}
+  .briga-h p{font-size:11px;letter-spacing:.14em}
+  .mini{grid-template-columns:40px 24px minmax(0,1fr) repeat(4,34px);gap:6px;font-size:14px;min-height:48px}
+  .mini.mh{font-size:10px;letter-spacing:.02em}
+  .mini img.mc{width:22px;height:22px;padding:3px}
+  .mini .pm{flex-direction:column;gap:1px}.mini .pm .mv{font-size:10px}
+  .como{margin-top:28px;flex-direction:column;align-items:center;text-align:center}
+  .como p{font-size:13px}
+  .como .links{align-items:center}
+}
+@media (prefers-reduced-motion:reduce){.row.anim,.card,.tile,.mv{transition:none}}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="top">
+  <a class="logo" href="/" aria-label="Eurão, página inicial"><img src="/img/eurao-logo.png" alt="Eurão" width="193" height="34"></a>
+  <div class="top-r">
+    <span class="pill" id="upd">Carregando</span>
+    <button type="button" class="pill replay" id="replay" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"></path><path d="M3 4v5h5"></path></svg>Rever atualização</button>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>EURARQUIA</h1>
+  <p>Participações em gols por clubes na temporada 2026/27</p>
+</section>
+
+<main>
+  <section class="panel" aria-label="Top 10">
+    <div class="grid head" aria-hidden="true"><span>Pos</span><span>Jogador</span><span>Part.</span><span>Gols</span><span>Assist.</span><span>Jogos</span></div>
+    <ol id="top"><li class="msg">Carregando o ranking</li></ol>
+  </section>
+
+  <section class="panel briga" aria-labelledby="briga-t">
+    <div class="briga-h"><h2 id="briga-t">NA BRIGA</h2><p>Do 11º ao 15º</p></div>
+    <div class="mini mh" aria-hidden="true"><span>Pos</span><span></span><span style="text-align:left">Jogador</span><span>G/A</span><span>Gols</span><span>Assist.</span><span>Jogos</span></div>
+    <ol id="briga"></ol>
+  </section>
+</main>
+
+<section class="como">
+  <div>
+    <p><strong>Como contamos:</strong> gols + assistências em todas as competições oficiais de clubes da temporada 2026/27, para jogadores das 7 ligas mais fortes da Europa. Seleções, amistosos e pré-temporada ficam de fora.</p>
+    <p><strong>Empate:</strong> vence quem joga na liga mais bem colocada no ranking da UEFA; depois, quem tem mais G/A na Champions League; depois, a ordem alfabética.</p>
+    <p id="extras"></p>
+    <p>Dados das ligas e da Champions: <a href="https://www.football-data.org" target="_blank" rel="noopener noreferrer">football-data.org</a>.</p>
+  </div>
+  <div class="links">
+    <a href="/" aria-label="Eurão, página inicial"><img src="/img/eurao-logo.png" alt="Eurão" width="170" height="30"></a>
+    <a href="https://www.instagram.com/euraooficial" target="_blank" rel="noopener noreferrer">Acompanhe no Instagram</a>
+    <a href="https://www.youtube.com/@EuraoOficial" target="_blank" rel="noopener noreferrer">Eurão no YouTube</a>
+  </div>
+</section>
+</div>
+
+<script>
+(function () {
+  var FONTE = "https://raw.githubusercontent.com/contatoeurofut-cmyk/eurao-site/main/data/eurarquia.json";
+  var MEDAL = {
+    1: "linear-gradient(90deg,#8a6512 0%,#f3d36a 48%,#b88b22 100%)",
+    2: "linear-gradient(90deg,#5f6672 0%,#e9edf2 48%,#98a0ac 100%)",
+    3: "linear-gradient(90deg,#66351a 0%,#e3a067 48%,#a1602f 100%)"
+  };
+  var BLUE = [["#262ba0","#5058f2"],["#22268f","#474ee2"],["#1e2181","#3e44cf"],["#1a1d73","#363bba"],["#171965","#2e32a3"],["#141657","#272a8b"],["#11124a","#212374"]];
+  var SIL = '<svg viewBox="0 0 112 136" aria-hidden="true"><circle cx="56" cy="50" r="30"></circle><path d="M6 136C8 100 30 88 56 88s48 12 50 48z"></path></svg>';
+  var CROWN = '<svg class="crown" viewBox="0 0 40 28" aria-hidden="true"><path d="M3 24 1 7l10 8 9-13 9 13 10-8-2 17z" fill="#f6c21c" stroke="#7a5200" stroke-width="1.6" stroke-linejoin="round"></path></svg>';
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var dados = null, timers = [];
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+  function bg(pos) { if (MEDAL[pos]) return MEDAL[pos]; var c = BLUE[Math.min(pos, 10) - 4]; return "linear-gradient(90deg," + c[0] + " 0%," + c[1] + " 48%," + c[0] + " 100%)"; }
+  function flag(p, cls) { return p.bandeira ? '<img class="' + cls + '" src="https://flagcdn.com/w80/' + esc(p.bandeira) + '.png" alt="' + esc(p.pais) + '" loading="lazy">' : ""; }
+  function crest(p, cls) { return p.escudo ? '<img class="' + (cls || "") + '" src="' + esc(p.escudo) + '" alt="' + esc(p.clube) + '" loading="lazy">' : ""; }
+  function face(p) { return p.rosto ? '<img src="rostos/' + p.id + '.png" alt="" loading="lazy">' : SIL; }
+  function mov(p) {
+    var o = dados.ontem && dados.ontem[String(p.id)];
+    if (!dados.ontemData) return '<span class="mv same">=</span>';
+    if (!o) return '<span class="mv new">NOVO</span>';
+    var d = o.pos - p.pos;
+    if (d > 0) return '<span class="mv up" aria-label="subiu ' + d + '">▲' + d + '</span>';
+    if (d < 0) return '<span class="mv down" aria-label="caiu ' + (-d) + '">▼' + (-d) + '</span>';
+    return '<span class="mv same" aria-label="mesma posição">=</span>';
+  }
+
+  function fmtHora(iso) {
+    var d = new Date(iso);
+    var opt = { timeZone: "America/Sao_Paulo" };
+    var dia = new Intl.DateTimeFormat("pt-BR", Object.assign({ day: "2-digit", month: "2-digit" }, opt)).format(d);
+    var hoje = new Intl.DateTimeFormat("pt-BR", Object.assign({ day: "2-digit", month: "2-digit" }, opt)).format(new Date());
+    var hora = new Intl.DateTimeFormat("pt-BR", Object.assign({ hour: "2-digit", minute: "2-digit" }, opt)).format(d);
+    return (dia === hoje ? "hoje" : dia) + ", " + hora;
+  }
+
+  function rowHTML(p) {
+    return '<li class="row grid' + (p.pos === 1 ? " lead" : "") + '" data-id="' + p.id + '">' +
+      '<div class="pos"><b>' + p.pos + "</b>" + mov(p) + "</div>" +
+      '<div class="card' + (p.pos <= 3 ? " medal" : "") + '" style="background:' + bg(p.pos) + '">' +
+        '<div class="crest">' + crest(p) + "</div>" +
+        (p.pos === 1 ? CROWN : "") +
+        '<div class="face">' + face(p) + "</div>" +
+        '<span class="nm">' + esc(p.nome) + "</span>" + flag(p, "flag") +
+      "</div>" +
+      '<div class="tile t-ga" data-k="ga">' + p.ga + '</div><div class="tile t-g" data-k="gols">' + p.gols +
+      '</div><div class="tile t-a" data-k="assist">' + p.assist + '</div><div class="tile t-j" data-k="jogos">' + p.jogos + "</div></li>";
+  }
+
+  function miniHTML(p) {
+    return '<li class="mini"><span class="pm">' + p.pos + mov(p) + "</span>" + crest(p, "mc") +
+      '<span class="nmm">' + esc(p.nome) + '</span><span class="mga">' + p.ga + "</span><span>" + p.gols +
+      "</span><span>" + p.assist + "</span><span>" + p.jogos + "</span></li>";
+  }
+
+  // Pinta uma linha como se estivesse na posição "pos" (cores, coroa, número).
+  function paint(li, p, pos) {
+    var card = li.querySelector(".card");
+    card.style.background = bg(pos);
+    card.classList.toggle("medal", pos <= 3);
+    li.classList.toggle("lead", pos === 1);
+    var cr = card.querySelector(".crown");
+    if (pos === 1 && !cr) card.insertAdjacentHTML("beforeend", CROWN);
+    if (pos !== 1 && cr) cr.remove();
+    li.querySelector(".pos b").textContent = pos;
+  }
+
+  function setNums(li, vals) {
+    li.querySelectorAll(".tile").forEach(function (t) { t.textContent = vals[t.getAttribute("data-k")]; });
+  }
+
+  function render() {
+    var top = dados.jogadores.slice(0, 10), briga = dados.jogadores.slice(10, 15);
+    document.getElementById("top").innerHTML = top.map(rowHTML).join("");
+    document.getElementById("briga").innerHTML = briga.length ? briga.map(miniHTML).join("") : '<li class="msg">Ainda sem jogadores aqui.</li>';
+  }
+
+  function stop() { timers.forEach(clearTimeout); timers = []; }
+
+  function play() {
+    stop();
+    render();
+    var ontem = dados.ontem || {};
+    var top = dados.jogadores.slice(0, 10);
+    var mudou = top.some(function (p) { var o = ontem[String(p.id)]; return !o || o.ga !== p.ga || o.jogos !== p.jogos || o.pos !== p.pos; });
+    if (reduce || !dados.ontemData || !mudou) return;
+    var lis = Array.prototype.slice.call(document.querySelectorAll("#top .row"));
+    if (lis.length < 2) return;
+    var passo = lis[1].getBoundingClientRect().top - lis[0].getBoundingClientRect().top;
+
+    // 1. Mostra o dia anterior: números, posições e ordem de ontem.
+    lis.forEach(function (li, i) {
+      var p = top[i], o = ontem[String(p.id)];
+      li.querySelectorAll(".mv").forEach(function (m) { m.style.opacity = 0; });
+      if (o) {
+        setNums(li, o);
+        var de = Math.min(o.pos, 11);
+        paint(li, p, o.pos);
+        li.style.transform = "translateY(" + (de - p.pos) * passo + "px)";
+        if (o.pos > 10) li.style.opacity = 0;
+      }
+      li.style.zIndex = o && o.ga !== p.ga ? 2 : 1;
+    });
+
+    // 2. Os números rolam até os de hoje; quem mudou acende.
+    timers.push(setTimeout(function () {
+      var t0 = performance.now();
+      lis.forEach(function (li, i) {
+        var p = top[i], o = ontem[String(p.id)];
+        if (o && o.ga !== p.ga) li.classList.add("hl");
+        if (o) li.querySelectorAll(".tile").forEach(function (t) { if (o[t.getAttribute("data-k")] !== p[t.getAttribute("data-k")]) t.classList.add("hl"); });
+      });
+      (function frame(now) {
+        var k = Math.min(1, (now - t0) / 1100);
+        lis.forEach(function (li, i) {
+          var p = top[i], o = ontem[String(p.id)];
+          if (!o) return;
+          var v = {};
+          ["ga", "gols", "assist", "jogos"].forEach(function (key) { v[key] = Math.round(o[key] + (p[key] - o[key]) * k); });
+          setNums(li, v);
+        });
+        if (k < 1) timers.push(setTimeout(function () { requestAnimationFrame(frame); }, 16));
+      })(t0);
+    }, 1000));
+
+    // 3. As linhas deslizam para a ordem de hoje e as setas aparecem.
+    timers.push(setTimeout(function () {
+      lis.forEach(function (li, i) {
+        li.classList.add("anim");
+        li.style.transform = "translateY(0)";
+        li.style.opacity = 1;
+        paint(li, top[i], top[i].pos);
+        li.querySelectorAll(".mv").forEach(function (m) { m.style.opacity = 1; });
+      });
+    }, 2500));
+
+    timers.push(setTimeout(function () {
+      document.querySelectorAll(".hl").forEach(function (el) { el.classList.remove("hl"); });
+    }, 3700));
+  }
+
+  fetch(FONTE + "?t=" + Math.floor(Date.now() / 60000), { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      dados = d;
+      document.getElementById("upd").innerHTML = "Atualizado <strong>" + fmtHora(d.atualizado) + "</strong> (Brasília)";
+      var ex = document.getElementById("extras");
+      if (d.extrasAtualizado) {
+        var p = d.extrasAtualizado.split("-");
+        ex.innerHTML = "<strong>Copas, Liga Europa e Conference League</strong> entram uma vez por mês. Última conferência: " + p[2] + "/" + p[1] + ".";
+      } else {
+        ex.innerHTML = "<strong>Por enquanto</strong>, só as 7 ligas e a Champions League. Copas, Liga Europa e Conference League entram em breve, uma vez por mês.";
+      }
+      var btn = document.getElementById("replay");
+      if (d.ontemData && !reduce) { btn.hidden = false; btn.onclick = play; }
+      play();
+    })
+    .catch(function () {
+      document.getElementById("upd").textContent = "Sem conexão";
+      document.getElementById("top").innerHTML = '<li class="msg">Não foi possível carregar o ranking agora. Tente de novo em alguns minutos.</li>';
+    });
+})();
+</script>
+</body>
+</html>

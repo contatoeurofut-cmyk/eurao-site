@@ -1,0 +1,45 @@
+name: Atualizar Eurarquia
+
+on:
+  schedule:
+    # Todo dia às 03:05 UTC, que é 00:05 em Brasília. Evita o minuto 0, quando o GitHub atrasa mais.
+    - cron: "5 3 * * *"
+  workflow_dispatch: # botão "Run workflow" na aba Actions, para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: eurarquia
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Buscar gols e assistências
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+        run: python scripts/atualizar_eurarquia.py
+
+      - name: Salvar no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/eurarquia.json
+          if git diff --staged --quiet; then
+            echo "Nada mudou."
+          else
+            git commit -m "Eurarquia atualizada"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep 5
+            done
+          fi

@@ -1,0 +1,5 @@
+{
+  "_como_funciona": "Gols, assistências e jogos das competições que a football-data.org grátis não cobre (copas nacionais, supercopas, Liga Europa, Conference League), somados uma vez por mês a partir do BeSoccer. A chave de cada jogador é o id dele em eurarquia-jogadores.json. 'atualizado' é a data da última conferência (AAAA-MM-DD).",
+  "atualizado": null,
+  "jogadores": {}
+}
