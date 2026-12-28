@@ -625,19 +625,22 @@ def main():
     for lote in lotes(sorted({x for x in q_clube.values() if x and x not in clube_por_q}), 50):
         for e in api("www.wikidata.org", action="wbgetentities", ids="|".join(lote), props="labels", languages="pt|en", formatversion="1").get("entities", {}).values():
             lb = e.get("labels", {})
-            rotulos[e.get("id")] = (lb.get("pt") or lb.get("en") or {}).get("value")
+            rotulos[e.get("id")] = [(lb.get(l) or {}).get("value") for l in ("pt", "en")]
     externos = {}
     for t, q in titulos.items():
+        if fx.get(q, {}).get("encerrou"):
+            continue   # carreira de jogador encerrada: o "clube atual" da ficha seria o time que ele treina
         link, texto = infobox.get(t, (None, None))
         cq = q_clube.get(link) if link else None
         if cq in clube_por_q:
             clube_de[q], origem[q] = clube_por_q[cq], "wikipedia-ficha"
         elif texto and texto.lower() not in ("", "free agent", "retired", "unattached"):
-            nome_clube = limpo(rotulos.get(cq)) or limpo(texto)
+            opcoes = [limpa_titulo(x) for x in [limpo(texto)] + [limpo(r) for r in rotulos.get(cq, [])] if x]
+            nome_clube = min(opcoes, key=len) if opcoes else None
             if nome_clube:
                 ek = "wd" + (cq or re.sub(r"\W+", "", nome_clube)[:20])
                 sigla = re.sub(r"[^A-Z]", "", unicodedata.normalize("NFD", nome_clube).upper())[:3] or nome_clube[:3].upper()
-                externos.setdefault(ek, {"liga": None, "curto": limpa_titulo(nome_clube)[:26], "nome": nome_clube, "tla": sigla, "q": cq})
+                externos.setdefault(ek, {"liga": None, "curto": nome_clube, "nome": nome_clube, "tla": sigla, "q": cq})
                 clube_de[q], origem[q] = ek, "wikipedia-ficha"
         elif texto and texto.lower() == "free agent":
             origem[q] = "sem-clube"
@@ -683,7 +686,7 @@ def main():
         if bandeira and bandeira not in CODIGOS_BANDEIRA:
             reg["b"] = None
         nasc = ano(f.get("dob"))
-        if not k and origem.get(q) != "sem-clube" and (f.get("encerrou") or (nasc and nasc <= ANO_ATUAL - 36)):
+        if not k and origem.get(q) != "sem-clube":   # famoso sem clube atual: aposentado
             reg["ap"] = 1
         if origem.get(q) not in (None, "wikipedia"):
             reg["o"] = {"football-data": "fd", "wikipedia-ficha": "fi", "sem-clube": "sc"}[origem[q]]
