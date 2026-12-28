@@ -610,6 +610,11 @@ def main():
         br = bandeira in ("br", "pt")
         if p:
             nome = p.get("name")
+            # a football-data.org às vezes tira os acentos: usa a grafia da Wikipédia quando é o mesmo nome
+            for alt in (limpa_titulo(f.get("ptw")) if br else None, limpa_titulo(f.get("enw")), limpa_titulo(f.get("ptw")), f.get("pt"), f.get("en")):
+                if alt and norm(alt) == norm(nome) and alt != nome:
+                    nome = alt
+                    break
         elif br and f.get("ptw"):
             nome = limpa_titulo(f["ptw"])
         else:
