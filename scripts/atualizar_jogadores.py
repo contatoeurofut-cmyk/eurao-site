@@ -636,6 +636,9 @@ def main():
             clube_de[q], origem[q] = clube_por_q[cq], "wikipedia-ficha"
         elif texto and texto.lower() not in ("", "free agent", "retired", "unattached"):
             opcoes = [limpa_titulo(x) for x in [limpo(texto)] + [limpo(r) for r in rotulos.get(cq, [])] if x]
+            # seleção nacional não é clube (o "clube atual" de quem é técnico de seleção)
+            if any(norm(x) in nomes_paises or re.search(r"national|sele[cç][aã]o|selecci", norm(x)) for x in opcoes):
+                opcoes = []
             nome_clube = min(opcoes, key=len) if opcoes else None
             if nome_clube:
                 ek = "wd" + (cq or re.sub(r"\W+", "", nome_clube)[:20])
