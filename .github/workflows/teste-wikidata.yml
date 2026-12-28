@@ -18,4 +18,4 @@ jobs:
       - name: Comparar elencos com o Wikidata
         env:
           FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
-        run: python scripts/teste_wikidata.py
+        run: python scripts/teste_wikidata2.py
