@@ -594,12 +594,12 @@ def main():
     for q, k in clube_de.items():
         por_clube[k].append(q)
     for k, p in sem_q:
-        nt, ano = toks(p.get("name")), (p.get("dateOfBirth") or "")[:4]
+        nt, ano_fd = toks(p.get("name")), (p.get("dateOfBirth") or "")[:4]
         achado = None
         for q in por_clube.get(k, []):
             f = fx.get(q, {})
             nomes = set().union(*(toks(x) for x in [f.get("pt"), f.get("en"), f.get("ptw"), f.get("enw")] if x)) if f else set()
-            if (nt & nomes) - NOMES_COMUNS and (not ano or (f.get("dob") or "")[:4] == ano) and q not in fd_por_q:
+            if (nt & nomes) - NOMES_COMUNS and (not ano_fd or (f.get("dob") or "")[:4] == ano_fd) and q not in fd_por_q:
                 achado = q
                 break
         if achado:

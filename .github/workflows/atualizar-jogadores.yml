@@ -28,16 +28,23 @@ jobs:
         run: pip install pillow "opencv-python-headless==4.10.0.84" "numpy<2.3" cairosvg
 
       - name: Recuperar fotos já recortadas
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: cache-escalacao
-          key: rostos-v1-${{ github.run_id }}
-          restore-keys: rostos-v1-
+          key: rostos-v2-${{ github.run_id }}
+          restore-keys: rostos-v2-
 
       - name: Montar o banco de jogadores
         env:
           FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
         run: python scripts/atualizar_jogadores.py
+
+      - name: Guardar fotos recortadas (mesmo se der erro)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: cache-escalacao
+          key: rostos-v2-${{ github.run_id }}
 
       - name: Salvar no repositório
         run: |
