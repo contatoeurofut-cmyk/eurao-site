@@ -57,7 +57,7 @@ for code, name in COMPS.items():
         if any(t in n for t in TRACKED):
             g, a = s.get("goals") or 0, s.get("assists") or 0
             pm = s.get("playedMatches")
-            lines.append(f"- {pname} ({s['team']['shortName']}): {g} gols, {a} assist., {pm} jogos")
+            lines.append(f"- {pname} | id {s['player']['id']} | {s['player'].get('nationality')} | {s['team']['shortName']} (id {s['team']['id']}) | crest {s['team'].get('crest')} | {g}+{a} em {pm}")
             t = totals.setdefault(pname, {"g": 0, "a": 0, "comps": []})
             t["g"] += g; t["a"] += a; t["comps"].append(code)
     lines.append("")
