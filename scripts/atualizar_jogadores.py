@@ -27,11 +27,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 UA = "EuraoEscalacao/1.0 (https://eurao.com.br; contato via GitHub contatoeurofut-cmyk)"
-LIGAS = ["BSA", "PL", "PD", "SA", "BL1", "FL1"]
-NOME_LIGA = {"BSA": "Brasileirão", "PL": "Premier League", "PD": "LaLiga", "SA": "Serie A", "BL1": "Bundesliga", "FL1": "Ligue 1"}
-PAIS_LIGA = {"BSA": "Q155", "PL": "Q145", "PD": "Q29", "SA": "Q38", "BL1": "Q183", "FL1": "Q142"}
-FAMOSOS_MIN_LINKS = 60
-FAMOSOS_MAX = 2500
+LIGAS = ["BSA", "PL", "PD", "SA", "BL1", "FL1", "PPL", "DED"]
+NOME_LIGA = {"BSA": "Brasileirão", "PL": "Premier League", "PD": "LaLiga", "SA": "Serie A", "BL1": "Bundesliga", "FL1": "Ligue 1", "PPL": "Liga Portugal", "DED": "Eredivisie"}
+PAIS_LIGA = {"BSA": "Q155", "PL": "Q145", "PD": "Q29", "SA": "Q38", "BL1": "Q183", "FL1": "Q142", "PPL": "Q45", "DED": "Q55"}
+FAMOSOS_MIN_LINKS = 40
+FAMOSOS_MAX = 3000
 DETECTOR = None
 ROSTO = 96          # pixels de cada rosto
 ESCUDO = 64
@@ -287,9 +287,9 @@ def clube_atual_infobox(titulos):
         por_titulo = {}
         for p in q.get("pages", []):
             txt = ((p.get("revisions") or [{}])[0].get("slots", {}).get("main", {}) or {}).get("content", "")
-            m = re.search(r"\|\s*current[_ ]?club\s*=\s*(.*)", txt or "")
-            if m:
-                val = m.group(1).strip()
+            m = re.search(r"\|[ \t]*current[_ ]?club[ \t]*=[ \t]*([^\n]*)", txt or "")
+            val = re.split(r"\s\|\s", m.group(1).strip())[0] if m else ""
+            if val and not val.startswith("|") and not val.startswith("}}"):
                 link = re.search(r"\[\[([^\]|#]+)", val)
                 por_titulo[p["title"]] = (link.group(1).strip() if link else None, re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", val).split("<")[0].split("{{")[0].strip())
             else:
@@ -541,6 +541,27 @@ def main():
     todos = set(clube_de) | set(famosos)
     fx = fichas(todos)
 
+    # Jogador da football-data.org sem ligação, mas que a Wikipédia já pôs no mesmo clube: é o mesmo
+    sobrou = []
+    por_clube = defaultdict(list)
+    for q, k in clube_de.items():
+        por_clube[k].append(q)
+    for k, p in sem_q:
+        nt, ano = toks(p.get("name")), (p.get("dateOfBirth") or "")[:4]
+        achado = None
+        for q in por_clube.get(k, []):
+            f = fx.get(q, {})
+            nomes = set().union(*(toks(x) for x in [f.get("pt"), f.get("en"), f.get("ptw"), f.get("enw")] if x)) if f else set()
+            if (nt & nomes) - NOMES_COMUNS and (not ano or (f.get("dob") or "")[:4] == ano) and q not in fd_por_q:
+                achado = q
+                break
+        if achado:
+            fd_por_q[achado] = (k, p)
+        else:
+            sobrou.append((k, p))
+    relatorio["sem_wikidata"] = [x for x in relatorio["sem_wikidata"] if any(x[1] == p.get("name") for _, p in sobrou)]
+    sem_q = sobrou
+
     # Clube atual dos famosos pela ficha da Wikipédia em inglês
     titulos = {fx[q]["enw"]: q for q in famosos if fx.get(q, {}).get("enw")}
     infobox = clube_atual_infobox(list(titulos))
@@ -594,7 +615,7 @@ def main():
                "a": int(f["dob"][:4]) if f.get("dob") else None}
         if norm(busca) != norm(nome):
             reg["s"] = busca
-        if q in pos_rosto:
+        if q in pos_rosto and prontos[q][1]:   # só fotos em que um rosto foi encontrado
             reg["r"] = pos_rosto[q]
         if origem.get(q) not in (None, "wikipedia"):
             reg["o"] = {"football-data": "fd", "wikipedia-ficha": "fi", "sem-clube": "sc"}[origem[q]]
@@ -620,6 +641,7 @@ def main():
     contagem = Counter(j.get("o", "wikipedia") for j in jogadores)
     relatorio["resumo"] = {
         "jogadores": len(jogadores), "com_foto": sum(1 for j in jogadores if "r" in j),
+        "fotos_descartadas_sem_rosto": sum(1 for q, (_, achou) in prontos.items() if not achou),
         "com_bandeira": sum(1 for j in jogadores if j.get("b")), "com_posicao": sum(1 for j in jogadores if j.get("p")),
         "clube_por_fonte": dict(contagem), "clubes": len(saida_clubes), "clubes_com_escudo": sum(1 for c in saida_clubes.values() if "e" in c),
         "por_liga": {NOME_LIGA[l]: sum(1 for j in jogadores if j["c"] and clubes[j["c"]].get("liga") == l) for l in LIGAS},
