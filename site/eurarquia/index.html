@@ -38,6 +38,7 @@ button{font:inherit}
 .panel{background:rgba(26,27,52,.92);border:2px solid rgba(255,255,255,.16);border-radius:28px;padding:22px 20px 18px;box-shadow:0 30px 60px rgba(10,10,80,.45)}
 .grid{display:grid;grid-template-columns:7% 50% repeat(4,minmax(0,1fr));gap:10px;align-items:center}
 .head{padding:0 0 12px}
+.head i,.mh i{font-style:normal}.sm{display:none}
 .head span{font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;text-align:center}
 ol{list-style:none;margin:0;padding:0}
 #top{display:flex;flex-direction:column;gap:10px}
@@ -56,6 +57,7 @@ ol{list-style:none;margin:0;padding:0}
 .nm{position:absolute;left:226px;right:58px;top:0;bottom:0;display:flex;align-items:center;justify-content:center;font-size:clamp(26px,3.2vw,42px);font-weight:800;letter-spacing:-.025em;white-space:nowrap;overflow:hidden;text-shadow:0 3px 0 rgba(0,0,0,.25)}
 .flag{position:absolute;right:16px;top:14px;width:36px;height:24px;border-radius:4px;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.85)}
 .crown{position:absolute;left:4px;top:-8px;width:46px;transform:rotate(-20deg)}
+.nm.long{font-size:clamp(22px,2.6vw,34px)}
 .medal .nm{color:#1b1505;text-shadow:0 2px 0 rgba(255,255,255,.35)}
 .medal .face svg{fill:rgba(0,0,0,.16)}
 .face svg{fill:rgba(255,255,255,.2)}
@@ -94,7 +96,9 @@ ol{list-style:none;margin:0;padding:0}
   .hero p{letter-spacing:.14em}
   .panel{border-radius:20px;padding:14px 6px 8px}
   .grid{grid-template-columns:8% 44% repeat(4,minmax(0,1fr));gap:4px}
-  .head span{font-size:10px;letter-spacing:.03em}
+  .head span{font-size:11px;letter-spacing:.03em}
+  .lg{display:none}.sm{display:inline}
+  .nm.long{font-size:13.5px}
   #top{gap:4px}
   .pos{gap:2px}.pos b{font-size:16px}.mv{font-size:12px}.new{font-size:9px}
   .card{height:58px;border-radius:12px;border-width:1.5px}
@@ -137,13 +141,13 @@ ol{list-style:none;margin:0;padding:0}
 
 <main>
   <section class="panel" aria-label="Top 10">
-    <div class="grid head" aria-hidden="true"><span>Pos</span><span>Jogador</span><span>Part.</span><span>Gols</span><span>Assist.</span><span>Jogos</span></div>
+    <div class="grid head" aria-hidden="true"><span>Pos</span><span>Jogador</span><span><i class="lg">Part.</i><i class="sm">G/A</i></span><span><i class="lg">Gols</i><i class="sm">G</i></span><span><i class="lg">Assist.</i><i class="sm">A</i></span><span><i class="lg">Jogos</i><i class="sm">J</i></span></div>
     <ol id="top"><li class="msg">Carregando o ranking</li></ol>
   </section>
 
   <section class="panel briga" aria-labelledby="briga-t">
     <div class="briga-h"><h2 id="briga-t">NA BRIGA</h2><p>Do 11º ao 15º</p></div>
-    <div class="mini mh" aria-hidden="true"><span>Pos</span><span></span><span style="text-align:left">Jogador</span><span>G/A</span><span>Gols</span><span>Assist.</span><span>Jogos</span></div>
+    <div class="mini mh" aria-hidden="true"><span>Pos</span><span></span><span style="text-align:left">Jogador</span><span>G/A</span><span><i class="lg">Gols</i><i class="sm">G</i></span><span><i class="lg">Assist.</i><i class="sm">A</i></span><span><i class="lg">Jogos</i><i class="sm">J</i></span></div>
     <ol id="briga"></ol>
   </section>
 </main>
@@ -184,7 +188,7 @@ ol{list-style:none;margin:0;padding:0}
   function face(p) { return p.rosto ? '<img src="rostos/' + p.id + '.png" alt="" loading="lazy">' : SIL; }
   function mov(p) {
     var o = dados.ontem && dados.ontem[String(p.id)];
-    if (!dados.ontemData) return '<span class="mv same">=</span>';
+    if (!dados.ontemData) return '';
     if (!o) return '<span class="mv new">NOVO</span>';
     var d = o.pos - p.pos;
     if (d > 0) return '<span class="mv up" aria-label="subiu ' + d + '">▲' + d + '</span>';
@@ -208,7 +212,7 @@ ol{list-style:none;margin:0;padding:0}
         '<div class="crest">' + crest(p) + "</div>" +
         (p.pos === 1 ? CROWN : "") +
         '<div class="face">' + face(p) + "</div>" +
-        '<span class="nm">' + esc(p.nome) + "</span>" + flag(p, "flag") +
+        '<span class="nm' + (p.nome.length > 10 ? " long" : "") + '">' + esc(p.nome) + "</span>" + flag(p, "flag") +
       "</div>" +
       '<div class="tile t-ga" data-k="ga">' + p.ga + '</div><div class="tile t-g" data-k="gols">' + p.gols +
       '</div><div class="tile t-a" data-k="assist">' + p.assist + '</div><div class="tile t-j" data-k="jogos">' + p.jogos + "</div></li>";
