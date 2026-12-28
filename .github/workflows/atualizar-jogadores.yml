@@ -1,0 +1,53 @@
+name: Atualizar jogadores da Escalação
+
+on:
+  schedule:
+    # Toda segunda-feira, 06:23 UTC
+    - cron: "23 6 * * 1"
+  workflow_dispatch: # botão "Run workflow" na aba Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jogadores
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Instalar bibliotecas de imagem
+        run: pip install pillow "opencv-python-headless==4.10.0.84" "numpy<2.3" cairosvg
+
+      - name: Recuperar fotos já recortadas
+        uses: actions/cache@v4
+        with:
+          path: cache-escalacao
+          key: rostos-v1-${{ github.run_id }}
+          restore-keys: rostos-v1-
+
+      - name: Montar o banco de jogadores
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+        run: python scripts/atualizar_jogadores.py
+
+      - name: Salvar no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/escalacao
+          if git diff --staged --quiet; then
+            echo "Nada mudou."
+          else
+            git commit -m "Jogadores da Escalação atualizados"
+            git pull --rebase
+            git push
+          fi
