@@ -31,7 +31,7 @@
    "competicao": "Premier League",
    "encerrado": true,
    "aoVivo": false,
-   "situacao": "TIMED",
+   "situacao": "FINISHED",
    "golsMandante": 2,
    "golsVisitante": 0,
    "status": "confirmado",
@@ -150,5 +150,5 @@
   "inter juventus mdbsxdb 16285159": 558453,
   "tottenham hotspur manchester city ri 16363765": 560731
  },
- "atualizado": "2026-12-28T08:47:07Z"
+ "atualizado": "2026-12-28T12:28:53Z"
 }
