@@ -24,6 +24,11 @@ SAIDA = Path(__file__).resolve().parent.parent / "data" / "pl-tabela.json"
 TENTATIVAS = 3
 ESPERA_MAXIMA = 90  # segundos
 
+
+class ForaDoAr(SystemExit):
+    """A football-data.org está com problema no servidor dela (erro 5xx ou sem conexão).
+    Não é culpa nossa: quem chama pode encerrar sem erro e tentar na próxima execução."""
+
 # Os 20 clubes da previsão: código usado no site -> pedaço do nome na API
 CLUBES = {
     "ARS": "arsenal", "AVL": "aston villa", "BOU": "bournemouth", "BRE": "brentford",
@@ -58,6 +63,12 @@ def baixar(chave, url):
                 print(f"Limite atingido (429). Esperando {espera}s antes de tentar de novo.")
                 time.sleep(espera)
                 continue
+            if e.code >= 500:
+                if tentativa < TENTATIVAS:
+                    print(f"Erro HTTP {e.code} no servidor da football-data.org. Tentando de novo em 30s.")
+                    time.sleep(30)
+                    continue
+                raise ForaDoAr(f"A football-data.org respondeu HTTP {e.code} {TENTATIVAS} vezes seguidas.")
             if e.code in (400, 401, 403):
                 sys.exit(f"A API recusou a chave (HTTP {e.code}). Confira o secret FOOTBALL_DATA_API_KEY.")
             sys.exit(f"Erro HTTP {e.code} da football-data.org.")
@@ -66,7 +77,7 @@ def baixar(chave, url):
                 print(f"Falha de conexão ({e.reason}). Tentando de novo em 20s.")
                 time.sleep(20)
                 continue
-            sys.exit(f"Não consegui falar com a football-data.org: {e.reason}")
+            raise ForaDoAr(f"Não consegui falar com a football-data.org: {e.reason}")
     sys.exit("Desisti depois de várias tentativas.")
 
 
@@ -222,4 +233,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except ForaDoAr as e:
+        print(f"{e} Nada foi alterado; a próxima execução tenta de novo.")
+        sys.exit(0)

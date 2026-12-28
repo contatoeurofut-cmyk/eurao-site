@@ -34,7 +34,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from atualizar_tabela_pl import baixar  # mesma rotina de download, com limite de requisições
+from atualizar_tabela_pl import ForaDoAr, baixar  # mesma rotina de download, com limite de requisições
 
 PLANILHA_CSV = (
     "https://docs.google.com/spreadsheets/d/e/2PACX-1vQfUZ44Twd33pYtOozF4siSeNtgKHhlfgXT3HXsfRYbvLeD4m-CrE_TnfU0PmNuurzrdr0sLx5rqJcw"
@@ -351,4 +351,10 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except ForaDoAr as e:
+        # Instabilidade passageira da football-data.org: a agenda atual continua no ar
+        # e a execução seguinte (15 min depois) tenta de novo, sem e-mail de falha.
+        print(f"{e} Nada foi alterado; a próxima execução tenta de novo.")
+        sys.exit(0)
