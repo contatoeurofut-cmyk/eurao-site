@@ -502,6 +502,76 @@
 "nome": "Eintracht Frankfurt",
 "tla": "SGE"
 },
+"fd1903": {
+"cores": [
+"#d0d0d0",
+"#907010"
+],
+"e": [
+0,
+116
+],
+"liga": "PPL",
+"n": "SL Benfica",
+"nome": "Sport Lisboa e Benfica",
+"tla": "BEN"
+},
+"fd1909": {
+"cores": [
+"#f0f010",
+"#101010"
+],
+"e": [
+0,
+117
+],
+"liga": "DED",
+"n": "Cambuur",
+"nome": "SC Cambuur-Leeuwarden",
+"tla": "CAM"
+},
+"fd1912": {
+"cores": [
+"#f01030",
+"#1070d0"
+],
+"e": [
+0,
+118
+],
+"liga": "DED",
+"n": "Telstar",
+"nome": "Telstar 1963",
+"tla": "TEL"
+},
+"fd1915": {
+"cores": [
+"#101010",
+"#f01010"
+],
+"e": [
+0,
+119
+],
+"liga": "DED",
+"n": "NEC",
+"nome": "NEC",
+"tla": "NEC"
+},
+"fd1920": {
+"cores": [
+"#101010",
+"#107050"
+],
+"e": [
+0,
+120
+],
+"liga": "DED",
+"n": "Sittard",
+"nome": "Fortuna Sittard",
+"tla": "SIT"
+},
 "fd2": {
 "cores": [
 "#1050b0",
@@ -796,6 +866,34 @@
 "nome": "US Sassuolo Calcio",
 "tla": "SAS"
 },
+"fd496": {
+"cores": [
+"#101010",
+"#905010"
+],
+"e": [
+0,
+121
+],
+"liga": "PPL",
+"n": "Rio Ave",
+"nome": "Rio Ave FC",
+"tla": "RIO"
+},
+"fd498": {
+"cores": [
+"#107050",
+"#107030"
+],
+"e": [
+0,
+122
+],
+"liga": "PPL",
+"n": "Sporting CP",
+"nome": "Sporting Clube de Portugal",
+"tla": "SPO"
+},
 "fd5": {
 "cores": [
 "#d01030",
@@ -809,6 +907,20 @@
 "n": "Bayern",
 "nome": "FC Bayern München",
 "tla": "FCB"
+},
+"fd503": {
+"cores": [
+"#1070b0",
+"#105090"
+],
+"e": [
+0,
+123
+],
+"liga": "PPL",
+"n": "Porto",
+"nome": "FC Porto",
+"tla": "FCP"
 },
 "fd511": {
 "cores": [
@@ -1048,6 +1160,104 @@
 "nome": "AS Monaco FC",
 "tla": "ASM"
 },
+"fd5527": {
+"cores": [
+"#101010",
+"#301010"
+],
+"e": [
+0,
+124
+],
+"liga": "PPL",
+"n": "Acad. Viseu",
+"nome": "Académico de Viseu FC",
+"tla": "ACV"
+},
+"fd5529": {
+"cores": [
+"#d0b030",
+"#9050b0"
+],
+"e": [
+0,
+125
+],
+"liga": "PPL",
+"n": "CD Nacional",
+"nome": "CD Nacional",
+"tla": "CDN"
+},
+"fd5530": {
+"cores": [
+"#d03030",
+"#105070"
+],
+"e": [
+0,
+126
+],
+"liga": "PPL",
+"n": "Santa Clara",
+"nome": "CD Santa Clara",
+"tla": "CD "
+},
+"fd5531": {
+"cores": [
+"#1010d0",
+"#f0f010"
+],
+"e": [
+0,
+127
+],
+"liga": "PPL",
+"n": "Famalicão",
+"nome": "FC Famalicão",
+"tla": "FAM"
+},
+"fd5533": {
+"cores": [
+"#103070",
+"#105090"
+],
+"e": [
+0,
+128
+],
+"liga": "PPL",
+"n": "Gil Vicente",
+"nome": "Gil Vicente FC",
+"tla": "GIL"
+},
+"fd5543": {
+"cores": [
+"#101010",
+"#909090"
+],
+"e": [
+0,
+129
+],
+"liga": "PPL",
+"n": "Vitória SC",
+"nome": "Vitória SC",
+"tla": "GUI"
+},
+"fd5575": {
+"cores": [
+"#103010",
+"#901010"
+],
+"e": [
+0,
+130
+],
+"liga": "PPL",
+"n": "Marítimo",
+"nome": "CS Marítimo",
+"tla": "CSM"
+},
 "fd558": {
 "cores": [
 "#f03050",
@@ -1090,6 +1300,20 @@
 "nome": "RC Deportivo La Coruña",
 "tla": "DEP"
 },
+"fd5613": {
+"cores": [
+"#707050",
+"#505030"
+],
+"e": [
+0,
+131
+],
+"liga": "PPL",
+"n": "Braga",
+"nome": "Sporting Clube de Braga",
+"tla": "SCB"
+},
 "fd57": {
 "cores": [
 "#d01050",
@@ -1131,6 +1355,34 @@
 "n": "Aston Villa",
 "nome": "Aston Villa FC",
 "tla": "AVL"
+},
+"fd582": {
+"cores": [
+"#1050b0",
+"#b0b050"
+],
+"e": [
+0,
+132
+],
+"liga": "PPL",
+"n": "Estoril Praia",
+"nome": "GD Estoril Praia",
+"tla": "EST"
+},
+"fd583": {
+"cores": [
+"#b09010",
+"#b0b030"
+],
+"e": [
+0,
+133
+],
+"liga": "PPL",
+"n": "Moreirense",
+"nome": "Moreirense FC",
+"tla": "MOR"
 },
 "fd586": {
 "cores": [
@@ -1272,6 +1524,34 @@
 "nome": "Manchester United FC",
 "tla": "MUN"
 },
+"fd6618": {
+"cores": [
+"#101010",
+"#707070"
+],
+"e": [
+0,
+134
+],
+"liga": "PPL",
+"n": "Casa Pia",
+"nome": "Casa Pia AC",
+"tla": "CAS"
+},
+"fd666": {
+"cores": [
+"#f01030",
+"#f01010"
+],
+"e": [
+0,
+135
+],
+"liga": "DED",
+"n": "Twente",
+"nome": "FC Twente '65",
+"tla": "TWE"
+},
 "fd6684": {
 "cores": [
 "#f01010",
@@ -1314,6 +1594,174 @@
 "nome": "Newcastle United FC",
 "tla": "NEW"
 },
+"fd670": {
+"cores": [
+"#101010",
+"#f01010"
+],
+"e": [
+0,
+136
+],
+"liga": "DED",
+"n": "Excelsior",
+"nome": "SBV Excelsior",
+"tla": "EXC"
+},
+"fd672": {
+"cores": [
+"#b03030",
+"#101050"
+],
+"e": [
+0,
+137
+],
+"liga": "DED",
+"n": "Willem II",
+"nome": "Willem II Tilburg",
+"tla": "WII"
+},
+"fd673": {
+"cores": [
+"#3070b0",
+"#105090"
+],
+"e": [
+0,
+138
+],
+"liga": "DED",
+"n": "Heerenveen",
+"nome": "SC Heerenveen",
+"tla": "HEE"
+},
+"fd674": {
+"cores": [
+"#f01010",
+"#f0d0b0"
+],
+"e": [
+0,
+139
+],
+"liga": "DED",
+"n": "PSV",
+"nome": "PSV",
+"tla": "PSV"
+},
+"fd675": {
+"cores": [
+"#101010",
+"#d0d0d0"
+],
+"e": [
+0,
+140
+],
+"liga": "DED",
+"n": "Feyenoord",
+"nome": "Feyenoord Rotterdam",
+"tla": "FEY"
+},
+"fd676": {
+"cores": [
+"#f01010",
+"#105090"
+],
+"e": [
+0,
+141
+],
+"liga": "DED",
+"n": "Utrecht",
+"nome": "FC Utrecht",
+"tla": "UTR"
+},
+"fd677": {
+"cores": [
+"#107050",
+"#309070"
+],
+"e": [
+0,
+142
+],
+"liga": "DED",
+"n": "Groningen",
+"nome": "FC Groningen",
+"tla": "GRO"
+},
+"fd678": {
+"cores": [
+"#d0d0d0",
+"#b0b0b0"
+],
+"e": [
+0,
+143
+],
+"liga": "DED",
+"n": "Ajax",
+"nome": "AFC Ajax",
+"tla": "AJA"
+},
+"fd680": {
+"cores": [
+"#107030",
+"#103010"
+],
+"e": [
+0,
+144
+],
+"liga": "DED",
+"n": "Den Haag",
+"nome": "ADO Den Haag",
+"tla": "ADO"
+},
+"fd6806": {
+"cores": [
+"#d0d0d0",
+"#b0b0b0"
+],
+"e": [
+0,
+145
+],
+"liga": "DED",
+"n": "Sparta",
+"nome": "Sparta Rotterdam",
+"tla": "SPA"
+},
+"fd682": {
+"cores": [
+"#d01030",
+"#101010"
+],
+"e": [
+0,
+146
+],
+"liga": "DED",
+"n": "AZ",
+"nome": "AZ",
+"tla": "AZ"
+},
+"fd684": {
+"cores": [
+"#70d0f0",
+"#1050b0"
+],
+"e": [
+0,
+147
+],
+"liga": "DED",
+"n": "Zwolle",
+"nome": "PEC Zwolle",
+"tla": "ZWO"
+},
 "fd7": {
 "cores": [
 "#103090",
@@ -1341,6 +1789,34 @@
 "n": "Sunderland",
 "nome": "Sunderland AFC",
 "tla": "SUN"
+},
+"fd712": {
+"cores": [
+"#f0f010",
+"#90b0d0"
+],
+"e": [
+0,
+148
+],
+"liga": "PPL",
+"n": "Arouca",
+"nome": "FC Arouca",
+"tla": "FCA"
+},
+"fd718": {
+"cores": [
+"#f0d010",
+"#d01030"
+],
+"e": [
+0,
+149
+],
+"liga": "DED",
+"n": "Go Ahead",
+"nome": "Go Ahead Eagles",
+"tla": "GOA"
 },
 "fd719": {
 "cores": [
@@ -1425,6 +1901,20 @@
 "n": "Atleti",
 "nome": "Club Atlético de Madrid",
 "tla": "ATL"
+},
+"fd7822": {
+"cores": [
+"#f0f050",
+"#b0b030"
+],
+"e": [
+0,
+150
+],
+"liga": "PPL",
+"n": "Alverca",
+"nome": "FC Alverca",
+"tla": "ALV"
 },
 "fd79": {
 "cores": [
@@ -1552,6 +2042,20 @@
 "nome": "Real Betis Balompié",
 "tla": "BET"
 },
+"fd9136": {
+"cores": [
+"#10b050",
+"#f05030"
+],
+"e": [
+0,
+151
+],
+"liga": "PPL",
+"n": "Amadora",
+"nome": "CF Estrela da Amadora",
+"tla": "AMA"
+},
 "fd92": {
 "cores": [
 "#103090",
@@ -1622,68 +2126,428 @@
 "nome": "ACF Fiorentina",
 "tla": "FIO"
 },
+"wdBirgunjUnited": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Birgunj United",
+"nome": "Birgunj United",
+"tla": "BIR"
+},
+"wdCaravacamanager": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Caravaca",
+"nome": "Caravaca (manager)",
+"tla": "CAR"
+},
+"wdCroatiaU21manager": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Croatia U21",
+"nome": "Croatia U21 (manager)",
+"tla": "CRO"
+},
+"wdEichinghofen": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Eichinghofen",
+"nome": "Eichinghofen",
+"tla": "EIC"
+},
+"wdHT16": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "HT 16",
+"nome": "HT 16",
+"tla": "HT"
+},
+"wdInterdeSanCarlos": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Inter de San Carlos",
+"nome": "Inter de San Carlos",
+"tla": "INT"
+},
+"wdMTJPravenec": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "MTJ Pravenec",
+"nome": "MTJ Pravenec",
+"tla": "MTJ"
+},
+"wdNone": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "None",
+"nome": "None",
+"tla": "NON"
+},
+"wdQ101859": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "VfL Wolfsburg",
+"nome": "VfL Wolfsburg",
+"tla": "VFL"
+},
+"wdQ1023227": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Clube Desportivo de Tondel",
+"nome": "Clube Desportivo de Tondela",
+"tla": "CLU"
+},
 "wdQ1023532": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Atlas (head coach)",
-"nome": "Atlas (head coach)",
+"n": "Atlas Fútbol Club",
+"nome": "Atlas Fútbol Club",
 "tla": "ATL"
+},
+"wdQ102720": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Hertha BSC",
+"nome": "Hertha BSC",
+"tla": "HER"
+},
+"wdQ10292312": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Grêmio Novorizontino",
+"nome": "Grêmio Novorizontino",
+"tla": "GRE"
+},
+"wdQ10308": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Real Zaragoza",
+"nome": "Real Zaragoza",
+"tla": "REA"
+},
+"wdQ1041788": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Urawa Red Diamonds Ladies",
+"nome": "Urawa Red Diamonds Ladies",
+"tla": "URA"
+},
+"wdQ1044651": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Vegalta Sendai",
+"nome": "Vegalta Sendai",
+"tla": "VEG"
+},
+"wdQ1045524": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Montedio Yamagata",
+"nome": "Montedio Yamagata",
+"tla": "MON"
 },
 "wdQ10467": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Barcelona B (assistant manager",
-"nome": "Barcelona B (assistant manager)",
-"tla": "BAR"
+"n": "Futbol Club Barcelona B",
+"nome": "Futbol Club Barcelona B",
+"tla": "FUT"
+},
+"wdQ1047535": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kyoto Sanga F.C.",
+"nome": "Kyoto Sanga F.C.",
+"tla": "KYO"
+},
+"wdQ1051203": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Qatar Sports Club",
+"nome": "Qatar Sports Club",
+"tla": "QAT"
+},
+"wdQ1051238": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sagan Tosu",
+"nome": "Sagan Tosu",
+"tla": "SAG"
 },
 "wdQ1056948": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Al Duhail",
-"nome": "Al Duhail",
-"tla": "ALD"
+"n": "Lekhwiya Sports Club",
+"nome": "Lekhwiya Sports Club",
+"tla": "LEK"
+},
+"wdQ105861": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Verein für Leibesübungen B",
+"nome": "Verein für Leibesübungen Bochum 1848",
+"tla": "VER"
+},
+"wdQ1062259": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Yokohama FC",
+"nome": "Yokohama FC",
+"tla": "YOK"
+},
+"wdQ1069091": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tochigi Soccer Club",
+"nome": "Tochigi Soccer Club",
+"tla": "TOC"
+},
+"wdQ107041297": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Forte Virtus FC",
+"nome": "Forte Virtus FC",
+"tla": "FOR"
+},
+"wdQ107176250": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Auckland United FC",
+"nome": "Auckland United FC",
+"tla": "AUC"
+},
+"wdQ107222614": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "ŁKS Goczałkowice-Zdrój",
+"nome": "ŁKS Goczałkowice-Zdrój",
+"tla": "KSG"
 },
 "wdQ107337028": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Al-Ittifaq",
-"nome": "Al-Ittifaq",
+"n": "Al-Ittifaq F. C.",
+"nome": "Al-Ittifaq F. C.",
 "tla": "ALI"
+},
+"wdQ109266159": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kanchanaburi Power F.C.",
+"nome": "Kanchanaburi Power F.C.",
+"tla": "KAN"
+},
+"wdQ1094113": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Villarreal Club de Fútbol ",
+"nome": "Villarreal Club de Fútbol B",
+"tla": "VIL"
+},
+"wdQ1103168": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Tijuana",
+"nome": "Club Tijuana",
+"tla": "CLU"
+},
+"wdQ11198990": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC TIAMO Hirakata",
+"nome": "FC TIAMO Hirakata",
+"tla": "FCT"
+},
+"wdQ11198999": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Imabari",
+"nome": "FC Imabari",
+"tla": "FCI"
+},
+"wdQ112072621": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "AF Elbasani",
+"nome": "AF Elbasani",
+"tla": "AFE"
+},
+"wdQ11283587": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Azul Claro Numazu",
+"nome": "Azul Claro Numazu",
+"tla": "AZU"
+},
+"wdQ113412230": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Rodina-2 Moscow",
+"nome": "FC Rodina-2 Moscow",
+"tla": "FCR"
+},
+"wdQ1139095": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Wydad Athletic Club",
+"nome": "Wydad Athletic Club",
+"tla": "WYD"
+},
+"wdQ1140538": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Knattspyrnufélagið Víkingu",
+"nome": "Knattspyrnufélagið Víkingur",
+"tla": "KNA"
 },
 "wdQ1143000": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Pumas UNAM",
-"nome": "Pumas UNAM",
-"tla": "PUM"
+"n": "Club Universidad Nacional",
+"nome": "Club Universidad Nacional",
+"tla": "CLU"
+},
+"wdQ1145693": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Matsumoto Yamaga FC",
+"nome": "Matsumoto Yamaga FC",
+"tla": "MAT"
+},
+"wdQ11558192": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Briobecca Urayasu Ichikawa",
+"nome": "Briobecca Urayasu Ichikawa",
+"tla": "BRI"
 },
 "wdQ115822651": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Gulf United  (manager)",
-"nome": "Gulf United  (manager)",
+"n": "Gulf United FC",
+"nome": "Gulf United FC",
 "tla": "GUL"
 },
-"wdQ11938": {
+"wdQ118945347": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "PSV",
-"nome": "PSV",
-"tla": "PSV"
+"n": "San Diego Football Club",
+"nome": "San Diego Football Club",
+"tla": "SAN"
+},
+"wdQ11945": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Girona Futbol Club",
+"nome": "Girona Futbol Club",
+"tla": "GIR"
+},
+"wdQ11979": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Unión Deportiva Las Palmas",
+"nome": "Unión Deportiva Las Palmas",
+"tla": "UNI"
+},
+"wdQ12247491": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Neom SC",
+"nome": "Neom SC",
+"tla": "NEO"
 },
 "wdQ123717355": {
 "cores": [
@@ -1694,23 +2558,113 @@
 "nome": "Auckland FC",
 "tla": "AUC"
 },
+"wdQ123925120": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Deportivo San Antonio",
+"nome": "Club Deportivo San Antonio Bulo Bulo",
+"tla": "CLU"
+},
 "wdQ125216774": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "United (head coach)",
-"nome": "United (head coach)",
+"n": "United Football Club",
+"nome": "United Football Club",
 "tla": "UNI"
 },
-"wdQ128446": {
+"wdQ125954440": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Porto",
-"nome": "Porto",
-"tla": "POR"
+"n": "Club Social y Deportivo Sa",
+"nome": "Club Social y Deportivo Salto del Guairá",
+"tla": "CLU"
+},
+"wdQ12637580": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "NK Croatia Zmijavci",
+"nome": "NK Croatia Zmijavci",
+"tla": "NKC"
+},
+"wdQ12637860": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "NK Stupčanica Olovo",
+"nome": "NK Stupčanica Olovo",
+"tla": "NKS"
+},
+"wdQ1276685": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "OL Lyonnes",
+"nome": "OL Lyonnes",
+"tla": "OLL"
+},
+"wdQ128020": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club The Strongest",
+"nome": "Club The Strongest",
+"tla": "CLU"
+},
+"wdQ129485707": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Palm City FC",
+"nome": "Palm City FC",
+"tla": "PAL"
+},
+"wdQ129673": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Ulsan HD Football Club",
+"nome": "Ulsan HD Football Club",
+"tla": "ULS"
+},
+"wdQ130493288": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Arabian Falcons FC",
+"nome": "Arabian Falcons FC",
+"tla": "ARA"
+},
+"wdQ131209": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Fußballklub Austria Wien",
+"nome": "Fußballklub Austria Wien",
+"tla": "FUS"
+},
+"wdQ131378": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "APOEL",
+"nome": "APOEL",
+"tla": "APO"
 },
 "wdQ131384708": {
 "cores": [
@@ -1721,67 +2675,193 @@
 "nome": "Atlético Dallas",
 "tla": "ATL"
 },
+"wdQ131425581": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Deportivo Totora Real",
+"nome": "Club Deportivo Totora Real Oruro",
+"tla": "CLU"
+},
+"wdQ131606011": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Guangzhou Dandelion Alpha ",
+"nome": "Guangzhou Dandelion Alpha F.C.",
+"tla": "GUA"
+},
+"wdQ131785": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Dinamarquesa de Fu",
+"nome": "Seleção Dinamarquesa de Futebol",
+"tla": "SEL"
+},
+"wdQ1322654": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Liga Deportiva Alajuelense",
+"nome": "Liga Deportiva Alajuelense",
+"tla": "LIG"
+},
 "wdQ133933852": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Banaat FC (head coach)",
-"nome": "Banaat FC (head coach)",
+"n": "Banaat FC",
+"nome": "Banaat FC",
 "tla": "BAN"
+},
+"wdQ1342155": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Fujieda MYFC",
+"nome": "Fujieda MYFC",
+"tla": "FUJ"
+},
+"wdQ134479": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Croata de Futebol",
+"nome": "Seleção Croata de Futebol",
+"tla": "SEL"
 },
 "wdQ134916": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Uruguay (head coach)",
-"nome": "Uruguay (head coach)",
-"tla": "URU"
+"n": "Seleção Uruguaia de Futebo",
+"nome": "Seleção Uruguaia de Futebol",
+"tla": "SEL"
 },
 "wdQ1349814": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Ravenna",
-"nome": "Ravenna",
+"n": "Ravenna Calcio",
+"nome": "Ravenna Calcio",
 "tla": "RAV"
 },
-"wdQ1429473": {
+"wdQ1366905": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| youth_years1 = 1992–1999 | y",
-"nome": "| youth_years1 = 1992–1999 | youth_clubs1 = Varzim",
-"tla": "YOU"
+"n": "FC Machida Zelvia",
+"nome": "FC Machida Zelvia",
+"tla": "FCM"
+},
+"wdQ138248": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "K. Sint-Truidense V.V.",
+"nome": "K. Sint-Truidense V.V.",
+"tla": "KSI"
+},
+"wdQ1386893": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "BG Pathum United Football ",
+"nome": "BG Pathum United Football Club",
+"tla": "BGP"
+},
+"wdQ1398111": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Fatih Karagümrük Spor Kulü",
+"nome": "Fatih Karagümrük Spor Kulübü",
+"tla": "FAT"
+},
+"wdQ141045": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kitchee SC",
+"nome": "Kitchee SC",
+"tla": "KIT"
+},
+"wdQ141931": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sportgemeinschaft Dynamo D",
+"nome": "Sportgemeinschaft Dynamo Dresden",
+"tla": "SPO"
+},
+"wdQ142581": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "St. Lucia F.C.",
+"nome": "St. Lucia F.C.",
+"tla": "STL"
 },
 "wdQ1457": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Sampdoria",
-"nome": "Sampdoria",
-"tla": "SAM"
+"n": "Unione Calcio Sampdoria",
+"nome": "Unione Calcio Sampdoria",
+"tla": "UNI"
 },
 "wdQ15214308": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Orlando City",
-"nome": "Orlando City",
+"n": "Orlando City Soccer Club",
+"nome": "Orlando City Soccer Club",
 "tla": "ORL"
+},
+"wdQ1536543": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tampines Rovers Football C",
+"nome": "Tampines Rovers Football Club",
+"tla": "TAM"
+},
+"wdQ1536956": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Ankara Keçiörengücü Spor K",
+"nome": "Ankara Keçiörengücü Spor Kulübü",
+"tla": "ANK"
 },
 "wdQ15786": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "1. FC Nürnberg (manager)",
-"nome": "1. FC Nürnberg (manager)",
+"n": "1. FC Nürnberg",
+"nome": "1. FC Nürnberg",
 "tla": "FCN"
 },
 "wdQ15799": {
@@ -1789,62 +2869,152 @@
 "#8a8f9c"
 ],
 "liga": null,
-"n": "River Plate",
-"nome": "River Plate",
-"tla": "RIV"
+"n": "Club Atlético River Plate",
+"nome": "Club Atlético River Plate",
+"tla": "CLU"
 },
 "wdQ1608208": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Jurong",
-"nome": "Jurong",
-"tla": "JUR"
+"n": "Albirex Niigata FC",
+"nome": "Albirex Niigata FC",
+"tla": "ALB"
+},
+"wdQ160826": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Sueca de Futebol",
+"nome": "Seleção Sueca de Futebol",
+"tla": "SEL"
 },
 "wdQ16243716": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Bengaluru",
-"nome": "Bengaluru",
+"n": "Bengaluru Football Club",
+"nome": "Bengaluru Football Club",
 "tla": "BEN"
+},
+"wdQ16320": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Atlético Peñarol",
+"nome": "Club Atlético Peñarol",
+"tla": "CLU"
+},
+"wdQ1633710": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Irtysh Omsk",
+"nome": "FC Irtysh Omsk",
+"tla": "FCI"
+},
+"wdQ163534": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Austríaca de Futeb",
+"nome": "Seleção Austríaca de Futebol",
+"tla": "SEL"
+},
+"wdQ163547": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Irlandesa de Futeb",
+"nome": "Seleção Irlandesa de Futebol",
+"tla": "SEL"
+},
+"wdQ1635767": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Wollongong Football Club",
+"nome": "Wollongong Football Club",
+"tla": "WOL"
 },
 "wdQ164089": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Mexico (head coach)",
-"nome": "Mexico (head coach)",
-"tla": "MEX"
+"n": "Seleção Mexicana de Futebo",
+"nome": "Seleção Mexicana de Futebol",
+"tla": "SEL"
+},
+"wdQ16412528": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "JK Tallinna Kalev II",
+"nome": "JK Tallinna Kalev II",
+"tla": "JKT"
+},
+"wdQ164134": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção de Futebol dos Est",
+"nome": "Seleção de Futebol dos Estados Unidos",
+"tla": "SEL"
 },
 "wdQ166776": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Belgium (manager)",
-"nome": "Belgium (manager)",
-"tla": "BEL"
+"n": "Seleção Belga de Futebol",
+"nome": "Seleção Belga de Futebol",
+"tla": "SEL"
 },
 "wdQ167615": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "CF Montréal",
-"nome": "CF Montréal",
-"tla": "CFM"
+"n": "Club de Foot Montréal",
+"nome": "Club de Foot Montréal",
+"tla": "CLU"
+},
+"wdQ1683280": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Japan national under-23 fo",
+"nome": "Japan national under-23 football team",
+"tla": "JAP"
+},
+"wdQ16836317": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Atlanta United Football Cl",
+"nome": "Atlanta United Football Club",
+"tla": "ATL"
 },
 "wdQ16838884": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Everton U18",
-"nome": "Everton U18",
+"n": "Everton F.C. Reserves and ",
+"nome": "Everton F.C. Reserves and Academy",
 "tla": "EVE"
 },
 "wdQ168397": {
@@ -1852,62 +3022,134 @@
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Romania (head coach)",
-"nome": "Romania (head coach)",
-"tla": "ROM"
+"n": "Seleção Romena de Futebol",
+"nome": "Seleção Romena de Futebol",
+"tla": "SEL"
 },
 "wdQ16844931": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Inter Miami",
-"nome": "Inter Miami",
-"tla": "INT"
+"n": "Club Internacional de Fútb",
+"nome": "Club Internacional de Fútbol Miami",
+"tla": "CLU"
+},
+"wdQ16844935": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Miami United Football Club",
+"nome": "Miami United Football Club",
+"tla": "MIA"
+},
+"wdQ16848949": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Cesena Football Club",
+"nome": "Cesena Football Club",
+"tla": "CES"
 },
 "wdQ16932": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Kashima Antlers (technical adv",
-"nome": "Kashima Antlers (technical adviser)",
+"n": "Kashima Antlers",
+"nome": "Kashima Antlers",
 "tla": "KAS"
+},
+"wdQ169985": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Pohang Steelers",
+"nome": "Pohang Steelers",
+"tla": "POH"
+},
+"wdQ170105": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sportverein Stuttgarter Ki",
+"nome": "Sportverein Stuttgarter Kickers",
+"tla": "SPO"
 },
 "wdQ170566": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Japan (assistant coach)",
-"nome": "Japan (assistant coach)",
-"tla": "JAP"
+"n": "Seleção Japonesa de Futebo",
+"nome": "Seleção Japonesa de Futebol",
+"tla": "SEL"
 },
 "wdQ170703": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Boca Juniors (president)",
-"nome": "Boca Juniors (president)",
-"tla": "BOC"
+"n": "Club Atlético Boca Juniors",
+"nome": "Club Atlético Boca Juniors",
+"tla": "CLU"
+},
+"wdQ172476": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Football Club des Girondin",
+"nome": "Football Club des Girondins de Bordeaux",
+"tla": "FOO"
+},
+"wdQ172567": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Beşiktaş Jimnastik Kulübü",
+"nome": "Beşiktaş Jimnastik Kulübü",
+"tla": "BES"
+},
+"wdQ172803": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Dínamo Zagreb",
+"nome": "Dínamo Zagreb",
+"tla": "DIN"
 },
 "wdQ172969": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Shakhtar Donetsk (Head Coach)",
-"nome": "Shakhtar Donetsk (Head Coach)",
-"tla": "SHA"
+"n": "Futbolniy Klub Shakhtar",
+"nome": "Futbolniy Klub Shakhtar",
+"tla": "FUT"
+},
+"wdQ173009": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Estrela Vermelha de Belgra",
+"nome": "Estrela Vermelha de Belgrado",
+"tla": "EST"
 },
 "wdQ17442894": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Pafos",
-"nome": "Pafos",
+"n": "Pafos FC",
+"nome": "Pafos FC",
 "tla": "PAF"
 },
 "wdQ174512": {
@@ -1915,26 +3157,134 @@
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Slovakia (assistant)",
-"nome": "Slovakia (assistant)",
-"tla": "SLO"
+"n": "Seleção Eslovaca de Futebo",
+"nome": "Seleção Eslovaca de Futebol",
+"tla": "SEL"
+},
+"wdQ17497": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Dinamo Moscovo",
+"nome": "FC Dinamo Moscovo",
+"tla": "FCD"
+},
+"wdQ17508490": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Rīgas FS",
+"nome": "Rīgas FS",
+"tla": "RIG"
+},
+"wdQ175145": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Marfinense de Fute",
+"nome": "Seleção Marfinense de Futebol",
+"tla": "SEL"
 },
 "wdQ176371": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "CSKA Moscow",
-"nome": "CSKA Moscow",
-"tla": "CSK"
+"n": "PFC CSKA Moscovo",
+"nome": "PFC CSKA Moscovo",
+"tla": "PFC"
+},
+"wdQ1770361": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Jong Ajax",
+"nome": "Jong Ajax",
+"tla": "JON"
+},
+"wdQ178378": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Deportivo Táchira Fútbol C",
+"nome": "Deportivo Táchira Fútbol Club",
+"tla": "DEP"
+},
+"wdQ179075": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Futbolniy Klub Dynamo Kyiv",
+"nome": "Futbolniy Klub Dynamo Kyiv",
+"tla": "FUT"
+},
+"wdQ180305": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Monaco",
+"nome": "Monaco (head coach)",
+"tla": "MON"
+},
+"wdQ180857": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Galesa de Futebol",
+"nome": "Seleção Galesa de Futebol",
+"tla": "SEL"
+},
+"wdQ181190": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Bósnia de Futebol",
+"nome": "Seleção Bósnia de Futebol",
+"tla": "SEL"
+},
+"wdQ181216": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Hrvatski Nogometni Klub Ha",
+"nome": "Hrvatski Nogometni Klub Hajduk Split",
+"tla": "HRV"
+},
+"wdQ18124291": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "A.S. Roma Primavera",
+"nome": "A.S. Roma Primavera",
+"tla": "ASR"
+},
+"wdQ1815297": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Union Sportive du Littoral",
+"nome": "Union Sportive du Littoral de Dunkerque",
+"tla": "UNI"
 },
 "wdQ18297": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Marine (advisor)",
-"nome": "Marine (advisor)",
+"n": "Marine F.C.",
+"nome": "Marine F.C.",
 "tla": "MAR"
 },
 "wdQ18380286": {
@@ -1942,36 +3292,207 @@
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Los Angeles FC",
-"nome": "Los Angeles FC",
+"n": "Los Angeles Football Club",
+"nome": "Los Angeles Football Club",
 "tla": "LOS"
+},
+"wdQ18460": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Salford City Football Club",
+"nome": "Salford City Football Club",
+"tla": "SAL"
+},
+"wdQ18512": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Forest Green Rovers F.C.",
+"nome": "Forest Green Rovers F.C.",
+"tla": "FOR"
 },
 "wdQ18520": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Luton Town (manager)",
-"nome": "Luton Town (manager)",
+"n": "Luton Town Football Club",
+"nome": "Luton Town Football Club",
 "tla": "LUT"
+},
+"wdQ186243": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Iraquiana de Futeb",
+"nome": "Seleção Iraquiana de Futebol",
+"tla": "SEL"
+},
+"wdQ186276": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Lituana de Futebol",
+"nome": "Seleção Lituana de Futebol",
+"tla": "SEL"
+},
+"wdQ18636563": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Melbourne Victory FC Youth",
+"nome": "Melbourne Victory FC Youth",
+"tla": "MEL"
+},
+"wdQ18659": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Swansea City Association F",
+"nome": "Swansea City Association Football Club",
+"tla": "SWA"
+},
+"wdQ18662": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Cardiff City Football Club",
+"nome": "Cardiff City Football Club",
+"tla": "CAR"
+},
+"wdQ186785": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Rosenborg Ballklub",
+"nome": "Rosenborg Ballklub",
+"tla": "ROS"
+},
+"wdQ18721": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Norwich City Football Club",
+"nome": "Norwich City Football Club",
+"tla": "NOR"
+},
+"wdQ18723": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Queens Park Rangers Footba",
+"nome": "Queens Park Rangers Football Club",
+"tla": "QUE"
+},
+"wdQ18732": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Southampton Football Club",
+"nome": "Southampton Football Club",
+"tla": "SOU"
+},
+"wdQ18747": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "West Ham United Football C",
+"nome": "West Ham United Football Club",
+"tla": "WES"
+},
+"wdQ18750": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Wigan Athletic Football Cl",
+"nome": "Wigan Athletic Football Club",
+"tla": "WIG"
+},
+"wdQ188430": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "F.C. København",
+"nome": "F.C. København",
+"tla": "FCK"
+},
+"wdQ188568": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Macedônia de Futeb",
+"nome": "Seleção Macedônia de Futebol",
+"tla": "SEL"
+},
+"wdQ189018": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Montenegrina de Fu",
+"nome": "Seleção Montenegrina de Futebol",
+"tla": "SEL"
 },
 "wdQ189671": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "FC Basel",
-"nome": "FC Basel",
+"n": "FC Basel 1893",
+"nome": "FC Basel 1893",
 "tla": "FCB"
+},
+"wdQ189723": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Saudita de Futebol",
+"nome": "Seleção Saudita de Futebol",
+"tla": "SEL"
+},
+"wdQ190561": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Standard de Liège",
+"nome": "Standard de Liège",
+"tla": "STA"
+},
+"wdQ190916": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Brugge K.V.",
+"nome": "Club Brugge K.V.",
+"tla": "CLU"
 },
 "wdQ192253": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Slovan Bratislava (head coach)",
-"nome": "Slovan Bratislava (head coach)",
-"tla": "SLO"
+"n": "ŠK Slovan Bratislava",
+"nome": "ŠK Slovan Bratislava",
+"tla": "SKS"
 },
 "wdQ192641": {
 "cores": [
@@ -1982,40 +3503,112 @@
 "nome": "Trabzonspor",
 "tla": "TRA"
 },
+"wdQ192828": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Selecção Angolana de Futeb",
+"nome": "Selecção Angolana de Futebol",
+"tla": "SEL"
+},
+"wdQ193377": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Stade Malherbe Caen",
+"nome": "Stade Malherbe Caen",
+"tla": "STA"
+},
 "wdQ193481": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Sparta Prague",
-"nome": "Sparta Prague",
-"tla": "SPA"
+"n": "AC Sparta Praha",
+"nome": "AC Sparta Praha",
+"tla": "ACS"
 },
-"wdQ193592": {
+"wdQ194387": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| position = Defensive midfiel",
-"nome": "| position = Defensive midfielder",
-"tla": "POS"
+"n": "Seleção Costarriquenha de ",
+"nome": "Seleção Costarriquenha de Futebol",
+"tla": "SEL"
+},
+"wdQ19442": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Barnsley Football Club",
+"nome": "Barnsley Football Club",
+"tla": "BAR"
+},
+"wdQ19444": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Birmingham City Football C",
+"nome": "Birmingham City Football Club",
+"tla": "BIR"
+},
+"wdQ19446": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Blackburn Rovers Football ",
+"nome": "Blackburn Rovers Football Club",
+"tla": "BLA"
 },
 "wdQ19458": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Burnley",
-"nome": "Burnley",
+"n": "Burnley Football Club",
+"nome": "Burnley Football Club",
 "tla": "BUR"
+},
+"wdQ19500": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Wolverhampton Wanderers F.",
+"nome": "Wolverhampton Wanderers F.C.",
+"tla": "WOL"
+},
+"wdQ19584": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Crawley Town Football Club",
+"nome": "Crawley Town Football Club",
+"tla": "CRA"
+},
+"wdQ19593": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Celtic Football Club",
+"nome": "Celtic Football Club",
+"tla": "CEL"
 },
 "wdQ19607": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Sheffield United",
-"nome": "Sheffield United",
+"n": "Sheffield United Football ",
+"nome": "Sheffield United Football Club",
 "tla": "SHE"
 },
 "wdQ196107": {
@@ -2023,9 +3616,72 @@
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Vancouver Whitecaps",
-"nome": "Vancouver Whitecaps",
+"n": "Vancouver Whitecaps Footba",
+"nome": "Vancouver Whitecaps Football Club",
 "tla": "VAN"
+},
+"wdQ19613395": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Çorum FK",
+"nome": "Çorum FK",
+"tla": "COR"
+},
+"wdQ19626": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Shrewsbury Town Football C",
+"nome": "Shrewsbury Town Football Club",
+"tla": "SHR"
+},
+"wdQ19628": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Olympiacos FC",
+"nome": "Olympiacos FC",
+"tla": "OLY"
+},
+"wdQ201567": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "IFK Göteborg",
+"nome": "IFK Göteborg",
+"tla": "IFK"
+},
+"wdQ201584": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "AEK Atenas",
+"nome": "AEK Atenas",
+"tla": "AEK"
+},
+"wdQ203573": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bursaspor Kulübü Derneği",
+"nome": "Bursaspor Kulübü Derneği",
+"tla": "BUR"
+},
+"wdQ204220": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "New York Red Bulls",
+"nome": "New York Red Bulls",
+"tla": "NEW"
 },
 "wdQ204357": {
 "cores": [
@@ -2036,41 +3692,113 @@
 "nome": "LA Galaxy",
 "tla": "LAG"
 },
+"wdQ20472948": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bodrum FK",
+"nome": "Bodrum FK",
+"tla": "BOD"
+},
+"wdQ204888": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "PAOK",
+"nome": "PAOK",
+"tla": "PAO"
+},
+"wdQ205732": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Debreceni VSC",
+"nome": "Debreceni VSC",
+"tla": "DEB"
+},
+"wdQ20683986": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Cringila Lions FC",
+"nome": "Cringila Lions FC",
+"tla": "CRI"
+},
 "wdQ207373": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Colo-Colo",
-"nome": "Colo-Colo",
-"tla": "COL"
+"n": "Club Social y Deportivo Co",
+"nome": "Club Social y Deportivo Colo-Colo",
+"tla": "CLU"
+},
+"wdQ20740338": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Football Club Nizhny Novgo",
+"nome": "Football Club Nizhny Novgorod",
+"tla": "FOO"
 },
 "wdQ207441": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Senegal (head coach)",
-"nome": "Senegal (head coach)",
-"tla": "SEN"
+"n": "Seleção Senegalesa de Fute",
+"nome": "Seleção Senegalesa de Futebol",
+"tla": "SEL"
+},
+"wdQ208396": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Ferencváros TC",
+"nome": "Ferencváros TC",
+"tla": "FER"
+},
+"wdQ209619": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Omladinski Fudbalski Klub ",
+"nome": "Omladinski Fudbalski Klub Beograd",
+"tla": "OML"
 },
 "wdQ20978061": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Villarreal ''Juvenil A'' (mana",
-"nome": "Villarreal ''Juvenil A'' (manager)",
+"n": "Villarreal CF Youth",
+"nome": "Villarreal CF Youth",
 "tla": "VIL"
+},
+"wdQ20984268": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Dong Nai City FC",
+"nome": "Dong Nai City FC",
+"tla": "DON"
 },
 "wdQ210025": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Nordsjælland (assistant coach)",
-"nome": "Nordsjælland (assistant coach)",
-"tla": "NOR"
+"n": "FC Nordsjælland",
+"nome": "FC Nordsjælland",
+"tla": "FCN"
 },
 "wdQ21066986": {
 "cores": [
@@ -2081,85 +3809,373 @@
 "nome": "Orlando Pride",
 "tla": "ORL"
 },
+"wdQ211906": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Brøndby IF",
+"nome": "Brøndby IF",
+"tla": "BRN"
+},
+"wdQ213161": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FK Čukarički Stankom",
+"nome": "FK Čukarički Stankom",
+"tla": "FKC"
+},
 "wdQ214940": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Estudiantes",
-"nome": "Estudiantes",
-"tla": "EST"
+"n": "Club Estudiantes de La Pla",
+"nome": "Club Estudiantes de La Plata",
+"tla": "CLU"
+},
+"wdQ214978": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Atlético Independient",
+"nome": "Club Atlético Independiente",
+"tla": "CLU"
+},
+"wdQ215163": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Atlético Vélez Sársfi",
+"nome": "Club Atlético Vélez Sársfield",
+"tla": "CLU"
+},
+"wdQ216032": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Koninklijke Racing Club Ge",
+"nome": "Koninklijke Racing Club Genk",
+"tla": "KON"
+},
+"wdQ21652498": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Iwaki Football Club",
+"nome": "Iwaki Football Club",
+"tla": "IWA"
+},
+"wdQ217644": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Atlético Juventud de ",
+"nome": "Club Atlético Juventud de Las Piedras",
+"tla": "CLU"
+},
+"wdQ218883": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Urawa Red Diamonds",
+"nome": "Urawa Red Diamonds",
+"tla": "URA"
+},
+"wdQ221671": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Slovan Liberec",
+"nome": "FC Slovan Liberec",
+"tla": "FCS"
+},
+"wdQ22661551": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Okinawa Sport-Verein",
+"nome": "Okinawa Sport-Verein",
+"tla": "OKI"
+},
+"wdQ2268833": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "K Beerschot VA",
+"nome": "K Beerschot VA",
+"tla": "KBE"
+},
+"wdQ22815363": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kōchi United SC",
+"nome": "Kōchi United SC",
+"tla": "KOC"
+},
+"wdQ2308515": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "K. Patro Eisden Maasmechel",
+"nome": "K. Patro Eisden Maasmechelen",
+"tla": "KPA"
+},
+"wdQ2331381": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Croatia national under-21 ",
+"nome": "Croatia national under-21 football team",
+"tla": "CRO"
+},
+"wdQ235910": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Emiradense de Fute",
+"nome": "Seleção Emiradense de Futebol",
+"tla": "SEL"
+},
+"wdQ2369822": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Serbian White Eagles FC",
+"nome": "Serbian White Eagles FC",
+"tla": "SER"
+},
+"wdQ24074158": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "KS Cracovia",
+"nome": "KS Cracovia",
+"tla": "KSC"
+},
+"wdQ2422811": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Chelsea Football Club Wome",
+"nome": "Chelsea Football Club Women",
+"tla": "CHE"
+},
+"wdQ2453706": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sampaio Corrêa Futebol Clu",
+"nome": "Sampaio Corrêa Futebol Clube",
+"tla": "SAM"
+},
+"wdQ247731": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kaizer Chiefs Football Clu",
+"nome": "Kaizer Chiefs Football Club",
+"tla": "KAI"
+},
+"wdQ248188": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Milton Keynes Dons Footbal",
+"nome": "Milton Keynes Dons Football Club",
+"tla": "MIL"
+},
+"wdQ24828730": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sporting Football Club",
+"nome": "Sporting Football Club",
+"tla": "SPO"
+},
+"wdQ2494171": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Dínamo Makhachkhala",
+"nome": "FC Dínamo Makhachkhala",
+"tla": "FCD"
+},
+"wdQ249662": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Nagoya Grampus",
+"nome": "Nagoya Grampus",
+"tla": "NAG"
+},
+"wdQ2508225": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Esporte Clube São José",
+"nome": "Esporte Clube São José",
+"tla": "ESP"
+},
+"wdQ255296": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Budapesti Vasas Sport Club",
+"nome": "Budapesti Vasas Sport Club",
+"tla": "BUD"
+},
+"wdQ2593147": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Manchester United U18",
+"nome": "Manchester United U18 (head coach)",
+"tla": "MAN"
+},
+"wdQ2620016": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Abha",
+"nome": "Abha",
+"tla": "ABH"
 },
 "wdQ2636005": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Al Shabab (sporting director)",
-"nome": "Al Shabab (sporting director)",
+"n": "Al Shabab Football Club",
+"nome": "Al Shabab Football Club",
 "tla": "ALS"
+},
+"wdQ2655899": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Riyadh",
+"nome": "Al-Riyadh",
+"tla": "ALR"
 },
 "wdQ267245": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Portugal (assistant head coach",
-"nome": "Portugal (assistant head coach)",
-"tla": "POR"
+"n": "Seleção Portuguesa de Fute",
+"nome": "Seleção Portuguesa de Futebol",
+"tla": "SEL"
 },
 "wdQ2674": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Palermo (head coach)",
-"nome": "Palermo (head coach)",
+"n": "Palermo Football Club",
+"nome": "Palermo Football Club",
 "tla": "PAL"
+},
+"wdQ268208": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Australiana de Fut",
+"nome": "Seleção Australiana de Futebol",
+"tla": "SEL"
 },
 "wdQ271574": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Oviedo (manager)",
-"nome": "Oviedo (manager)",
-"tla": "OVI"
+"n": "Real Oviedo",
+"nome": "Real Oviedo",
+"tla": "REA"
 },
-"wdQ280658": {
+"wdQ2783054": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| position = Forward",
-"nome": "| position = Forward",
-"tla": "POS"
+"n": "INAC Kobe Leonessa",
+"nome": "INAC Kobe Leonessa",
+"tla": "INA"
 },
-"wdQ28232636": {
+"wdQ27971": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| youth_years1   = 1981–1989 |",
-"nome": "| youth_years1   = 1981–1989 |youth_clubs1 = Rockmount",
-"tla": "YOU"
+"n": "seleção tunisina de tutebo",
+"nome": "seleção tunisina de tutebol",
+"tla": "SEL"
 },
 "wdQ283545": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Al Sadd",
-"nome": "Al Sadd",
+"n": "Al-Sadd Sports Club",
+"nome": "Al-Sadd Sports Club",
 "tla": "ALS"
+},
+"wdQ283760": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Arabi Sports Club",
+"nome": "Al-Arabi Sports Club",
+"tla": "ALA"
+},
+"wdQ283767": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Wahda Sports Cultural C",
+"nome": "Al-Wahda Sports Cultural Club",
+"tla": "ALW"
 },
 "wdQ284452": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Al Ahli",
-"nome": "Al Ahli",
+"n": "Al-Ahli Sports Club",
+"nome": "Al-Ahli Sports Club",
 "tla": "ALA"
 },
 "wdQ286191": {
@@ -2167,18 +4183,135 @@
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Al-Qadsiah",
-"nome": "Al-Qadsiah",
+"n": "Al-Qadsiah Football Club",
+"nome": "Al-Qadsiah Football Club",
 "tla": "ALQ"
+},
+"wdQ286801": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sharjah FC",
+"nome": "Sharjah FC",
+"tla": "SHA"
+},
+"wdQ28693099": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Nankatsu SC",
+"nome": "Nankatsu SC",
+"tla": "NAN"
+},
+"wdQ28802449": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Gyeongju KHNP WFC",
+"nome": "Gyeongju KHNP WFC",
+"tla": "GYE"
+},
+"wdQ288031": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Persatuan Bolasepak Negeri",
+"nome": "Persatuan Bolasepak Negeri Sembilan",
+"tla": "PER"
+},
+"wdQ290893": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Santos de Guápiles",
+"nome": "Santos de Guápiles",
+"tla": "SAN"
+},
+"wdQ290940": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Associação Desportiva São ",
+"nome": "Associação Desportiva São Caetano",
+"tla": "ASS"
+},
+"wdQ29108": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Zenit São Petersburgo",
+"nome": "FC Zenit São Petersburgo",
+"tla": "FCZ"
+},
+"wdQ29115": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Lokomotiv Moscou",
+"nome": "FC Lokomotiv Moscou",
+"tla": "FCL"
+},
+"wdQ291471": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "AEL Limassol",
+"nome": "AEL Limassol",
+"tla": "AEL"
+},
+"wdQ2917880": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Salamanca Club de Fútbol U",
+"nome": "Salamanca Club de Fútbol UDS",
+"tla": "SAL"
+},
+"wdQ2946174": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Futebol Clube Atlético Cea",
+"nome": "Futebol Clube Atlético Cearense",
+"tla": "FUT"
+},
+"wdQ2980003": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Sportivo San Lorenzo",
+"nome": "Club Sportivo San Lorenzo",
+"tla": "CLU"
 },
 "wdQ298217": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Avellino (head coach)",
-"nome": "Avellino (head coach)",
-"tla": "AVE"
+"n": "Unione Sportiva Avellino 1",
+"nome": "Unione Sportiva Avellino 1912",
+"tla": "UNI"
+},
+"wdQ30115942": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Deportivo Toluca F.C.",
+"nome": "Deportivo Toluca F.C.",
+"tla": "DEP"
 },
 "wdQ3029309": {
 "cores": [
@@ -2189,32 +4322,176 @@
 "nome": "V-Varen Nagasaki",
 "tla": "VVA"
 },
+"wdQ3044339": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Japan national under-17 fo",
+"nome": "Japan national under-17 football team",
+"tla": "JAP"
+},
+"wdQ3052343": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Pallokerho-35",
+"nome": "Pallokerho-35",
+"tla": "PAL"
+},
+"wdQ3071871": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "NTV Beleza",
+"nome": "NTV Beleza",
+"tla": "NTV"
+},
 "wdQ308683": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Chicago Fire",
-"nome": "Chicago Fire",
+"n": "Chicago Fire Football Club",
+"nome": "Chicago Fire Football Club",
 "tla": "CHI"
+},
+"wdQ309480": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Ittihad",
+"nome": "Al-Ittihad",
+"tla": "ALI"
+},
+"wdQ3109914": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Goiatuba Esporte Clube",
+"nome": "Goiatuba Esporte Clube",
+"tla": "GOI"
 },
 "wdQ311268": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Al Rayyan",
-"nome": "Al Rayyan",
+"n": "Al-Rayyan Sports Club",
+"nome": "Al-Rayyan Sports Club",
 "tla": "ALR"
+},
+"wdQ31198354": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "HNK Vukovar 1991",
+"nome": "HNK Vukovar 1991",
+"tla": "HNK"
+},
+"wdQ31660": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sepahan Isfahan Football C",
+"nome": "Sepahan Isfahan Football Club",
+"tla": "SEP"
+},
+"wdQ3174125": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tuna Luso Brasileira",
+"nome": "Tuna Luso Brasileira",
+"tla": "TUN"
+},
+"wdQ3180821": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Verspah Oita",
+"nome": "Verspah Oita",
+"tla": "VER"
 },
 "wdQ318307": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Rosario Central",
-"nome": "Rosario Central",
-"tla": "ROS"
+"n": "Club Atlético Rosario Cent",
+"nome": "Club Atlético Rosario Central",
+"tla": "CLU"
+},
+"wdQ32358": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tractor Sazi Tabriz Footba",
+"nome": "Tractor Sazi Tabriz Football Club",
+"tla": "TRA"
+},
+"wdQ324589": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Atlético Lanús",
+"nome": "Club Atlético Lanús",
+"tla": "CLU"
+},
+"wdQ3272573": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Indonésia de Futeb",
+"nome": "Seleção Indonésia de Futebol Feminino",
+"tla": "SEL"
+},
+"wdQ328313": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Houston Dynamo Football Cl",
+"nome": "Houston Dynamo Football Club",
+"tla": "HOU"
+},
+"wdQ328655": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Śląsk Wrocław",
+"nome": "Śląsk Wrocław",
+"tla": "SLA"
+},
+"wdQ332524": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Atlético Junior",
+"nome": "Atlético Junior",
+"tla": "ATL"
+},
+"wdQ332527": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Independiente Medellín",
+"nome": "Independiente Medellín",
+"tla": "IND"
 },
 "wdQ332605": {
 "cores": [
@@ -2225,32 +4502,95 @@
 "nome": "Atlético Nacional",
 "tla": "ATL"
 },
-"wdQ336286": {
+"wdQ335190": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| position       = Left-back, ",
-"nome": "| position       = Left-back, midfielder",
-"tla": "POS"
+"n": "FK Vardar",
+"nome": "FK Vardar",
+"tla": "FKV"
 },
-"wdQ3374461": {
+"wdQ335483": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| youth_years1 = 1972–1975 |yo",
-"nome": "| youth_years1 = 1972–1975 |youth_clubs1 = Høje-Gladsaxe",
-"tla": "YOU"
+"n": "Dundee Football Club",
+"nome": "Dundee Football Club",
+"tla": "DUN"
+},
+"wdQ337485": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "AFAD Djékanou",
+"nome": "AFAD Djékanou",
+"tla": "AFA"
+},
+"wdQ3590274": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Norway youth",
+"nome": "Norway youth (manager)",
+"tla": "NOR"
+},
+"wdQ3590572": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "United States U23",
+"nome": "United States U23 (head coach)",
+"tla": "UNI"
+},
+"wdQ3590810": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Wales national under-19 fo",
+"nome": "Wales national under-19 football team",
+"tla": "WAL"
 },
 "wdQ368104": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Farul Constanța",
-"nome": "Farul Constanța",
-"tla": "FAR"
+"n": "Fotbal Club Farul Constanț",
+"nome": "Fotbal Club Farul Constanța",
+"tla": "FOT"
+},
+"wdQ3775566": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Deportivo Maipú",
+"nome": "Club Deportivo Maipú",
+"tla": "CLU"
+},
+"wdQ383358": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Albirex Niigata",
+"nome": "Albirex Niigata",
+"tla": "ALB"
+},
+"wdQ3844288": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Manchester City W.F.C.",
+"nome": "Manchester City W.F.C.",
+"tla": "MAN"
 },
 "wdQ385074": {
 "cores": [
@@ -2261,50 +4601,248 @@
 "nome": "Oita Trinita",
 "tla": "OIT"
 },
+"wdQ385496": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Omiya Ardija",
+"nome": "Omiya Ardija",
+"tla": "OMI"
+},
 "wdQ3873548": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Italy U20 (assistant coach)",
-"nome": "Italy U20 (assistant coach)",
-"tla": "ITA"
+"n": "Seleção Italiana de Futebo",
+"nome": "Seleção Italiana de Futebol Sub-20",
+"tla": "SEL"
 },
 "wdQ3916541": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Fukushima United",
-"nome": "Fukushima United",
+"n": "Fukushima United FC",
+"nome": "Fukushima United FC",
 "tla": "FUK"
+},
+"wdQ39183": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tescoma Zlín",
+"nome": "Tescoma Zlín",
+"tla": "TES"
+},
+"wdQ391984": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Deportivo Los Millona",
+"nome": "Club Deportivo Los Millonarios",
+"tla": "CLU"
+},
+"wdQ391987": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "América de Cáli",
+"nome": "América de Cáli",
+"tla": "AME"
+},
+"wdQ4119797": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Naft Al-Janoob",
+"nome": "Naft Al-Janoob",
+"tla": "NAF"
+},
+"wdQ4122219": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Panathinaikos",
+"nome": "Panathinaikos",
+"tla": "PAN"
+},
+"wdQ4210742": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kamatamare Sanuki",
+"nome": "Kamatamare Sanuki",
+"tla": "KAM"
+},
+"wdQ42267": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Espanhola de Futeb",
+"nome": "Seleção Espanhola de Futebol",
+"tla": "SEL"
+},
+"wdQ424943": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Ahli",
+"nome": "Al-Ahli (Emirados Árabes Unidos)",
+"tla": "ALA"
+},
+"wdQ428211": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Gharafa Sports Club",
+"nome": "Al-Gharafa Sports Club",
+"tla": "ALG"
+},
+"wdQ429630": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Jazira Club",
+"nome": "Al-Jazira Club",
+"tla": "ALJ"
+},
+"wdQ429789": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Kharitiyath Sports Club",
+"nome": "Al-Kharitiyath Sports Club",
+"tla": "ALK"
 },
 "wdQ43310": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Germany (head coach)",
-"nome": "Germany (head coach)",
-"tla": "GER"
+"n": "Seleção Alemã de Futebol",
+"nome": "Seleção Alemã de Futebol",
+"tla": "SEL"
+},
+"wdQ43375974": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Volos N.F.C.",
+"nome": "Volos N.F.C.",
+"tla": "VOL"
+},
+"wdQ4387291": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "CFZ do Rio",
+"nome": "CFZ do Rio (assistant manager)",
+"tla": "CFZ"
+},
+"wdQ44305": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Nogometni klub Koper",
+"nome": "Nogometni klub Koper",
+"tla": "NOG"
+},
+"wdQ4430691": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Spartak-2 Moscow",
+"nome": "FC Spartak-2 Moscow",
+"tla": "FCS"
+},
+"wdQ44441": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Ahli",
+"nome": "Al-Ahli",
+"tla": "ALA"
+},
+"wdQ44897": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Espérance Sportive de Tuni",
+"nome": "Espérance Sportive de Tunis",
+"tla": "ESP"
+},
+"wdQ457163": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Columbus Crew",
+"nome": "Columbus Crew",
+"tla": "COL"
+},
+"wdQ4654456": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Chifure AS Elfen Saitama",
+"nome": "Chifure AS Elfen Saitama",
+"tla": "CHI"
 },
 "wdQ47050": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Netherlands (manager)",
-"nome": "Netherlands (manager)",
-"tla": "NET"
+"n": "Seleção Neerlandesa de Fut",
+"nome": "Seleção Neerlandesa de Futebol",
+"tla": "SEL"
+},
+"wdQ4712581": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Albirex Niigata Ladies",
+"nome": "Albirex Niigata Ladies",
+"tla": "ALB"
+},
+"wdQ47762": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Inglesa de Futebol",
+"nome": "Seleção Inglesa de Futebol",
+"tla": "SEL"
 },
 "wdQ47774": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "France (head coach)",
-"nome": "France (head coach)",
-"tla": "FRA"
+"n": "Seleção Francesa de Futebo",
+"nome": "Seleção Francesa de Futebol",
+"tla": "SEL"
 },
 "wdQ482764": {
 "cores": [
@@ -2320,26 +4858,35 @@
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Jeonbuk Hyundai Motors (adviso",
-"nome": "Jeonbuk Hyundai Motors (advisor)",
-"tla": "JEO"
+"n": "Chonbuk Hyundai Motors Foo",
+"nome": "Chonbuk Hyundai Motors Football Club",
+"tla": "CHO"
 },
 "wdQ487321": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Uzbekistan (head coach)",
-"nome": "Uzbekistan (head coach)",
-"tla": "UZB"
+"n": "Seleção Uzbeque de Futebol",
+"nome": "Seleção Uzbeque de Futebol",
+"tla": "SEL"
+},
+"wdQ48938": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Dagenham & Redbridge Footb",
+"nome": "Dagenham & Redbridge Football Club",
+"tla": "DAG"
 },
 "wdQ48945": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Northampton Town (director)",
-"nome": "Northampton Town (director)",
+"n": "Northampton Town Football ",
+"nome": "Northampton Town Football Club",
 "tla": "NOR"
 },
 "wdQ48946": {
@@ -2347,8 +4894,8 @@
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Oxford United (head coach)",
-"nome": "Oxford United (head coach)",
+"n": "Oxford United Football Clu",
+"nome": "Oxford United Football Club",
 "tla": "OXF"
 },
 "wdQ495299": {
@@ -2356,9 +4903,144 @@
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Galatasaray",
-"nome": "Galatasaray",
+"n": "Galatasaray Spor Kulübü",
+"nome": "Galatasaray Spor Kulübü",
 "tla": "GAL"
+},
+"wdQ503321": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Deportivo Guadalajara",
+"nome": "Club Deportivo Guadalajara",
+"tla": "CLU"
+},
+"wdQ513237": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kocaelispor",
+"nome": "Kocaelispor",
+"tla": "KOC"
+},
+"wdQ5187078": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Croatia national under-20 ",
+"nome": "Croatia national under-20 football team",
+"tla": "CRO"
+},
+"wdQ520066": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Wasl FC",
+"nome": "Al-Wasl FC",
+"tla": "ALW"
+},
+"wdQ522899": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Fútbol Club Barcelona",
+"nome": "Fútbol Club Barcelona",
+"tla": "FUT"
+},
+"wdQ538793": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "IFK Värnamo",
+"nome": "IFK Värnamo",
+"tla": "IFK"
+},
+"wdQ5399130": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Esporte Clube Primavera",
+"nome": "Esporte Clube Primavera",
+"tla": "ESP"
+},
+"wdQ540384": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Bayern München",
+"nome": "FC Bayern München",
+"tla": "FCB"
+},
+"wdQ543842": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Sul-Coreana de Fut",
+"nome": "Seleção Sul-Coreana de Futebol",
+"tla": "SEL"
+},
+"wdQ54818167": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Manchester United WFC",
+"nome": "Manchester United WFC",
+"tla": "MAN"
+},
+"wdQ55632216": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "SK Slavia Prague B",
+"nome": "SK Slavia Prague B",
+"tla": "SKS"
+},
+"wdQ560392": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Hanoi T&T FC",
+"nome": "Hanoi T&T FC",
+"tla": "HAN"
+},
+"wdQ5612030": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Grulla Morioka",
+"nome": "Grulla Morioka",
+"tla": "GRU"
+},
+"wdQ568276": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bonner SC",
+"nome": "Bonner SC",
+"tla": "BON"
+},
+"wdQ572957": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Alianza Lima",
+"nome": "Club Alianza Lima",
+"tla": "CLU"
 },
 "wdQ575370": {
 "cores": [
@@ -2369,23 +5051,140 @@
 "nome": "San Jose Earthquakes",
 "tla": "SAN"
 },
+"wdQ576285": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Albacete Balompié",
+"nome": "Albacete Balompié",
+"tla": "ALB"
+},
+"wdQ581423": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Hradec Králové",
+"nome": "FC Hradec Králové",
+"tla": "FCH"
+},
+"wdQ58446904": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Ungmennafélagið Aftureldin",
+"nome": "Ungmennafélagið Afturelding",
+"tla": "UNG"
+},
+"wdQ5857189": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "SD Deusto",
+"nome": "SD Deusto",
+"tla": "SDD"
+},
+"wdQ588085": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Liverpool F.C. Women",
+"nome": "Liverpool F.C. Women",
+"tla": "LIV"
+},
+"wdQ59645": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Ryūkyū",
+"nome": "FC Ryūkyū",
+"tla": "FCR"
+},
+"wdQ602482": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Sportivo Cienciano",
+"nome": "Club Sportivo Cienciano",
+"tla": "CLU"
+},
+"wdQ602515": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Sportivo Luqueño",
+"nome": "Club Sportivo Luqueño",
+"tla": "CLU"
+},
 "wdQ603060": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Sport Boys",
-"nome": "Sport Boys",
+"n": "Sport Boys Association",
+"nome": "Sport Boys Association",
 "tla": "SPO"
 },
-"wdQ622432": {
+"wdQ603101": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| youth_years1 = 1999–2006 | y",
-"nome": "| youth_years1 = 1999–2006 | youth_clubs1 = Rio Ave",
-"tla": "YOU"
+"n": "Club Nacional",
+"nome": "Club Nacional",
+"tla": "CLU"
+},
+"wdQ605044": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Guaraní",
+"nome": "Club Guaraní",
+"tla": "CLU"
+},
+"wdQ60997259": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Criacao Shinjuku",
+"nome": "Criacao Shinjuku",
+"tla": "CRI"
+},
+"wdQ611146": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Futbol Club Encamp",
+"nome": "Futbol Club Encamp",
+"tla": "FUT"
+},
+"wdQ620499": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tokyo Verdy",
+"nome": "Tokyo Verdy",
+"tla": "TOK"
+},
+"wdQ621120": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Portimonense Sporting Club",
+"nome": "Portimonense Sporting Clube",
+"tla": "POR"
 },
 "wdQ630279": {
 "cores": [
@@ -2396,6 +5195,24 @@
 "nome": "Sanfrecce Hiroshima",
 "tla": "SAN"
 },
+"wdQ639723": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "BK Häcken",
+"nome": "BK Häcken",
+"tla": "BKH"
+},
+"wdQ646204": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "JEF United Ichihara Chiba",
+"nome": "JEF United Ichihara Chiba",
+"tla": "JEF"
+},
 "wdQ65070115": {
 "cores": [
 "#8a8f9c"
@@ -2405,77 +5222,554 @@
 "nome": "London City Lionesses",
 "tla": "LON"
 },
+"wdQ6519167": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Leicester City W.F.C.",
+"nome": "Leicester City W.F.C.",
+"tla": "LEI"
+},
+"wdQ657451": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Indonésia de Futeb",
+"nome": "Seleção Indonésia de Futebol",
+"tla": "SEL"
+},
 "wdQ6601875": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Fenerbahçe",
-"nome": "Fenerbahçe",
+"n": "Fenerbahçe Spor Kulübü",
+"nome": "Fenerbahçe Spor Kulübü",
 "tla": "FEN"
+},
+"wdQ663400": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Deportivo Cali",
+"nome": "Deportivo Cali",
+"tla": "DEP"
+},
+"wdQ66642491": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "St. Louis City Soccer Club",
+"nome": "St. Louis City Soccer Club",
+"tla": "STL"
 },
 "wdQ676899": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Italy (head coach)",
-"nome": "Italy (head coach)",
-"tla": "ITA"
+"n": "Seleção Italiana de Futebo",
+"nome": "Seleção Italiana de Futebol",
+"tla": "SEL"
+},
+"wdQ678582": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Switzerland U21s",
+"nome": "Switzerland U21s (manager)",
+"tla": "SWI"
+},
+"wdQ68171390": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Lusail Sports Club",
+"nome": "Lusail Sports Club",
+"tla": "LUS"
+},
+"wdQ692856": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Shonan Bellmare",
+"nome": "Shonan Bellmare",
+"tla": "SHO"
+},
+"wdQ6965231": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Nara Club",
+"nome": "Nara Club",
+"tla": "NAR"
+},
+"wdQ7069287": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Diriyah Club",
+"nome": "Al-Diriyah Club",
+"tla": "ALD"
+},
+"wdQ726080": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Russa de Futebol",
+"nome": "Seleção Russa de Futebol",
+"tla": "SEL"
+},
+"wdQ727918": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Motor Lublin",
+"nome": "Motor Lublin",
+"tla": "MOT"
+},
+"wdQ72844": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Ittifaq",
+"nome": "Al-Ittifaq",
+"tla": "ALI"
 },
 "wdQ729512": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Inter d'Escaldes (Director of ",
-"nome": "Inter d'Escaldes (Director of Relations and International Football)",
+"n": "Inter Club d'Escaldes",
+"nome": "Inter Club d'Escaldes",
 "tla": "INT"
+},
+"wdQ729640": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Curaçauense de Fut",
+"nome": "Seleção Curaçauense de Futebol",
+"tla": "SEL"
+},
+"wdQ731550": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "NK Dravograd",
+"nome": "NK Dravograd",
+"tla": "NKD"
+},
+"wdQ732002": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Royal Antwerp Football Clu",
+"nome": "Royal Antwerp Football Club",
+"tla": "ROY"
+},
+"wdQ732106": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Pakhtakor Tashkent",
+"nome": "FC Pakhtakor Tashkent",
+"tla": "FCP"
+},
+"wdQ732929": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Newcastle United Jets Foot",
+"nome": "Newcastle United Jets Football Club",
+"tla": "NEW"
+},
+"wdQ7362519": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Romania national under-19 ",
+"nome": "Romania national under-19 football team",
+"tla": "ROM"
+},
+"wdQ736937": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Pachuca Club de Fútbol",
+"nome": "Pachuca Club de Fútbol",
+"tla": "PAC"
+},
+"wdQ737727": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Nitra",
+"nome": "FC Nitra",
+"tla": "FCN"
+},
+"wdQ737753": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Universidad de Chile",
+"nome": "Club Universidad de Chile",
+"tla": "CLU"
 },
 "wdQ738423": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Gamba Osaka (assistant manager",
-"nome": "Gamba Osaka (assistant manager)",
+"n": "Gamba Osaka",
+"nome": "Gamba Osaka",
 "tla": "GAM"
+},
+"wdQ7387169": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "SC Sagamihara",
+"nome": "SC Sagamihara",
+"tla": "SCS"
+},
+"wdQ73965": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Hilal",
+"nome": "Al-Hilal",
+"tla": "ALH"
+},
+"wdQ73971": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Clube Náutico Capibaribe",
+"nome": "Clube Náutico Capibaribe",
+"tla": "CLU"
+},
+"wdQ740568": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Kaisar",
+"nome": "FC Kaisar",
+"tla": "FCK"
+},
+"wdQ7420616": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Santos FC Reserves and Aca",
+"nome": "Santos FC Reserves and Academy",
+"tla": "SAN"
+},
+"wdQ748725": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Melbourne City Football Cl",
+"nome": "Melbourne City Football Club",
+"tla": "MEL"
+},
+"wdQ757320": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Asteras Tripolis",
+"nome": "Asteras Tripolis",
+"tla": "AST"
+},
+"wdQ757470": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Atlético Tucumán",
+"nome": "Club Atlético Tucumán",
+"tla": "CLU"
+},
+"wdQ757754": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Atromitos",
+"nome": "Atromitos",
+"tla": "ATR"
+},
+"wdQ760736": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Stade Lavallois Mayenne Fo",
+"nome": "Stade Lavallois Mayenne Football Club",
+"tla": "STA"
+},
+"wdQ767073": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Semen Padang F.C.",
+"nome": "Semen Padang F.C.",
+"tla": "SEM"
+},
+"wdQ768253": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club de Fútbol Monterrey",
+"nome": "Club de Fútbol Monterrey",
+"tla": "CLU"
+},
+"wdQ769512": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bosnia and Herzegovina U21",
+"nome": "Bosnia and Herzegovina U21 (assistant)",
+"tla": "BOS"
+},
+"wdQ770740": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sociedad Deportiva Eibar",
+"nome": "Sociedad Deportiva Eibar",
+"tla": "SOC"
+},
+"wdQ778887": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Gifu",
+"nome": "FC Gifu",
+"tla": "FCG"
 },
 "wdQ780539": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Atlético Madrid B (manager)",
-"nome": "Atlético Madrid B (manager)",
-"tla": "ATL"
+"n": "Club Atlético de Madrid B",
+"nome": "Club Atlético de Madrid B",
+"tla": "CLU"
+},
+"wdQ7811989": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tochigi City FC",
+"nome": "Tochigi City FC",
+"tla": "TOC"
+},
+"wdQ791164": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Avispa Fukuoka",
+"nome": "Avispa Fukuoka",
+"tla": "AVI"
+},
+"wdQ791554": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bayern Munich Junior Team",
+"nome": "Bayern Munich Junior Team",
+"tla": "BAY"
+},
+"wdQ797521": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Fajr Sepasi F.C.",
+"nome": "Fajr Sepasi F.C.",
+"tla": "FAJ"
+},
+"wdQ79800": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Seleção Argentina de Futeb",
+"nome": "Seleção Argentina de Futebol",
+"tla": "SEL"
+},
+"wdQ7985296": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "West Ham United F.C. Women",
+"nome": "West Ham United F.C. Women",
+"tla": "WES"
+},
+"wdQ806495": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bangkok United Football Cl",
+"nome": "Bangkok United Football Club",
+"tla": "BAN"
+},
+"wdQ80886": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Atlético Tigre",
+"nome": "Club Atlético Tigre",
+"tla": "CLU"
+},
+"wdQ812719": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Sailiya Sport Club",
+"nome": "Al-Sailiya Sport Club",
+"tla": "ALS"
+},
+"wdQ812723": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Nasr Sports Club",
+"nome": "Al-Nasr Sports Club",
+"tla": "ALN"
 },
 "wdQ812760": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Al-Shamal",
-"nome": "Al-Shamal",
+"n": "Al-Shamal Sports Club",
+"nome": "Al-Shamal Sports Club",
 "tla": "ALS"
 },
-"wdQ81888": {
+"wdQ815890": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Ajax",
-"nome": "Ajax",
-"tla": "AJA"
+"n": "Wellington Phoenix Footbal",
+"nome": "Wellington Phoenix Football Club",
+"tla": "WEL"
+},
+"wdQ818624": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Trelleborgs FF",
+"nome": "Trelleborgs FF",
+"tla": "TRE"
+},
+"wdQ823384": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Shimizu S-Pulse",
+"nome": "Shimizu S-Pulse",
+"tla": "SHI"
+},
+"wdQ824450": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Clube Atlético de Futebol ",
+"nome": "Clube Atlético de Futebol Levadiakos",
+"tla": "CLU"
+},
+"wdQ824850": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Gaziantep Futbol Kulübü",
+"nome": "Gaziantep Futbol Kulübü",
+"tla": "GAZ"
+},
+"wdQ833050": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "HNK Šibenik",
+"nome": "HNK Šibenik",
+"tla": "HNK"
 },
 "wdQ83459": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Brazil (head coach)",
-"nome": "Brazil (head coach)",
-"tla": "BRA"
+"n": "Seleção Brasileira de Fute",
+"nome": "Seleção Brasileira de Futebol",
+"tla": "SEL"
+},
+"wdQ836991": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "MKS Pogoń Szczecin",
+"nome": "MKS Pogoń Szczecin",
+"tla": "MKS"
+},
+"wdQ8408": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Modena Football Club",
+"nome": "Modena Football Club",
+"tla": "MOD"
 },
 "wdQ844271": {
 "cores": [
@@ -2486,14 +5780,50 @@
 "nome": "Vissel Kobe",
 "tla": "VIS"
 },
+"wdQ844931": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kashiwa Reysol",
+"nome": "Kashiwa Reysol",
+"tla": "KAS"
+},
+"wdQ8455": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Unione Sportiva Pro Vercel",
+"nome": "Unione Sportiva Pro Vercelli Calcio 1892",
+"tla": "UNI"
+},
 "wdQ847587": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Salernitana (technical collabo",
-"nome": "Salernitana (technical collaborator)",
-"tla": "SAL"
+"n": "U.S. Salernitana 1919",
+"nome": "U.S. Salernitana 1919",
+"tla": "USS"
+},
+"wdQ849221": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bohemians Praga",
+"nome": "Bohemians Praga",
+"tla": "BOH"
+},
+"wdQ854932": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Yokohama F·Marinos",
+"nome": "Yokohama F·Marinos",
+"tla": "YOK"
 },
 "wdQ855401": {
 "cores": [
@@ -2502,7 +5832,7 @@
 "liga": null,
 "n": "Júbilo Iwata",
 "nome": "Júbilo Iwata",
-"tla": "JBI"
+"tla": "JUB"
 },
 "wdQ855809": {
 "cores": [
@@ -2518,629 +5848,206 @@
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Leganés",
-"nome": "Leganés",
-"tla": "LEG"
+"n": "Club Deportivo Leganés",
+"nome": "Club Deportivo Leganés",
+"tla": "CLU"
 },
 "wdQ856619": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "FC Tokyo",
-"nome": "FC Tokyo",
+"n": "F.C. Tokyo",
+"nome": "F.C. Tokyo",
 "tla": "FCT"
+},
+"wdQ857938": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "İstanbul Büyükşehir Beledi",
+"nome": "İstanbul Büyükşehir Belediyespor",
+"tla": "IST"
+},
+"wdQ862851": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Foolad F.C.",
+"nome": "Foolad F.C.",
+"tla": "FOO"
+},
+"wdQ8639": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Hellas Verona Football Clu",
+"nome": "Hellas Verona Football Club",
+"tla": "HEL"
+},
+"wdQ868579": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Gold Coast United Football",
+"nome": "Gold Coast United Football Club",
+"tla": "GOL"
+},
+"wdQ868582": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Deportivo Saprissa",
+"nome": "Deportivo Saprissa",
+"tla": "DEP"
+},
+"wdQ874016": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kawasaki Frontale",
+"nome": "Kawasaki Frontale",
+"tla": "KAW"
+},
+"wdQ876568": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "MVV",
+"nome": "MVV",
+"tla": "MVV"
+},
+"wdQ8835": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Real Club Deportivo Mallor",
+"nome": "Real Club Deportivo Mallorca",
+"tla": "REA"
 },
 "wdQ916199": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "OH Leuven (manager)",
-"nome": "OH Leuven (manager)",
-"tla": "OHL"
+"n": "Oud-Heverlee Leuven",
+"nome": "Oud-Heverlee Leuven",
+"tla": "OUD"
+},
+"wdQ9213729": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Hwacheon KSPO WFC",
+"nome": "Hwacheon KSPO WFC",
+"tla": "HWA"
 },
 "wdQ922698": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "Italy U21 (assistant)",
-"nome": "Italy U21 (assistant)",
+"n": "Italy national under-21 fo",
+"nome": "Italy national under-21 football team",
 "tla": "ITA"
 },
-"wdclub_number": {
+"wdQ959086": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| club_number =",
-"nome": "| club_number =",
-"tla": "CLU"
+"n": "NK Lokomotiva",
+"nome": "NK Lokomotiva",
+"tla": "NKL"
 },
-"wdheight175m": {
+"wdQ96694506": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| height = 1.75 m",
-"nome": "| height = 1.75 m",
-"tla": "HEI"
+"n": "HB Køge",
+"nome": "HB Køge",
+"tla": "HBK"
 },
-"wdyouth_clubs1Ludwigsh": {
+"wdQ994701": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| youth_clubs1 = Ludwigshafene",
-"nome": "| youth_clubs1 = Ludwigshafener SC",
-"tla": "YOU"
+"n": "Fußball-Club Bayern Münche",
+"nome": "Fußball-Club Bayern München II",
+"tla": "FUS"
 },
-"wdyouth_years1": {
+"wdQ995069": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| youth_years1 =",
-"nome": "| youth_years1 =",
-"tla": "YOU"
+"n": "FK Novi Pazar",
+"nome": "FK Novi Pazar",
+"tla": "FKN"
 },
-"wdyouth_years119561962": {
+"wdRinkebyUnited": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "|youth_years1 = 1956–1962 | yo",
-"nome": "|youth_years1 = 1956–1962 | youth_clubs1 = Grün-Weiß Holt",
-"tla": "YOU"
+"n": "Rinkeby United",
+"nome": "Rinkeby United",
+"tla": "RIN"
 },
-"wdyouth_years119621964": {
+"wdSVTiefenbach": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| youth_years1 = 1962–1964",
-"nome": "| youth_years1 = 1962–1964",
-"tla": "YOU"
+"n": "SV Tiefenbach",
+"nome": "SV Tiefenbach",
+"tla": "SVT"
 },
-"wdyouth_years119631969": {
+"wdSanCataldo": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| youth_years1 = 1963–1969",
-"nome": "| youth_years1 = 1963–1969",
-"tla": "YOU"
+"n": "San Cataldo",
+"nome": "San Cataldo",
+"tla": "SAN"
 },
-"wdyouth_years119701971": {
+"wdTrebujena": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| youth_years1 = 1970–1971",
-"nome": "| youth_years1 = 1970–1971",
-"tla": "YOU"
+"n": "Trebujena",
+"nome": "Trebujena",
+"tla": "TRE"
 },
-"wdyouth_years119711973": {
+"wdmanager": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| youth_years1 = 1971–1973",
-"nome": "| youth_years1 = 1971–1973",
-"tla": "YOU"
+"n": "",
+"nome": "(manager)",
+"tla": "MAN"
 },
-"wdyouth_years119741978": {
+"wdvacant": {
 "cores": [
 "#8a8f9c"
 ],
 "liga": null,
-"n": "| youth_years1 = 1974–1978",
-"nome": "| youth_years1 = 1974–1978",
-"tla": "YOU"
-},
-"wdyouth_years119761981": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1976–1981",
-"nome": "| youth_years1 = 1976–1981",
-"tla": "YOU"
-},
-"wdyouth_years119791981": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1979–1981",
-"nome": "| youth_years1 = 1979–1981",
-"tla": "YOU"
-},
-"wdyouth_years119801985": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1980–1985",
-"nome": "| youth_years1 = 1980–1985",
-"tla": "YOU"
-},
-"wdyouth_years119801990": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1980–1990",
-"nome": "| youth_years1 = 1980–1990",
-"tla": "YOU"
-},
-"wdyouth_years11981": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1981",
-"nome": "| youth_years1 = 1981",
-"tla": "YOU"
-},
-"wdyouth_years119811982": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1981–1982",
-"nome": "| youth_years1 = 1981–1982",
-"tla": "YOU"
-},
-"wdyouth_years119811984": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1981–1984",
-"nome": "| youth_years1 = 1981–1984",
-"tla": "YOU"
-},
-"wdyouth_years119811986": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1981–1986",
-"nome": "| youth_years1 = 1981–1986",
-"tla": "YOU"
-},
-"wdyouth_years119821988": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1982–1988",
-"nome": "| youth_years1 = 1982–1988",
-"tla": "YOU"
-},
-"wdyouth_years119821994": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1982–1994",
-"nome": "| youth_years1 = 1982–1994",
-"tla": "YOU"
-},
-"wdyouth_years119831984": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1983–1984",
-"nome": "| youth_years1 = 1983–1984",
-"tla": "YOU"
-},
-"wdyouth_years119831985": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1983–1985",
-"nome": "| youth_years1 = 1983–1985",
-"tla": "YOU"
-},
-"wdyouth_years119831988": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1983–1988",
-"nome": "| youth_years1 = 1983–1988",
-"tla": "YOU"
-},
-"wdyouth_years119831989": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1983–1989",
-"nome": "| youth_years1 = 1983–1989",
-"tla": "YOU"
-},
-"wdyouth_years119831993": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1983–1993",
-"nome": "| youth_years1 = 1983–1993",
-"tla": "YOU"
-},
-"wdyouth_years119841986": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1984–1986",
-"nome": "| youth_years1 = 1984–1986",
-"tla": "YOU"
-},
-"wdyouth_years119841987": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1984–1987",
-"nome": "| youth_years1 = 1984–1987",
-"tla": "YOU"
-},
-"wdyouth_years119861988": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1       = 1986–19",
-"nome": "| youth_years1       = 1986–1988 |youth_clubs1 = ČKD Kompresory Prague",
-"tla": "YOU"
-},
-"wdyouth_years119861993": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1986–1993",
-"nome": "| youth_years1 = 1986–1993",
-"tla": "YOU"
-},
-"wdyouth_years119861997": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1986–1997",
-"nome": "| youth_years1 = 1986–1997",
-"tla": "YOU"
-},
-"wdyouth_years119881990": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "|youth_years1    = 1988–1990",
-"nome": "|youth_years1    = 1988–1990",
-"tla": "YOU"
-},
-"wdyouth_years119881991": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1    = 1988–1991",
-"nome": "| youth_years1    = 1988–1991",
-"tla": "YOU"
-},
-"wdyouth_years119881995": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1       = 1988–19",
-"nome": "| youth_years1       = 1988–1995",
-"tla": "YOU"
-},
-"wdyouth_years119881999": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1988–1999",
-"nome": "| youth_years1 = 1988–1999",
-"tla": "YOU"
-},
-"wdyouth_years119891990": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1989–1990",
-"nome": "| youth_years1 = 1989–1990",
-"tla": "YOU"
-},
-"wdyouth_years119891995": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1989–1995",
-"nome": "| youth_years1 = 1989–1995",
-"tla": "YOU"
-},
-"wdyouth_years119891998": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1989–1998",
-"nome": "| youth_years1 = 1989–1998",
-"tla": "YOU"
-},
-"wdyouth_years119901992": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1990–1992",
-"nome": "| youth_years1 = 1990–1992",
-"tla": "YOU"
-},
-"wdyouth_years119901995": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "|youth_years1    = 1990–1995",
-"nome": "|youth_years1    = 1990–1995",
-"tla": "YOU"
-},
-"wdyouth_years119901998": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1990–1998",
-"nome": "| youth_years1 = 1990–1998",
-"tla": "YOU"
-},
-"wdyouth_years119911993": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1991–1993 | y",
-"nome": "| youth_years1 = 1991–1993 | youth_clubs1 = Domingos Sávio",
-"tla": "YOU"
-},
-"wdyouth_years119911995": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1991–1995",
-"nome": "| youth_years1 = 1991–1995",
-"tla": "YOU"
-},
-"wdyouth_years119911998": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1991–1998",
-"nome": "| youth_years1 = 1991–1998",
-"tla": "YOU"
-},
-"wdyouth_years119911999": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1991–1999",
-"nome": "| youth_years1 = 1991–1999",
-"tla": "YOU"
-},
-"wdyouth_years11992": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1992",
-"nome": "| youth_years1 = 1992",
-"tla": "YOU"
-},
-"wdyouth_years119921995": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1992–1995",
-"nome": "| youth_years1 = 1992–1995",
-"tla": "YOU"
-},
-"wdyouth_years119921996": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1992–1996",
-"nome": "| youth_years1 = 1992–1996",
-"tla": "YOU"
-},
-"wdyouth_years119921997": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1992–1997",
-"nome": "| youth_years1 = 1992–1997",
-"tla": "YOU"
-},
-"wdyouth_years119921998": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1992–1998",
-"nome": "| youth_years1 = 1992–1998",
-"tla": "YOU"
-},
-"wdyouth_years119931998": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1993–1998",
-"nome": "| youth_years1 = 1993–1998",
-"tla": "YOU"
-},
-"wdyouth_years119941995": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1994–1995 | y",
-"nome": "| youth_years1 = 1994–1995 | youth_clubs1 = Funes",
-"tla": "YOU"
-},
-"wdyouth_years119941997": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1994–1997",
-"nome": "| youth_years1 = 1994–1997",
-"tla": "YOU"
-},
-"wdyouth_years119941999": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1994–1999",
-"nome": "| youth_years1 = 1994–1999",
-"tla": "YOU"
-},
-"wdyouth_years119951996": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1995–1996",
-"nome": "| youth_years1 = 1995–1996",
-"tla": "YOU"
-},
-"wdyouth_years119951997": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1   = 1995–1997",
-"nome": "| youth_years1   = 1995–1997",
-"tla": "YOU"
-},
-"wdyouth_years119952001": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1995–2001",
-"nome": "| youth_years1 = 1995–2001",
-"tla": "YOU"
-},
-"wdyouth_years119952003": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1995–2003",
-"nome": "| youth_years1 = 1995–2003",
-"tla": "YOU"
-},
-"wdyouth_years119962002": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1996–2002",
-"nome": "| youth_years1 = 1996–2002",
-"tla": "YOU"
-},
-"wdyouth_years11997": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1997",
-"nome": "| youth_years1 = 1997",
-"tla": "YOU"
-},
-"wdyouth_years119971999": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1997–1999",
-"nome": "| youth_years1 = 1997–1999",
-"tla": "YOU"
-},
-"wdyouth_years119972000": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1997–2000",
-"nome": "| youth_years1 = 1997–2000",
-"tla": "YOU"
-},
-"wdyouth_years119981999": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1998–1999",
-"nome": "| youth_years1 = 1998–1999",
-"tla": "YOU"
-},
-"wdyouth_years119982002": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1998–2002",
-"nome": "| youth_years1 = 1998–2002",
-"tla": "YOU"
-},
-"wdyouth_years119992001": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 1999–2001",
-"nome": "| youth_years1 = 1999–2001",
-"tla": "YOU"
-},
-"wdyouth_years120002003": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 2000–2003",
-"nome": "| youth_years1 = 2000–2003",
-"tla": "YOU"
-},
-"wdyouth_years120012003": {
-"cores": [
-"#8a8f9c"
-],
-"liga": null,
-"n": "| youth_years1 = 2001–2003",
-"nome": "| youth_years1 = 2001–2003",
-"tla": "YOU"
+"n": "vacant",
+"nome": "vacant",
+"tla": "VAC"
 }
 }

@@ -92,6 +92,20 @@
    ]
   },
   {
+   "q": "Q124661440",
+   "wikipedia_em_dois": [
+    "Tottenham",
+    "Porto"
+   ]
+  },
+  {
+   "q": "Q116463164",
+   "wikipedia_em_dois": [
+    "Man City",
+    "SL Benfica"
+   ]
+  },
+  {
    "q": "Q61995785",
    "nome": "Wagner Leonardo",
    "wikipedia": "Bahia",
@@ -110,6 +124,12 @@
    "football_data": "Grêmio"
   },
   {
+   "q": "Q130553755",
+   "nome": "Gabriel Mec",
+   "wikipedia": "Porto",
+   "football_data": "Grêmio"
+  },
+  {
    "q": "Q48851846",
    "nome": "Bruno Rodrigues",
    "wikipedia": "Grêmio",
@@ -120,6 +140,12 @@
    "nome": "Kanu",
    "wikipedia": "São Paulo",
    "football_data": "Bahia"
+  },
+  {
+   "q": "Q109318489",
+   "nome": "Matheus Franca",
+   "wikipedia": "Alverca",
+   "football_data": "Vasco da Gama"
   },
   {
    "q": "Q59207116",
@@ -206,6 +232,12 @@
    "football_data": "Toulouse"
   },
   {
+   "q": "Q114565945",
+   "nome": "Axel Camblan",
+   "wikipedia": "Estoril Praia",
+   "football_data": "Brest"
+  },
+  {
    "q": "Q41353848",
    "nome": "Arnaud Bodart",
    "wikipedia": "Le Havre",
@@ -222,6 +254,54 @@
    "nome": "Alidu Seidu",
    "wikipedia": "Nice",
    "football_data": "Stade Rennais"
+  },
+  {
+   "q": "Q134435740",
+   "nome": "Milan Robin",
+   "wikipedia": "Estoril Praia",
+   "football_data": "Le Mans"
+  },
+  {
+   "q": "Q20823439",
+   "nome": "Thilo Kehrer",
+   "wikipedia": "Ajax",
+   "football_data": "Monaco"
+  },
+  {
+   "q": "Q116762661",
+   "nome": "Dominik Prpić",
+   "wikipedia": "Levante",
+   "football_data": "Porto"
+  },
+  {
+   "q": "Q124661440",
+   "nome": "Souza",
+   "wikipedia": "Tottenham",
+   "football_data": "Porto"
+  },
+  {
+   "q": "Q20972400",
+   "nome": "Sam Lammers",
+   "wikipedia": "PSV",
+   "football_data": "Twente"
+  },
+  {
+   "q": "Q110577071",
+   "nome": "Isaac Babadi",
+   "wikipedia": "Sparta",
+   "football_data": "PSV"
+  },
+  {
+   "q": "Q106708018",
+   "nome": "Maxim Dekker",
+   "wikipedia": "Willem II",
+   "football_data": "AZ"
+  },
+  {
+   "q": "Q135394586",
+   "nome": "Ayoni Santos",
+   "wikipedia": "PSV",
+   "football_data": "Sparta"
   }
  ],
  "sem_wikidata": [
@@ -239,16 +319,6 @@
    "Fluminense",
    "Luis Fernando",
    "2005-02-18"
-  ],
-  [
-   "Fluminense",
-   "Germán Cano",
-   "1988-02-02"
-  ],
-  [
-   "Fluminense",
-   "Kevin Serna",
-   "1997-12-22"
   ],
   [
    "Mineiro",
@@ -269,11 +339,6 @@
    "Grêmio",
    "Vitor Ramon",
    "2008-01-15"
-  ],
-  [
-   "Grêmio",
-   "Tiago Goncalves",
-   "2008-02-02"
   ],
   [
    "Grêmio",
@@ -302,23 +367,18 @@
   ],
   [
    "Paranaense",
+   "Santos",
+   "1990-03-17"
+  ],
+  [
+   "Paranaense",
    "Matheus Soares",
    "2005-01-10"
   ],
   [
    "Paranaense",
-   "Bruno Zapelli",
-   "2002-05-17"
-  ],
-  [
-   "Paranaense",
    "Filipinho",
    "2001-10-18"
-  ],
-  [
-   "Paranaense",
-   "Kevin Viveros",
-   "2000-04-26"
   ],
   [
    "Palmeiras",
@@ -334,21 +394,6 @@
    "Botafogo",
    "Kawan",
    "2003-04-10"
-  ],
-  [
-   "Botafogo",
-   "Huguinho",
-   "2007-06-04"
-  ],
-  [
-   "Botafogo",
-   "Kadir Barría",
-   "2007-07-18"
-  ],
-  [
-   "Cruzeiro",
-   "Kauã Moraes",
-   "2006-06-29"
   ],
   [
    "Chapecoense",
@@ -397,11 +442,6 @@
   ],
   [
    "Chapecoense",
-   "Franco Rossi",
-   "2002-02-26"
-  ],
-  [
-   "Chapecoense",
    "Tulio Eduardo",
    "2004-10-27"
   ],
@@ -416,19 +456,9 @@
    "2006-04-10"
   ],
   [
-   "São Paulo",
-   "Gustavo Santana",
-   "2005-09-02"
-  ],
-  [
    "Bahia",
    "Victor",
    "2006-05-03"
-  ],
-  [
-   "Bahia",
-   "Marco Moreno",
-   "2001-02-20"
   ],
   [
    "Bahia",
@@ -529,11 +559,6 @@
    "Vasco da Gama",
    "Gustavinho",
    "2006-08-30"
-  ],
-  [
-   "Vasco da Gama",
-   "Claudio Spinelli",
-   "1997-01-21"
   ],
   [
    "Vasco da Gama",
@@ -639,11 +664,6 @@
    "Vitória",
    "Ivan",
    "2006-06-29"
-  ],
-  [
-   "Vitória",
-   "Marinho",
-   "1990-05-29"
   ],
   [
    "Vitória",
@@ -756,11 +776,6 @@
    "2003-03-14"
   ],
   [
-   "Bragantino",
-   "José Herrera",
-   "2003-04-16"
-  ],
-  [
    "Clube do Remo",
    "João Victor",
    "2005-08-05"
@@ -812,11 +827,6 @@
   ],
   [
    "Mirassol",
-   "Thomazella",
-   "1990-08-15"
-  ],
-  [
-   "Mirassol",
    "Luiz Fernando",
    "2008-02-07"
   ],
@@ -861,19 +871,9 @@
    "2005-04-13"
   ],
   [
-   "Internacional",
-   "Juninho",
-   "1995-01-02"
-  ],
-  [
    "Santos",
    "João Fernandes",
    "2004-05-25"
-  ],
-  [
-   "Santos",
-   "Lucas Veríssimo",
-   "1995-07-02"
   ],
   [
    "Santos",
@@ -896,49 +896,14 @@
    "2005-01-06"
   ],
   [
-   "Chelsea",
-   "Teddy Sharman-Lowe",
-   "2003-01-19"
-  ],
-  [
-   "Everton",
-   "Tyler Dibling",
-   "2006-02-17"
-  ],
-  [
-   "Man City",
-   "Kaden Braithwaite",
-   "2008-03-25"
-  ],
-  [
-   "Man United",
-   "Harry Maguire",
-   "1993-03-05"
-  ],
-  [
    "Sunderland",
    "Jules Ahoka",
    "2005-12-17"
   ],
   [
    "Hull City",
-   "Nobel Mendy",
-   "2004-08-16"
-  ],
-  [
-   "Hull City",
    "Tim Iroegbunam",
    "2002-08-12"
-  ],
-  [
-   "Hull City",
-   "Darko Gyabi",
-   "2004-02-17"
-  ],
-  [
-   "Hull City",
-   "Sorba Thomas",
-   "1999-08-22"
   ],
   [
    "Leeds United",
@@ -951,69 +916,9 @@
    "1997-12-02"
   ],
   [
-   "Crystal Palace",
-   "Walter Benítez",
-   "1993-03-19"
-  ],
-  [
-   "Crystal Palace",
-   "Adam Wharton",
-   "2004-06-02"
-  ],
-  [
-   "Brighton Hove",
-   "Ibrahim Osman",
-   "2004-12-14"
-  ],
-  [
-   "Brentford",
-   "Aaron Hickey",
-   "2002-01-01"
-  ],
-  [
-   "Brentford",
-   "El Hadji Malick Diouf",
-   "2004-12-29"
-  ],
-  [
    "Bournemouth",
    "Antonio Silva",
    "2003-10-31"
-  ],
-  [
-   "Bournemouth",
-   "Daniel Jebbison",
-   "2003-07-11"
-  ],
-  [
-   "Osasuna",
-   "Iñigo Arguibide",
-   "2005-04-19"
-  ],
-  [
-   "Osasuna",
-   "Asier Osambela",
-   "2004-02-08"
-  ],
-  [
-   "Osasuna",
-   "Kike Barja",
-   "1997-04-04"
-  ],
-  [
-   "Espanyol",
-   "Omar El Hilali",
-   "2003-09-12"
-  ],
-  [
-   "Espanyol",
-   "Rafael Bauzà",
-   "2005-01-01"
-  ],
-  [
-   "Espanyol",
-   "Bryan Zaragoza",
-   "2001-04-25"
   ],
   [
    "Málaga",
@@ -1026,54 +931,9 @@
    "2005-02-23"
   ],
   [
-   "Real Madrid",
-   "Federico Valverde",
-   "1998-07-22"
-  ],
-  [
-   "Rayo Vallecano",
-   "Rayane Belaid",
-   "2005-11-02"
-  ],
-  [
-   "Levante",
-   "Marc Santos",
-   "2010-11-09"
-  ],
-  [
-   "Levante",
-   "Víctor García",
-   "1997-01-01"
-  ],
-  [
-   "Real Betis",
-   "Júnior Firpo",
-   "1996-05-10"
-  ],
-  [
-   "Real Betis",
-   "Cucho Hernández",
-   "1999-04-20"
-  ],
-  [
    "Real Betis",
    "José Antonio Morante",
    "2007-06-28"
-  ],
-  [
-   "Real Sociedad",
-   "Jon Gorrotxategi",
-   "2002-02-02"
-  ],
-  [
-   "Villarreal",
-   "Nathan-Dylan Saliba",
-   "2004-02-07"
-  ],
-  [
-   "Valencia",
-   "Kayne van Oevelen",
-   "2003-08-08"
   ],
   [
    "Valencia",
@@ -1096,49 +956,9 @@
    "1998-07-19"
   ],
   [
-   "Milan",
-   "Valeri Vladimirov",
-   "2008-06-05"
-  ],
-  [
-   "Roma",
-   "Emanuele Lulli",
-   "2007-08-17"
-  ],
-  [
-   "Roma",
-   "Antonio Arena",
-   ""
-  ],
-  [
    "Atalanta",
    "Thomas Pompei",
    "2006-04-07"
-  ],
-  [
-   "Parma",
-   "Dominik Drobnič",
-   "2007-04-05"
-  ],
-  [
-   "Parma",
-   "Simone Lontani",
-   "2008-01-18"
-  ],
-  [
-   "Venezia FC",
-   "Ale Gomes",
-   "2008-01-01"
-  ],
-  [
-   "Frosinone",
-   "Lorenzo Palmisani",
-   "2004-01-01"
-  ],
-  [
-   "Sassuolo",
-   "Josh Doig",
-   "2002-01-01"
   ],
   [
    "Lecce",
@@ -1146,19 +966,9 @@
    "2003-07-21"
   ],
   [
-   "Monza",
-   "Aljaž Strajnar",
-   "2007-08-16"
-  ],
-  [
    "Como 1907",
    "Kaiki",
    "2002-03-08"
-  ],
-  [
-   "Como 1907",
-   "Jacobo Ramón",
-   "2005-06-06"
   ],
   [
    "Hoffenheim",
@@ -1166,34 +976,14 @@
    "1991-03-20"
   ],
   [
-   "Dortmund",
-   "Ioannis Konstantelias",
-   "2003-05-10"
-  ],
-  [
    "HSV",
    "Nicolás Capaldo",
    "1997-09-14"
   ],
   [
-   "HSV",
-   "Yussuf Poulsen",
-   "1994-06-16"
-  ],
-  [
    "Stuttgart",
    "Bilal El Khannouss",
    "2005-05-09"
-  ],
-  [
-   "Bremen",
-   "Moussa N'Diaye",
-   "2002-07-18"
-  ],
-  [
-   "Bremen",
-   "Paul Erevbenagie",
-   "2007-08-09"
   ],
   [
    "Mainz",
@@ -1231,11 +1021,6 @@
    "2008-02-02"
   ],
   [
-   "Auxerre",
-   "Cameron Archer",
-   "2001-07-21"
-  ],
-  [
    "Lille",
    "Mohamed Bayo",
    "1993-09-15"
@@ -1257,11 +1042,6 @@
   ],
   [
    "Troyes",
-   "Iron Gomis",
-   "1999-11-08"
-  ],
-  [
-   "Troyes",
    "Lassana Simakha",
    "2007-04-12"
   ],
@@ -1269,11 +1049,6 @@
    "Troyes",
    "Enisio Carneiro",
    "2007-07-17"
-  ],
-  [
-   "Angers SCO",
-   "Mamadou Usman Simbakoli",
-   "2001-04-19"
   ],
   [
    "Angers SCO",
@@ -1294,11 +1069,6 @@
    "Le Havre",
    "Guy Zohouri",
    "2007-02-01"
-  ],
-  [
-   "Le Havre",
-   "Mbwana Samatta",
-   "1992-12-13"
   ],
   [
    "Le Havre",
@@ -1329,6 +1099,286 @@
    "Paris FC",
    "Ibrahim Meïté",
    "2004-07-26"
+  ],
+  [
+   "Rio Ave",
+   "Tobias Medina",
+   "2004-03-03"
+  ],
+  [
+   "Rio Ave",
+   "Amine Rehmi",
+   "2002-04-01"
+  ],
+  [
+   "Rio Ave",
+   "Rafael Genuino",
+   "2006-02-23"
+  ],
+  [
+   "Rio Ave",
+   "Rodrigo Real",
+   "2008-10-30"
+  ],
+  [
+   "Moreirense",
+   "Koby Mottoh",
+   "2001-03-01"
+  ],
+  [
+   "Moreirense",
+   "Francisco Barbosa",
+   "2007-11-13"
+  ],
+  [
+   "Arouca",
+   "Rachid Gomes",
+   "2008-05-11"
+  ],
+  [
+   "Acad. Viseu",
+   "Gustavo Costa",
+   "2005-09-15"
+  ],
+  [
+   "Acad. Viseu",
+   "David Nunes",
+   "2004-11-24"
+  ],
+  [
+   "Acad. Viseu",
+   "Guilherme Cardoso",
+   "2005-03-04"
+  ],
+  [
+   "Acad. Viseu",
+   "Daniel Carrasco",
+   "2006-03-24"
+  ],
+  [
+   "Santa Clara",
+   "MT",
+   "2001-03-01"
+  ],
+  [
+   "Santa Clara",
+   "Vitinho",
+   "2007-04-19"
+  ],
+  [
+   "Santa Clara",
+   "Vitinho",
+   "2003-03-25"
+  ],
+  [
+   "Santa Clara",
+   "Edgar Antunes",
+   "2007-01-11"
+  ],
+  [
+   "Gil Vicente",
+   "Malick Gning",
+   "2007-01-27"
+  ],
+  [
+   "Gil Vicente",
+   "Manu Teixeira",
+   "2007-04-30"
+  ],
+  [
+   "Vitória SC",
+   "Miguel Magalhães",
+   "2002-11-16"
+  ],
+  [
+   "Vitória SC",
+   "Gustavo Silva",
+   "1999-06-01"
+  ],
+  [
+   "Braga",
+   "Diogo Lobo",
+   "2006-11-30"
+  ],
+  [
+   "Braga",
+   "Flinto Costa",
+   "2007-03-09"
+  ],
+  [
+   "Casa Pia",
+   "Kaly",
+   "2003-11-27"
+  ],
+  [
+   "Casa Pia",
+   "Aymen Zouin",
+   "2006-01-01"
+  ],
+  [
+   "Alverca",
+   "Mateus Oliveira",
+   "2002-05-02"
+  ],
+  [
+   "Alverca",
+   "Gabriel Carioca",
+   "1998-01-12"
+  ],
+  [
+   "Excelsior",
+   "Tijmen Holla",
+   ""
+  ],
+  [
+   "Excelsior",
+   "Guilliano Caïro",
+   ""
+  ],
+  [
+   "Excelsior",
+   "Quinten Kraaivanger",
+   "2007-01-08"
+  ],
+  [
+   "Willem II",
+   "Per van Loon",
+   ""
+  ],
+  [
+   "Willem II",
+   "Amine Lachkar",
+   "1999-04-27"
+  ],
+  [
+   "Willem II",
+   "Uriël van Aalst",
+   ""
+  ],
+  [
+   "Heerenveen",
+   "Ringo Meerveld",
+   "2000-12-21"
+  ],
+  [
+   "Heerenveen",
+   "Levi Smans",
+   "2004-03-25"
+  ],
+  [
+   "Feyenoord",
+   "Florian Kastenmeier",
+   "1996-06-28"
+  ],
+  [
+   "Feyenoord",
+   "Mannou Berger",
+   "2004-10-15"
+  ],
+  [
+   "Feyenoord",
+   "Givairo Read",
+   "2004-02-20"
+  ],
+  [
+   "Utrecht",
+   "Kevin Gadellaa",
+   "2003-03-08"
+  ],
+  [
+   "Utrecht",
+   "Mees Eppink",
+   "2006-03-04"
+  ],
+  [
+   "Groningen",
+   "Jesse Tetteroo",
+   "2006-02-21"
+  ],
+  [
+   "AZ",
+   "Kees Smit",
+   "2006-01-21"
+  ],
+  [
+   "Zwolle",
+   "Torben Bos",
+   "2006-09-14"
+  ],
+  [
+   "Go Ahead",
+   "Nando Verdoni",
+   "2004-09-27"
+  ],
+  [
+   "Go Ahead",
+   "Robbin Weijenberg",
+   "2001-05-21"
+  ],
+  [
+   "Go Ahead",
+   "Ofosu Boakye",
+   ""
+  ],
+  [
+   "Go Ahead",
+   "Senne Stempher",
+   ""
+  ],
+  [
+   "Cambuur",
+   "Matthijs Kalisvaart",
+   ""
+  ],
+  [
+   "Cambuur",
+   "Daan Visser",
+   ""
+  ],
+  [
+   "Cambuur",
+   "Wiebe van der Heide",
+   ""
+  ],
+  [
+   "Cambuur",
+   "Reen Zandstra",
+   "2007-05-07"
+  ],
+  [
+   "Cambuur",
+   "Louka Vanderbruggen",
+   "2007-01-09"
+  ],
+  [
+   "Telstar",
+   "Abdelraffie Benzzine",
+   ""
+  ],
+  [
+   "Telstar",
+   "Justin Peterson",
+   "2006-12-18"
+  ],
+  [
+   "Telstar",
+   "Amine Mahdar",
+   "2006-09-09"
+  ],
+  [
+   "NEC",
+   "Sam de Laat",
+   "2006-06-12"
+  ],
+  [
+   "NEC",
+   "Bashan Enoh",
+   "2007-03-28"
+  ],
+  [
+   "Sittard",
+   "-- --",
+   ""
   ]
  ],
  "clubes_sem_wikipedia": [
@@ -1344,27 +1394,41 @@
    "Levante",
    "Víctor García",
    "1997-01-01"
+  ],
+  [
+   "Rio Ave",
+   "Tobias Medina",
+   "2004-03-03"
+  ],
+  [
+   "Feyenoord",
+   "Mannou Berger",
+   "2004-10-15"
   ]
  ],
  "resumo": {
-  "jogadores": 4001,
-  "com_foto": 2461,
-  "com_bandeira": 3968,
-  "com_posicao": 3831,
+  "jogadores": 7253,
+  "com_foto": 4390,
+  "fotos_descartadas_sem_rosto": 150,
+  "com_bandeira": 7208,
+  "com_posicao": 7023,
+  "aposentados": 1803,
   "clube_por_fonte": {
-   "fi": 279,
-   "wikipedia": 3240,
-   "fd": 482
+   "fi": 726,
+   "wikipedia": 5844,
+   "fd": 683
   },
-  "clubes": 285,
-  "clubes_com_escudo": 116,
+  "clubes": 588,
+  "clubes_com_escudo": 152,
   "por_liga": {
-   "Brasileirão": 839,
-   "Premier League": 599,
-   "LaLiga": 559,
-   "Serie A": 591,
-   "Bundesliga": 525,
-   "Ligue 1": 515
+   "Brasileirão": 825,
+   "Premier League": 597,
+   "LaLiga": 551,
+   "Serie A": 589,
+   "Bundesliga": 530,
+   "Ligue 1": 512,
+   "Liga Portugal": 585,
+   "Eredivisie": 535
   },
   "fonte_elenco_por_clube": {
    "Fluminense": "en:Current squad",
@@ -1482,10 +1546,46 @@
    "RC Lens": "en:Current squad",
    "Monaco": null,
    "Strasbourg": "en:Current squad",
-   "Paris FC": "en:Current squad"
+   "Paris FC": "en:Current squad",
+   "Rio Ave": "en:First team",
+   "Sporting CP": "en:Current squad",
+   "Porto": "en:Current squad",
+   "Estoril Praia": "en:Current squad",
+   "Moreirense": "en:Current squad",
+   "Arouca": "en:Current squad",
+   "SL Benfica": "en:Current squad",
+   "Acad. Viseu": "en:Current squad",
+   "CD Nacional": "en:Current squad",
+   "Santa Clara": "en:Current squad",
+   "Famalicão": "en:Current squad",
+   "Gil Vicente": "en:Current squad",
+   "Vitória SC": "en:Current squad",
+   "Marítimo": "en:Current squad",
+   "Braga": "en:Current squad",
+   "Casa Pia": "en:Current squad",
+   "Alverca": "en:Current squad",
+   "Amadora": "en:Current squad",
+   "Twente": "en:Current squad",
+   "Excelsior": "en:Current squad",
+   "Willem II": "en:Current squad",
+   "Heerenveen": "en:Current squad",
+   "PSV": "en:First-team squad",
+   "Feyenoord": "en:Current squad",
+   "Utrecht": "en:Current squad",
+   "Groningen": "en:First-team squad",
+   "Ajax": "en:Current squad",
+   "Den Haag": "en:Current squad",
+   "AZ": "pt:Elenco atual",
+   "Zwolle": "en:Current squad",
+   "Go Ahead": "en:Current squad",
+   "Cambuur": "en:Current squad",
+   "Telstar": "en:First-team squad",
+   "NEC": "en:First team squad",
+   "Sittard": "en:Current squad",
+   "Sparta": "en:Current squad"
   },
-  "conflitos": 35,
-  "sem_wikidata": 221,
-  "ambiguos": 2
+  "conflitos": 48,
+  "sem_wikidata": 215,
+  "ambiguos": 4
  }
 }
