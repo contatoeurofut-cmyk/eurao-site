@@ -1412,22 +1412,22 @@
   "fotos_descartadas_sem_rosto": 150,
   "com_bandeira": 7208,
   "com_posicao": 7023,
-  "aposentados": 1803,
+  "aposentados": 1942,
   "clube_por_fonte": {
-   "fi": 726,
-   "wikipedia": 5844,
-   "fd": 683
+   "fi": 652,
+   "wikipedia": 5915,
+   "fd": 686
   },
-  "clubes": 588,
+  "clubes": 547,
   "clubes_com_escudo": 152,
   "por_liga": {
-   "Brasileirão": 825,
-   "Premier League": 597,
+   "Brasileirão": 824,
+   "Premier League": 593,
    "LaLiga": 551,
-   "Serie A": 589,
-   "Bundesliga": 530,
-   "Ligue 1": 512,
-   "Liga Portugal": 585,
+   "Serie A": 586,
+   "Bundesliga": 528,
+   "Ligue 1": 511,
+   "Liga Portugal": 584,
    "Eredivisie": 535
   },
   "fonte_elenco_por_clube": {
