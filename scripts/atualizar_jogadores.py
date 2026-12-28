@@ -104,6 +104,11 @@ def limpa_titulo(t):
     return re.sub(r"\s*\(.*?\)\s*$", "", t or "").strip()
 
 
+def ano(data):
+    m = re.match(r"^(-?\d{4})", data or "")
+    return int(m.group(1)) if m else None
+
+
 def lotes(xs, n):
     xs = list(xs)
     for i in range(0, len(xs), n):
@@ -232,7 +237,7 @@ def fichas(qids):
             for k in ("pt", "en", "ptw", "enw"):
                 if v(b, k) and k not in f:
                     f[k] = v(b, k)
-            if v(b, "dob") and "dob" not in f:
+            if v(b, "dob") and "dob" not in f and re.match(r"^-?\d{4}-", v(b, "dob")):
                 f["dob"] = v(b, "dob")[:10]
             if v(b, "img") and "img" not in f:
                 f["img"] = urllib.parse.unquote(v(b, "img").rsplit("/", 1)[-1])
@@ -612,7 +617,7 @@ def main():
         busca = " ".join(dict.fromkeys(x for x in [nome, f.get("pt"), f.get("en"), limpa_titulo(f.get("ptw")), limpa_titulo(f.get("enw"))] if x))
         reg = {"id": q, "n": nome, "c": k, "p": (posicao([p.get("position")]) if p else None) or posicao(f.get("pos", [])),
                "b": bandeira, "f": f.get("links", 0),
-               "a": int(f["dob"][:4]) if f.get("dob") else None}
+               "a": ano(f.get("dob"))}
         if norm(busca) != norm(nome):
             reg["s"] = busca
         if q in pos_rosto and prontos[q][1]:   # só fotos em que um rosto foi encontrado
@@ -625,7 +630,7 @@ def main():
             continue
         jogadores.append({"id": f"fd{p['id']}", "n": p["name"], "c": k, "p": posicao([p.get("position")]),
                           "b": nomes_paises.get(norm(p.get("nationality") or "")), "f": 0,
-                          "a": int(p["dateOfBirth"][:4]) if p.get("dateOfBirth") else None, "o": "fd"})
+                          "a": ano(p.get("dateOfBirth")), "o": "fd"})
     jogadores.sort(key=lambda j: -j["f"])
 
     saida_clubes = {}
