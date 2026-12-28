@@ -30,9 +30,14 @@ UA = "EuraoEscalacao/1.0 (https://eurao.com.br; contato via GitHub contatoeurofu
 LIGAS = ["BSA", "PL", "PD", "SA", "BL1", "FL1", "PPL", "DED"]
 NOME_LIGA = {"BSA": "Brasileirão", "PL": "Premier League", "PD": "LaLiga", "SA": "Serie A", "BL1": "Bundesliga", "FL1": "Ligue 1", "PPL": "Liga Portugal", "DED": "Eredivisie"}
 PAIS_LIGA = {"BSA": "Q155", "PL": "Q145", "PD": "Q29", "SA": "Q38", "BL1": "Q183", "FL1": "Q142", "PPL": "Q45", "DED": "Q55"}
+CODIGOS_BANDEIRA = set()
+ANO_ATUAL = time.gmtime().tm_year
 FAMOSOS_MIN_LINKS = 40
 FAMOSOS_MAX = 3000
 DETECTOR = None
+RESERVA = None
+YUNET_URL = "https://github.com/opencv/opencv_zoo/raw/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx"
+VERSAO_RECORTE = 2
 ROSTO = 96          # pixels de cada rosto
 ESCUDO = 64
 COLS = 16           # 16 x 16 = 256 imagens por folha
@@ -98,6 +103,14 @@ def norm(s):
 
 def toks(s):
     return set(w for w in re.split(r"[^a-z]+", norm(s)) if len(w) >= 3)
+
+
+def limpo(t, maximo=40):
+    """Texto que parece lixo de ficha da Wikipédia (|, =, colchetes, links) não é mostrado."""
+    t = (t or "").strip()
+    if not t or len(t) > maximo or re.search(r"[|=\[\]{}<>]|https?:|\bwww\.", t):
+        return None
+    return t
 
 
 def limpa_titulo(t):
@@ -228,6 +241,10 @@ def fichas(qids):
     out = {}
     for lote in lotes(sorted(set(qids)), 120):
         vals = " ".join("wd:" + q for q in lote)
+        for b in sparql(f"""SELECT ?p ?morte ?fim WHERE {{ VALUES ?p {{ {vals} }}
+            OPTIONAL {{ ?p wdt:P570 ?morte }} OPTIONAL {{ ?p wdt:P2032 ?fim }} FILTER(BOUND(?morte) || BOUND(?fim)) }}"""):
+            f = out.setdefault(qid(v(b, "p")), {"pais": [], "pos": []})
+            f["encerrou"] = True
         for b in sparql(f"""SELECT ?p ?pt ?en ?dob ?img ?links ?ptw ?enw WHERE {{ VALUES ?p {{ {vals} }}
             OPTIONAL {{ ?p rdfs:label ?pt FILTER(LANG(?pt) = "pt") }} OPTIONAL {{ ?p rdfs:label ?en FILTER(LANG(?en) = "en") }}
             OPTIONAL {{ ?p wdt:P569 ?dob }} OPTIONAL {{ ?p wdt:P18 ?img }} OPTIONAL {{ ?p wikibase:sitelinks ?links }}
@@ -316,30 +333,52 @@ def preparar_pil():
     except Exception:  # noqa
         cairosvg = None
     global DETECTOR
+    DETECTOR = None
     try:
-        DETECTOR = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
-        if DETECTOR.empty():
-            DETECTOR = None
-    except Exception:  # noqa
+        CACHE.mkdir(parents=True, exist_ok=True)
+        modelo = CACHE / "yunet-2023mar.onnx"
+        if not modelo.exists():
+            dados = get(YUNET_URL, bruto=True)
+            if dados:
+                modelo.write_bytes(dados)
+        DETECTOR = cv2.FaceDetectorYN.create(str(modelo), "", (320, 320), 0.8, 0.3, 50)
+    except Exception as e:  # noqa
+        print(f"  YuNet indisponível: {e}")
         DETECTOR = None
-    print("Detector de rostos:", "ok" if DETECTOR is not None else "indisponível (recorte pelo topo da foto)")
+    global RESERVA
+    RESERVA = None
+    if DETECTOR is None:
+        try:
+            RESERVA = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+            RESERVA = None if RESERVA.empty() else RESERVA
+        except Exception:  # noqa
+            RESERVA = None
+    print("Detector de rostos:", "YuNet" if DETECTOR is not None else ("reserva (Haar, mais rígido)" if RESERVA is not None else "nenhum"))
 
 
 def recorte_rosto(dados):
     img = Image.open(io.BytesIO(dados)).convert("RGB")
     w, h = img.size
     arr = np.array(img)
-    cinza = cv2.cvtColor(arr, cv2.COLOR_RGB2GRAY)
-    faces = []
+    bons = []
     if DETECTOR is not None:
-        faces = DETECTOR.detectMultiScale(cinza, scaleFactor=1.1, minNeighbors=5, minSize=(max(20, w // 14), max(20, w // 14)))
-    if len(faces):
-        # o maior rosto da metade de cima da foto
-        faces = sorted(faces, key=lambda f: (f[1] > h * 0.6, -f[2] * f[3]))
-        fx, fy, fw, fh = faces[0]
-        lado = int(fw * 2.5)
+        DETECTOR.setInputSize((w, h))
+        _, faces = DETECTOR.detect(cv2.cvtColor(arr, cv2.COLOR_RGB2BGR))
+        for f in (faces if faces is not None else []):
+            fx, fy, fw, fh, conf = float(f[0]), float(f[1]), float(f[2]), float(f[3]), float(f[14])
+            # rosto confiável, de tamanho razoável e na parte de cima da foto (não no meio do corpo)
+            if conf >= 0.85 and fw >= w / 16 and fy + fh / 2 <= h * 0.62:
+                bons.append((conf * fw * fh, fx, fy, fw, fh))
+    if DETECTOR is None and RESERVA is not None:
+        cinza = cv2.cvtColor(arr, cv2.COLOR_RGB2GRAY)
+        for fx, fy, fw, fh in RESERVA.detectMultiScale(cinza, scaleFactor=1.1, minNeighbors=8, minSize=(max(24, w // 12), max(24, w // 12))):
+            if fy + fh / 2 <= h * 0.55:
+                bons.append((fw * fh, fx, fy, fw, fh))
+    if bons:
+        _, fx, fy, fw, fh = max(bons)
+        lado = int(fw * 2.4)
         cx = fx + fw / 2
-        topo = fy - fw * 0.55
+        topo = fy - fh * 0.5
         achou = True
     else:
         lado = min(w, int(h * 0.75))
@@ -376,7 +415,7 @@ def baixar_fotos(fotos):
             continue
         destino = CACHE / f"{q}.webp"
         meta = CACHE / f"{q}.json"
-        if destino.exists() and meta.exists() and json.loads(meta.read_text()).get("arq") == arq:
+        if destino.exists() and meta.exists() and json.loads(meta.read_text()).get("arq") == arq and json.loads(meta.read_text()).get("v") == VERSAO_RECORTE:
             prontos[q] = (destino, json.loads(meta.read_text()).get("rosto"))
         else:
             dados = get(i["thumb"], bruto=True)
@@ -389,7 +428,7 @@ def baixar_fotos(fotos):
                 print(f"  foto ruim {arq}: {e}")
                 continue
             im.save(destino, "WEBP", quality=82)
-            meta.write_text(json.dumps({"arq": arq, "rosto": achou}))
+            meta.write_text(json.dumps({"arq": arq, "rosto": achou, "v": VERSAO_RECORTE}))
             prontos[q] = (destino, achou)
             baixados += 1
         achados += 1 if prontos[q][1] else 0
@@ -464,6 +503,9 @@ def baixar_escudos(clubes):
 
 # ---------------------------------------------------------------- principal
 def main():
+    global CODIGOS_BANDEIRA
+    CODIGOS_BANDEIRA = set(json.loads((RAIZ / "scripts" / "paises.json").read_text(encoding="utf-8")).values()) | set(ESPECIAIS.values()) | {
+        c for c in "ad ae af ag ai al am ao ar at au az ba bb bd be bf bg bh bi bj bm bn bo br bs bt bw by bz ca cd cf cg ch ci cl cm cn co cr cu cv cw cy cz de dj dk dm do dz ec ee eg er es et fi fj fo fr ga gb gd ge gf gh gi gm gn gp gq gr gt gu gw gy hk hn hr ht hu id ie il in iq ir is it jm jo jp ke kg kh km kn kp kr kw ky kz la lb lc li lk lr ls lt lu lv ly ma mc md me mg mk ml mm mn mo mq mr ms mt mu mv mw mx my mz na nc ne ng ni nl no np nz om pa pe pf pg ph pk pl pr ps pt py qa re ro rs ru rw sa sb sc sd se sg si sk sl sm sn so sr ss st sv sx sy sz tc td tg th tj tl tm tn to tr tt tw tz ua ug us uy uz vc ve vg vn vu ws xk ye za zm zw".split()}
     if not FD:
         sys.exit("Falta o secret FOOTBALL_DATA_API_KEY.")
     SAIDA.mkdir(parents=True, exist_ok=True)
@@ -579,16 +621,24 @@ def main():
         for t in lote:
             q_clube[t] = pag.get(ren.get(ren.get(t, t), ren.get(t, t)))
     clube_por_q = {c["q"]: k for k, c in clubes.items() if c["q"]}
+    rotulos = {}
+    for lote in lotes(sorted({x for x in q_clube.values() if x and x not in clube_por_q}), 50):
+        for e in api("www.wikidata.org", action="wbgetentities", ids="|".join(lote), props="labels", languages="pt|en", formatversion="1").get("entities", {}).values():
+            lb = e.get("labels", {})
+            rotulos[e.get("id")] = (lb.get("pt") or lb.get("en") or {}).get("value")
     externos = {}
     for t, q in titulos.items():
         link, texto = infobox.get(t, (None, None))
         cq = q_clube.get(link) if link else None
         if cq in clube_por_q:
             clube_de[q], origem[q] = clube_por_q[cq], "wikipedia-ficha"
-        elif texto and texto.lower() not in ("", "free agent", "retired"):
-            ek = "wd" + (cq or re.sub(r"\W+", "", texto)[:20])
-            externos.setdefault(ek, {"liga": None, "curto": texto[:30], "nome": texto, "tla": re.sub(r"[^A-Z]", "", texto.upper())[:3] or texto[:3].upper(), "q": cq})
-            clube_de[q], origem[q] = ek, "wikipedia-ficha"
+        elif texto and texto.lower() not in ("", "free agent", "retired", "unattached"):
+            nome_clube = limpo(rotulos.get(cq)) or limpo(texto)
+            if nome_clube:
+                ek = "wd" + (cq or re.sub(r"\W+", "", nome_clube)[:20])
+                sigla = re.sub(r"[^A-Z]", "", unicodedata.normalize("NFD", nome_clube).upper())[:3] or nome_clube[:3].upper()
+                externos.setdefault(ek, {"liga": None, "curto": limpa_titulo(nome_clube)[:26], "nome": nome_clube, "tla": sigla, "q": cq})
+                clube_de[q], origem[q] = ek, "wikipedia-ficha"
         elif texto and texto.lower() == "free agent":
             origem[q] = "sem-clube"
     clubes.update(externos)
@@ -619,7 +669,10 @@ def main():
             nome = limpa_titulo(f["ptw"])
         else:
             nome = limpa_titulo(f.get("enw") or f.get("ptw") or f.get("en") or f.get("pt") or q)
-        busca = " ".join(dict.fromkeys(x for x in [nome, f.get("pt"), f.get("en"), limpa_titulo(f.get("ptw")), limpa_titulo(f.get("enw"))] if x))
+        nome = limpo(nome) or limpo(limpa_titulo(f.get("enw"))) or limpo(f.get("en")) or limpo(f.get("pt"))
+        if not nome:
+            continue
+        busca = " ".join(dict.fromkeys(x for x in [nome, f.get("pt"), f.get("en"), limpa_titulo(f.get("ptw")), limpa_titulo(f.get("enw"))] if limpo(x, 80)))
         reg = {"id": q, "n": nome, "c": k, "p": (posicao([p.get("position")]) if p else None) or posicao(f.get("pos", [])),
                "b": bandeira, "f": f.get("links", 0),
                "a": ano(f.get("dob"))}
@@ -627,6 +680,11 @@ def main():
             reg["s"] = busca
         if q in pos_rosto and prontos[q][1]:   # só fotos em que um rosto foi encontrado
             reg["r"] = pos_rosto[q]
+        if bandeira and bandeira not in CODIGOS_BANDEIRA:
+            reg["b"] = None
+        nasc = ano(f.get("dob"))
+        if not k and origem.get(q) != "sem-clube" and (f.get("encerrou") or (nasc and nasc <= ANO_ATUAL - 36)):
+            reg["ap"] = 1
         if origem.get(q) not in (None, "wikipedia"):
             reg["o"] = {"football-data": "fd", "wikipedia-ficha": "fi", "sem-clube": "sc"}[origem[q]]
         jogadores.append(reg)
@@ -653,6 +711,7 @@ def main():
         "jogadores": len(jogadores), "com_foto": sum(1 for j in jogadores if "r" in j),
         "fotos_descartadas_sem_rosto": sum(1 for q, (_, achou) in prontos.items() if not achou),
         "com_bandeira": sum(1 for j in jogadores if j.get("b")), "com_posicao": sum(1 for j in jogadores if j.get("p")),
+        "aposentados": sum(1 for j in jogadores if j.get("ap")),
         "clube_por_fonte": dict(contagem), "clubes": len(saida_clubes), "clubes_com_escudo": sum(1 for c in saida_clubes.values() if "e" in c),
         "por_liga": {NOME_LIGA[l]: sum(1 for j in jogadores if j["c"] and clubes[j["c"]].get("liga") == l) for l in LIGAS},
         "fonte_elenco_por_clube": {clubes[k]["curto"]: fonte_wp[k] for k in elenco_wp},
