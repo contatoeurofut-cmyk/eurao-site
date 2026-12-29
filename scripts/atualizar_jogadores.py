@@ -680,6 +680,14 @@ def main():
         nome = limpo(nome) or limpo(limpa_titulo(f.get("enw"))) or limpo(f.get("en")) or limpo(f.get("pt"))
         if not nome:
             continue
+        # O nome pelo qual o jogador é conhecido costuma ser o mais curto entre as fontes:
+        # "Fernandinho" e não "Fernando Luiz Roza"; "William Gomes" e não "William da Silva".
+        candidatos = [nome] + [limpo(x) for x in ((f.get("pt"), f.get("en"), limpa_titulo(f.get("ptw")), limpa_titulo(f.get("enw")))
+                                                  if br else (f.get("en"), f.get("pt"), limpa_titulo(f.get("enw")), limpa_titulo(f.get("ptw"))))]
+        candidatos = [x for x in candidatos if x and len(x) >= 2 and not re.search(r"\d", x)]
+        menor = min(candidatos, key=lambda x: len(x.split())) if candidatos else nome
+        if len(menor.split()) < len(nome.split()):
+            nome = menor
         busca = " ".join(dict.fromkeys(x for x in [nome, f.get("pt"), f.get("en"), limpa_titulo(f.get("ptw")), limpa_titulo(f.get("enw"))] if limpo(x, 80)))
         reg = {"id": q, "n": nome, "c": k, "p": (posicao([p.get("position")]) if p else None) or posicao(f.get("pos", [])),
                "b": bandeira, "f": f.get("links", 0),

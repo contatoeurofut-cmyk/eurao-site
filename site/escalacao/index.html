@@ -97,6 +97,14 @@ a{color:#00c7fe}a:hover{color:#fff}
 .modal-caixa{width:100%;max-width:520px;max-height:100%;display:flex;flex-direction:column;gap:12px}
 .modal-caixa img{display:block;max-width:100%;max-height:70vh;margin:0 auto;object-fit:contain;border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
 a.opt{text-decoration:none}
+.combo{position:relative;display:flex;flex-direction:column;gap:5px}
+.combo-linha{display:flex;gap:6px}
+.combo-seta{flex:none;width:44px;min-height:44px;border-radius:7px;border:1px solid rgba(255,255,255,.18);background:#0f1426;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.combo-lista{position:absolute;left:0;right:0;top:100%;z-index:6;margin-top:4px;max-height:400px;overflow-y:auto;border-radius:8px;border:1px solid rgba(255,255,255,.2);background:#121830;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.combo-item{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:0 10px;border:0;border-bottom:1px solid rgba(255,255,255,.06);background:transparent;color:#fff;font:500 15px 'Archivo',sans-serif;text-align:left;cursor:pointer}
+.combo-item:hover,.combo-item:focus{background:rgba(255,255,255,.08);outline:none}
+.combo-escudo{width:22px;height:22px;flex:none;display:flex;align-items:center;justify-content:center}
+.combo-escudo img{width:22px;height:22px}
 @media (max-width:959px){
   .topo{height:52px;padding:0 12px}
   .topo .btn-exp{min-height:36px;padding:0 12px;font-size:12px}
@@ -133,14 +141,23 @@ a.opt{text-decoration:none}
 @keyframes tail{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
 .bolha{transform-box:fill-box;opacity:0;animation:bolha 2.4s ease-out infinite}
 @keyframes bolha{0%{opacity:0;transform:translate(0,0)}15%{opacity:.9}100%{opacity:0;transform:translate(2px,-16px)}}
+.escudo{transform-box:fill-box;transform-origin:center;opacity:0;animation:escudo 3.8s ease-out infinite}
+@keyframes escudo{0%,56%{opacity:0;transform:scale(.8)}64%{opacity:1;transform:scale(1.05)}76%{opacity:.85;transform:scale(1)}100%{opacity:0;transform:scale(1.07)}}
+.cabra{transform-box:fill-box;transform-origin:50% 100%;animation:cabra 4.2s ease-in-out infinite}
+@keyframes cabra{0%,62%,90%,100%{transform:rotate(0)}68%,84%{transform:rotate(-9deg)}}
+.pisca{animation:pisca 4.2s infinite}
+@keyframes pisca{0%,70%,83%,100%{opacity:1}72%,81%{opacity:0}}
+.piscada{opacity:0;animation:piscada 4.2s infinite}
+@keyframes piscada{0%,70%,83%,100%{opacity:0}72%,81%{opacity:1}}
+.brilho{transform-box:fill-box;transform-origin:center;opacity:0;animation:brilho 4.2s ease-out infinite}
+@keyframes brilho{0%,71%{opacity:0;transform:scale(.2) rotate(0)}76%{opacity:1;transform:scale(1) rotate(30deg)}86%,100%{opacity:0;transform:scale(.3) rotate(60deg)}}
 .novo{animation:novo 1.25s ease-in-out 4}
 @keyframes novo{0%,100%{box-shadow:0 0 0 0 rgba(0,255,153,0)}50%{box-shadow:0 0 0 3px rgba(0,255,153,.9),0 0 18px 4px rgba(0,255,153,.45)}}
-@media (prefers-reduced-motion: reduce){.novo{animation:none;box-shadow:0 0 0 2px rgba(0,255,153,.9)}.flick,.flick2,.shine,.twinkle,.wobble,.snow,.crack,.ember,.glow,.swim,.bob,.tail,.bolha{animation:none}.ember,.bolha{opacity:.8}}
+@media (prefers-reduced-motion: reduce){.novo{animation:none;box-shadow:0 0 0 2px rgba(0,255,153,.9)}.flick,.flick2,.shine,.twinkle,.wobble,.snow,.crack,.ember,.glow,.swim,.bob,.tail,.bolha,.escudo,.cabra,.pisca,.piscada,.brilho{animation:none}.ember,.bolha{opacity:.8}}
 </style>
 </head>
 <body>
 <div id="app"><div class="inicio">Carregando a Escalação...</div></div>
-<datalist id="lista-clubes"></datalist>
 <template id="tpl">
 <div class="topo">
   <div class="topo-a"><a href="/" aria-label="Eurão, página inicial"><img src="/img/eurao-logo.png" alt="Eurão"></a><h1>Escalação</h1></div>
@@ -212,6 +229,32 @@ a.opt{text-decoration:none}
               <svg class="flick" aria-hidden="true" viewBox="0 0 84 96" style="position: absolute; left: 68px; top: -10px; width: 36px; height: 56px; transform: rotate(22deg)"><path d="M42 2 C50 22 64 26 62 46 C72 40 76 56 72 66 C68 84 56 94 42 94 C28 94 14 84 12 66 C10 54 16 42 24 38 C24 48 30 52 33 50 C28 34 34 16 42 2 Z" fill="url(#fireA)"></path></svg>
               <svg class="flick2" aria-hidden="true" viewBox="0 0 84 96" style="position: absolute; left: 17px; top: -36px; width: 70px; height: 90px"><path d="M44 18 C49 32 58 36 57 50 C63 47 65 57 62 64 C59 78 51 86 42 86 C32 86 24 78 23 66 C22 58 27 51 32 49 C32 56 36 59 38 58 C35 44 38 30 44 18 Z" fill="url(#fireB)"></path></svg>
             </sc-if>
+            <sc-if value="{{m.wall}}">
+              <svg aria-hidden="true" viewBox="0 0 100 62" style="position: absolute; left: -6px; top: -15px; width: 116px; height: 72px; overflow: visible">
+                <defs>
+                  <clipPath id="muroClip"><path d="M2 12 H14 V4 H26 V12 H38 V4 H50 V12 H62 V4 H74 V12 H86 V4 H98 V60 H2 Z"></path></clipPath>
+                  <linearGradient id="muroSombra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"></stop><stop offset="1" stop-color="#000" stop-opacity="0.35"></stop></linearGradient>
+                </defs>
+                <g clip-path="url(#muroClip)">
+                  <rect x="0" y="0" width="100" height="62" fill="#e3d6c1"></rect>
+                  <g fill="#a8472a">
+                    <rect x="2.5" y="4.5" width="11" height="7" rx="0.8"></rect><rect x="26.5" y="4.5" width="11" height="7" rx="0.8"></rect><rect x="50.5" y="4.5" width="11" height="7" rx="0.8" fill="#b65532"></rect><rect x="74.5" y="4.5" width="11" height="7" rx="0.8"></rect>
+                    <rect x="14.5" y="4.5" width="11" height="7" rx="0.8" fill="#943d24"></rect><rect x="38.5" y="4.5" width="11" height="7" rx="0.8"></rect><rect x="62.5" y="4.5" width="11" height="7" rx="0.8" fill="#943d24"></rect><rect x="86.5" y="4.5" width="11" height="7" rx="0.8" fill="#b65532"></rect>
+                  </g>
+                  <g fill="#a8472a">
+                    <rect x="-5.5" y="12.5" width="17" height="7" rx="0.8" fill="#b65532"></rect><rect x="12.5" y="12.5" width="17" height="7" rx="0.8"></rect><rect x="30.5" y="12.5" width="17" height="7" rx="0.8" fill="#943d24"></rect><rect x="48.5" y="12.5" width="17" height="7" rx="0.8"></rect><rect x="66.5" y="12.5" width="17" height="7" rx="0.8" fill="#b65532"></rect><rect x="84.5" y="12.5" width="17" height="7" rx="0.8"></rect>
+                    <rect x="3.5" y="20.5" width="17" height="7" rx="0.8"></rect><rect x="21.5" y="20.5" width="17" height="7" rx="0.8" fill="#b65532"></rect><rect x="39.5" y="20.5" width="17" height="7" rx="0.8"></rect><rect x="57.5" y="20.5" width="17" height="7" rx="0.8" fill="#943d24"></rect><rect x="75.5" y="20.5" width="17" height="7" rx="0.8"></rect><rect x="93.5" y="20.5" width="17" height="7" rx="0.8" fill="#943d24"></rect>
+                    <rect x="-5.5" y="28.5" width="17" height="7" rx="0.8" fill="#943d24"></rect><rect x="12.5" y="28.5" width="17" height="7" rx="0.8"></rect><rect x="30.5" y="28.5" width="17" height="7" rx="0.8"></rect><rect x="48.5" y="28.5" width="17" height="7" rx="0.8" fill="#b65532"></rect><rect x="66.5" y="28.5" width="17" height="7" rx="0.8"></rect><rect x="84.5" y="28.5" width="17" height="7" rx="0.8" fill="#b65532"></rect>
+                    <rect x="3.5" y="36.5" width="17" height="7" rx="0.8" fill="#b65532"></rect><rect x="21.5" y="36.5" width="17" height="7" rx="0.8"></rect><rect x="39.5" y="36.5" width="17" height="7" rx="0.8" fill="#943d24"></rect><rect x="57.5" y="36.5" width="17" height="7" rx="0.8"></rect><rect x="75.5" y="36.5" width="17" height="7" rx="0.8"></rect><rect x="93.5" y="36.5" width="17" height="7" rx="0.8"></rect>
+                    <rect x="-5.5" y="44.5" width="17" height="7" rx="0.8"></rect><rect x="12.5" y="44.5" width="17" height="7" rx="0.8" fill="#943d24"></rect><rect x="30.5" y="44.5" width="17" height="7" rx="0.8"></rect><rect x="48.5" y="44.5" width="17" height="7" rx="0.8"></rect><rect x="66.5" y="44.5" width="17" height="7" rx="0.8" fill="#943d24"></rect><rect x="84.5" y="44.5" width="17" height="7" rx="0.8"></rect>
+                    <rect x="3.5" y="52.5" width="17" height="7" rx="0.8"></rect><rect x="21.5" y="52.5" width="17" height="7" rx="0.8"></rect><rect x="39.5" y="52.5" width="17" height="7" rx="0.8" fill="#b65532"></rect><rect x="57.5" y="52.5" width="17" height="7" rx="0.8"></rect><rect x="75.5" y="52.5" width="17" height="7" rx="0.8" fill="#943d24"></rect><rect x="93.5" y="52.5" width="17" height="7" rx="0.8"></rect>
+                  </g>
+                  <rect x="0" y="0" width="100" height="62" fill="url(#muroSombra)"></rect>
+                  <rect class="shine" x="-30" y="-4" width="14" height="70" fill="rgba(255,255,255,0.35)"></rect>
+                </g>
+                <path d="M2 12 H14 V4 H26 V12 H38 V4 H50 V12 H62 V4 H74 V12 H86 V4 H98 V60 H2 Z" fill="none" stroke="#4a1d10" stroke-width="1.2" stroke-linejoin="round"></path>
+              </svg>
+            </sc-if>
             <sc-if value="{{m.ice}}">
               <svg aria-hidden="true" viewBox="0 0 88 88" style="position: absolute; left: 4px; top: -34px; width: 96px; height: 96px; overflow: visible">
                 <ellipse cx="44" cy="54" rx="42" ry="30" fill="url(#coldGlow)"></ellipse>
@@ -245,7 +288,7 @@ a.opt{text-decoration:none}
           </span>
         </sc-for>
         <sc-for list="{{players}}" as="m">
-          <button type="button" onClick="{{m.pick}}" onPointerDown="{{m.down}}" aria-label="Selecionar {{m.name}}" style="position: absolute; left: {{m.left}}; top: {{m.top}}; width: 104px; height: 84px; padding: 0; border: 0; background: transparent; transform: scale({{m.scale}}); transform-origin: 50% 85%; cursor: {{m.cursor}}; pointer-events: {{m.pe}}; touch-action: none; font: inherit; color: inherit">
+          <button type="button" onClick="{{m.pick}}" onPointerDown="{{m.down}}" aria-label="Selecionar {{m.nameAria}}" style="position: absolute; left: {{m.left}}; top: {{m.top}}; width: 104px; height: 84px; padding: 0; border: 0; background: transparent; transform: scale({{m.scale}}); transform-origin: 50% 85%; cursor: {{m.cursor}}; pointer-events: {{m.pe}}; touch-action: none; font: inherit; color: inherit">
             <span data-ring style="position: absolute; left: 20px; top: 0; width: 64px; height: 64px; border-radius: 6px; outline: {{m.ring}}; outline-offset: 2px"></span>
             <sc-if value="{{m.showFace}}">
               <span style="position: absolute; left: 23px; top: 2px; width: 58px; height: 58px; border-radius: 50%; overflow: hidden; background: {{m.shirt}}; box-shadow: 0 0 0 2px #ffffff, 0 4px 10px rgba(0,0,0,0.35)">
@@ -262,6 +305,43 @@ a.opt{text-decoration:none}
             </sc-if>
             <sc-if value="{{m.showInitials}}">
               <span style="position: absolute; left: 23px; top: 2px; width: 58px; height: 58px; border-radius: 50%; background: {{m.initialsBg}}; color: {{m.initialsInk}}; box-shadow: 0 0 0 2px #ffffff, 0 4px 10px rgba(0,0,0,0.35); display: flex; align-items: center; justify-content: center; font-family: {{m.font}}; font-weight: 800; font-size: 21px; letter-spacing: 0.02em">{{m.initials}}</span>
+            </sc-if>
+            <sc-if value="{{m.wall}}">
+              <svg class="escudo" aria-hidden="true" viewBox="0 0 84 84" style="position: absolute; left: 10px; top: -11px; width: 84px; height: 84px; overflow: visible; pointer-events: none">
+                <defs><clipPath id="escudoClip"><circle cx="42" cy="42" r="39"></circle></clipPath></defs>
+                <circle cx="42" cy="42" r="39" fill="rgba(110,215,255,0.16)" stroke="rgba(185,240,255,0.95)" stroke-width="1.8"></circle>
+                <g clip-path="url(#escudoClip)" stroke="rgba(205,247,255,0.55)" stroke-width="0.9" fill="none">
+                  <path d="M10 18 L17 14 L24 18 L24 26 L17 30 L10 26 Z M24 18 L31 14 L38 18 L38 26 L31 30 L24 26 Z M38 18 L45 14 L52 18 L52 26 L45 30 L38 26 Z M52 18 L59 14 L66 18 L66 26 L59 30 L52 26 Z M66 18 L73 14 L80 18 L80 26 L73 30 L66 26 Z"></path>
+                  <path d="M3 34 L10 30 L17 34 L17 42 L10 46 L3 42 Z M17 34 L24 30 L31 34 L31 42 L24 46 L17 42 Z M66 34 L73 30 L80 34 L80 42 L73 46 L66 42 Z M80 34 L87 30"></path>
+                  <path d="M10 50 L17 46 L24 50 L24 58 L17 62 L10 58 Z M59 46 L66 50 L66 58 L59 62 L52 58 L52 50 Z M66 50 L73 46 L80 50 L80 58 L73 62 L66 58 Z M24 66 L31 62 L38 66 L38 74 L31 78 L24 74 Z M38 66 L45 62 L52 66 L52 74 L45 78 L38 74 Z"></path>
+                </g>
+                <path d="M14 30 A31 31 0 0 1 36 12" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.85"></path>
+              </svg>
+            </sc-if>
+            <sc-if value="{{m.goat}}">
+              <svg aria-hidden="true" viewBox="0 0 40 38" style="position: absolute; left: 64px; top: 14px; width: 52px; height: 49px; overflow: visible; pointer-events: none; filter: drop-shadow(0 2px 2px rgba(0,0,0,0.45))">
+                <path d="M35 17 L38.5 12.5 L37 18.5 Z" fill="#e9e4da" stroke="#3a332c" stroke-width="0.7" stroke-linejoin="round"></path>
+                <path d="M17 27 V35.5 M20.5 28 V36 M29 28 V36 M32.5 27 V35" stroke="#3a332c" stroke-width="3" stroke-linecap="round"></path>
+                <path d="M17 27 V34.8 M20.5 28 V35.3 M29 28 V35.3 M32.5 27 V34.3" stroke="#ece7dd" stroke-width="1.9" stroke-linecap="round"></path>
+                <path d="M15.6 35.5 H18.4 M19.1 36 H21.9 M27.6 36 H30.4 M31.1 35 H33.9" stroke="#2a241f" stroke-width="1.4" stroke-linecap="round"></path>
+                <ellipse cx="25.5" cy="22.5" rx="11.5" ry="7.2" fill="#f4f1ea" stroke="#3a332c" stroke-width="0.8"></ellipse>
+                <path d="M16 26 C22 29 30 29 35.5 25" stroke="#d6cfc2" stroke-width="1.4" fill="none" stroke-linecap="round"></path>
+                <g class="cabra">
+                  <path d="M8.2 7.2 C7.2 4.2 7.6 1.6 9.6 0.4 C8.9 2.6 9.4 4.8 10.4 6.6 Z" fill="#cbb68b" stroke="#5c4a2c" stroke-width="0.6" stroke-linejoin="round"></path>
+                  <path d="M15.8 7.2 C16.8 4.2 16.4 1.6 14.4 0.4 C15.1 2.6 14.6 4.8 13.6 6.6 Z" fill="#cbb68b" stroke="#5c4a2c" stroke-width="0.6" stroke-linejoin="round"></path>
+                  <path d="M7.6 9.2 C5.4 8.8 3 9.6 1.4 11.4 C3.6 12.4 6 12.2 7.8 11.2 Z" fill="#ece7dd" stroke="#3a332c" stroke-width="0.7" stroke-linejoin="round"></path>
+                  <path d="M16.4 9.2 C18.6 8.8 21 9.6 22.6 11.4 C20.4 12.4 18 12.2 16.2 11.2 Z" fill="#ece7dd" stroke="#3a332c" stroke-width="0.7" stroke-linejoin="round"></path>
+                  <path d="M12 5.6 C15.6 5.6 17.2 8.4 16.6 12 C16.1 15.2 14.4 19.2 12 19.2 C9.6 19.2 7.9 15.2 7.4 12 C6.8 8.4 8.4 5.6 12 5.6 Z" fill="#f7f4ee" stroke="#3a332c" stroke-width="0.8"></path>
+                  <path d="M10.6 19 L12 24.6 L13.4 19 Z" fill="#e2dccf" stroke="#3a332c" stroke-width="0.6" stroke-linejoin="round"></path>
+                  <ellipse cx="9.8" cy="11.2" rx="1.25" ry="1.35" fill="#1a1612"></ellipse>
+                  <ellipse class="pisca" cx="14.2" cy="11.2" rx="1.25" ry="1.35" fill="#1a1612"></ellipse>
+                  <path class="piscada" d="M13 11.4 Q14.2 12.6 15.4 11.4" stroke="#1a1612" stroke-width="0.8" fill="none" stroke-linecap="round"></path>
+                  <circle cx="10.2" cy="10.7" r="0.4" fill="#ffffff"></circle>
+                  <ellipse cx="12" cy="17.2" rx="2.4" ry="1.5" fill="#e9c9c1"></ellipse>
+                  <circle cx="11.1" cy="17" r="0.45" fill="#5c3b33"></circle><circle cx="12.9" cy="17" r="0.45" fill="#5c3b33"></circle>
+                </g>
+                <path class="brilho" d="M19 5 L19.8 7.2 L22 8 L19.8 8.8 L19 11 L18.2 8.8 L16 8 L18.2 7.2 Z" fill="#ffd23f"></path>
+              </svg>
             </sc-if>
             <sc-if value="{{m.fire}}">
               <svg aria-hidden="true" viewBox="0 0 120 120" style="position: absolute; left: -8px; top: -56px; width: 120px; height: 120px; overflow: visible; pointer-events: none">
@@ -340,21 +420,19 @@ a.opt{text-decoration:none}
               <sc-if value="{{m.showRetired}}">
                 <span title="Aposentado" style="position: absolute; right: 100%; top: 50%; transform: translateY(-50%); z-index: 2; width: 25px; height: 25px; margin-right: -6px; filter: drop-shadow(0 1px 1px rgba(0,0,0,0.5))">
                   <svg viewBox="0 0 24 24" aria-label="Aposentado" style="width: 25px; height: 25px; display: block">
-                    <circle cx="12" cy="12" r="11" fill="#14224f" stroke="#ffffff" stroke-width="1.4"></circle>
-                    <path d="M12 4.3 C10.6 6.4 9.4 8 8.3 9.4 M12 4.3 C13.2 6 14.4 7.3 15.6 8.3" stroke="#f2e6bf" stroke-width="0.8" fill="none" stroke-linecap="round"></path>
-                    <circle cx="12" cy="4.2" r="1.15" fill="#c9ced8" stroke="#0b1433" stroke-width="0.3"></circle>
-                    <g transform="translate(4.2 9.2) rotate(18) scale(0.82)">
-                      <path d="M1 0 C1.4 0.3 2.7 0.3 3.3 0 L3.7 2.2 C5.1 2.6 7 3.1 8.7 3.8 C10.1 4.4 10.3 5.7 9.4 6.1 L1.4 6.1 C0.5 6.1 0.2 5.3 0.5 4.4 Z" fill="#ffffff" stroke="#0b1433" stroke-width="0.45" stroke-linejoin="round"></path>
-                      <path d="M1.2 4.3 C3.5 3.9 6 4.4 8.6 5.2" stroke="#ff0058" stroke-width="0.9" fill="none" stroke-linecap="round"></path>
-                      <path d="M4.2 2.5 L4.6 3.4 M5.4 2.8 L5.8 3.7 M6.6 3.1 L7 4" stroke="#0b1433" stroke-width="0.35"></path>
-                      <path d="M1.8 6.1 V7 M3.9 6.1 V7 M6.2 6.1 V7 M8.3 6.1 V7" stroke="#0b1433" stroke-width="0.9" stroke-linecap="round"></path>
+                    <circle cx="12" cy="12" r="11.2" fill="#ffffff" stroke="#14224f" stroke-width="1.2"></circle>
+                    <g transform="translate(7 8.1) rotate(10)">
+                      <path d="M1.6 6.3 v1 M3.4 6.3 v1 M8.2 6.3 v1 M10.6 6.3 v1 M12.5 6.3 v0.9" stroke="#5a5a5a" stroke-width="1" stroke-linecap="round"></path>
+                      <path d="M0.9 0.9 Q2.6 1.5 4.3 1.1 L9.3 3.3 Q12.6 3.9 13.7 5.3 Q13.8 6.3 12.8 6.3 L1.3 6.3 Q0.5 6.3 0.5 5.4 L0.6 1.6 Q0.6 0.9 0.9 0.9 Z" fill="#5a5a5a" stroke="#2a2a2a" stroke-width="0.5" stroke-linejoin="round"></path>
+                      <path d="M5.4 2.1 L7.1 6.1 M7.5 2.9 L9.1 6.1" stroke="#ffffff" stroke-width="0.85" stroke-linecap="round"></path>
                     </g>
-                    <g transform="translate(12.2 8.2) rotate(-12) scale(0.82)">
-                      <path d="M1 0 C1.4 0.3 2.7 0.3 3.3 0 L3.7 2.2 C5.1 2.6 7 3.1 8.7 3.8 C10.1 4.4 10.3 5.7 9.4 6.1 L1.4 6.1 C0.5 6.1 0.2 5.3 0.5 4.4 Z" fill="#ffffff" stroke="#0b1433" stroke-width="0.45" stroke-linejoin="round"></path>
-                      <path d="M1.2 4.3 C3.5 3.9 6 4.4 8.6 5.2" stroke="#ff0058" stroke-width="0.9" fill="none" stroke-linecap="round"></path>
-                      <path d="M4.2 2.5 L4.6 3.4 M5.4 2.8 L5.8 3.7 M6.6 3.1 L7 4" stroke="#0b1433" stroke-width="0.35"></path>
-                      <path d="M1.8 6.1 V7 M3.9 6.1 V7 M6.2 6.1 V7 M8.3 6.1 V7" stroke="#0b1433" stroke-width="0.9" stroke-linecap="round"></path>
+                    <path d="M12.2 3.5 L9.4 9.7 M12.2 3.5 L7.3 12.7" stroke="#222222" stroke-width="0.6" fill="none" stroke-linecap="round"></path>
+                    <g transform="translate(4.9 11.1) rotate(10)">
+                      <path d="M1.6 6.3 v1 M3.4 6.3 v1 M8.2 6.3 v1 M10.6 6.3 v1 M12.5 6.3 v0.9" stroke="#141414" stroke-width="1" stroke-linecap="round"></path>
+                      <path d="M0.9 0.9 Q2.6 1.5 4.3 1.1 L9.3 3.3 Q12.6 3.9 13.7 5.3 Q13.8 6.3 12.8 6.3 L1.3 6.3 Q0.5 6.3 0.5 5.4 L0.6 1.6 Q0.6 0.9 0.9 0.9 Z" fill="#141414" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"></path>
+                      <path d="M5.4 2.1 L7.1 6.1 M7.5 2.9 L9.1 6.1" stroke="#ffffff" stroke-width="0.85" stroke-linecap="round"></path>
                     </g>
+                    <circle cx="12.2" cy="3.4" r="1.05" fill="#a7afbf" stroke="#222222" stroke-width="0.45"></circle>
                   </svg>
                 </span>
               </sc-if>
@@ -369,7 +447,7 @@ a.opt{text-decoration:none}
                 </span>
               </sc-if>
               <sc-if value="{{m.showName}}">
-                <span style="position: relative; z-index: 1; min-width: 56px; padding: 3px 9px 2px; background: {{m.labelBg}}; color: {{m.labelInk}}; font-family: {{m.font}}; font-weight: 800; font-size: 10.5px; line-height: 1.2; text-transform: uppercase; white-space: nowrap; text-align: center">{{m.name}}</span>
+                <span style="position: relative; z-index: 1; min-width: 56px; padding: 3px 9px 2px; background: {{m.labelBg}}; color: {{m.labelInk}}; font-family: {{m.font}}; font-weight: 800; font-size: 10.5px; line-height: 1.15; text-transform: uppercase; white-space: pre; text-align: center">{{m.name}}</span>
               </sc-if>
               <sc-if value="{{m.showFlag}}">
                 <span style="position: absolute; left: 100%; top: 50%; transform: translateY(-50%); z-index: 2; width: 17px; height: 17px; margin-left: -4px; flex: none; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 1.5px #ffffff">
@@ -461,11 +539,27 @@ a.opt{text-decoration:none}
         <section class="sec">
           <h2 class="lbl">Editar nesta imagem</h2>
           <label class="campo-l">Nome na imagem
-            <input type="text" class="campo" value="{{edNome}}" onChange="{{onEdNome}}" placeholder="Sem nome" maxlength="26" autocomplete="off">
+            <input type="text" class="campo" value="{{edNome}}" onChange="{{onEdNome}}" placeholder="Sem nome" maxlength="24" autocomplete="off">
           </label>
-          <label class="campo-l">Clube
-            <input type="text" class="campo" list="lista-clubes" value="{{edClube}}" onChange="{{onEdClube}}" placeholder="Sem clube" autocomplete="off">
-          </label>
+          <p class="nota">Até 24 letras, e até 13 numa palavra só. Nome com espaço pode quebrar em duas linhas.</p>
+          <div class="combo">
+            <label class="campo-l" for="campo-clube">Clube</label>
+            <div class="combo-linha">
+              <input id="campo-clube" type="text" class="campo" value="{{edClube}}" onChange="{{onEdClube}}" onKeyDown="{{onClubeTecla}}" placeholder="Sem clube" autocomplete="off" role="combobox" aria-expanded="{{clubeAbertoTxt}}" aria-controls="lista-clubes">
+              <button type="button" class="combo-seta" aria-label="Mostrar a lista de clubes" onClick="{{toggleClubes}}"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4 L6 8 L10 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <sc-if value="{{clubeAberto}}">
+              <div class="combo-lista" id="lista-clubes" role="listbox">
+                <sc-for list="{{clubeOpcoes}}" as="c">
+                  <button type="button" class="combo-item" role="option" onClick="{{c.pick}}">
+                    <span class="combo-escudo"><sc-if value="{{c.temEscudo}}"><img src="{{c.escudo}}" alt="" loading="lazy"></sc-if></span>
+                    <span>{{c.n}}</span>
+                  </button>
+                </sc-for>
+                <sc-if value="{{clubeVazio}}"><p class="nota" style="padding: 10px">Nenhum clube começa assim. O que você digitou vale como clube próprio, com um escudo simples.</p></sc-if>
+              </div>
+            </sc-if>
+          </div>
           <label class="campo-l">País
             <select class="campo" data-fill="paises" value="{{edPais}}" onChange="{{onEdPais}}"></select>
           </label>
@@ -513,7 +607,7 @@ a.opt{text-decoration:none}
               <button type="button" class="opt {{e.on}}" onClick="{{e.pick}}">{{e.label}}</button>
             </sc-for>
           </div>
-          <button type="button" class="opt {{capOn}}" onClick="{{toggleCap}}" style="align-self: flex-start">Braçadeira de capitão</button>
+          <button type="button" class="opt {{capOn}}" onClick="{{toggleCap}}" style="align-self: flex-start">Capitão</button>
           <p class="nota">A braçadeira combina com qualquer efeito. Só um capitão por time.</p>
         </section>
       </sc-if>

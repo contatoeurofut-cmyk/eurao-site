@@ -168,6 +168,20 @@ const hex = (h) => { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 
 const lum = (h) => { const c = hex(h).map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
 const mixBlack = (h, k) => '#' + hex(h).map((v) => Math.round(v * (1 - k)).toString(16).padStart(2, '0')).join('');
 const limpo = (t) => (t && !/[|=\[\]{}<>]|https?:/.test(t) && t.length <= 40) ? t : '';
+// nome comprido com espaço vai para duas linhas, quebrando só entre palavras
+const duasLinhas = (s) => {
+  s = (s || '').trim().replace(/\s+/g, ' ');
+  if (s.length <= 11 || !s.includes(' ')) return s;
+  const w = s.split(' ');
+  let melhor = null;
+  for (let i = 1; i < w.length; i++) {
+    const a = w.slice(0, i).join(' '), b = w.slice(i).join(' ');
+    const m = Math.max(a.length, b.length);
+    if (!melhor || m < melhor[0]) melhor = [m, a + '\n' + b];
+  }
+  return melhor[1];
+};
+const TOP_PAISES = ['fr', 'es', 'gb-eng', 'pt', 'de', 'it', 'nl', 'br', 'ar'];
 const iniciais = (n) => (n || '').replace(/\./g, '').split(' ').filter(Boolean).map((w) => w[0]).slice(0, 2).join('').toUpperCase();
 const sigla = (n) => tira(n).replace(/[^a-z ]/g, '').split(' ').filter((w) => w.length > 2 && !['club', 'clube', 'futebol', 'football', 'esporte', 'sport', 'sociedade', 'associacao'].includes(w)).map((w) => w[0]).join('').slice(0, 3).toUpperCase() || tira(n).replace(/[^a-z]/g, '').slice(0, 3).toUpperCase();
 const lerArquivo = (f) => new Promise((ok, erro) => { const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = erro; r.readAsDataURL(f); });
@@ -184,13 +198,13 @@ class Escalacao {
       logoData: null, logoPal: null, logoXY: { x: 0.8, y: 0.88 }, redes: 'simples', logoTam: 20, capitao: null,
       sel: 'raphinha', fx: { raphinha: 'crown', mbappe: 'fire', yamal: 'star', vuskovic: 'ice' },
       formation: '442', pos: {}, arrows: [], heats: [], order: [], swap: {}, edits: {},
-      font: 'montserrat', pitch: 'asfalto', size: 'ig', show: { foto: true, nome: true, escudo: true, bandeira: true },
+      font: 'montserrat', pitch: 'gramado', size: 'ig', show: { foto: true, nome: true, escudo: true, bandeira: true },
       logoPos: 'campo', title: 'Time da temporada 2026/27 até aqui', sub: 'De acordo com o Eurão',
       yt: '@EuraoOficial', ig: '@EuraoOficial', tt: '@EuraoOficial'
     };
     this.state = Object.assign(JSON.parse(JSON.stringify(this.inicial)), {
       tab: 'jogadores', tool: 'move', drag: null, draft: null, query: '', db: null, dbErro: false, creditos: null,
-      exportando: false, pronta: null, msg: '', linkCopiado: false, resetArmado: false, logoNovo: false,
+      exportando: false, pronta: null, msg: '', clubeAberto: false, clubeBusca: '', linkCopiado: false, resetArmado: false, logoNovo: false,
       vw: window.innerWidth, vh: window.innerHeight
     });
     try { const salvo = JSON.parse(localStorage.getItem(CHAVE_SALVA) || 'null'); if (salvo) this.aplicar(salvo); } catch (e) { /* sem armazenamento */ }
@@ -198,6 +212,7 @@ class Escalacao {
   aplicar(obj) {
     const ok = {};
     GUARDAR.forEach((k) => { if (obj[k] !== undefined) ok[k] = obj[k]; });
+    if (!obj.v && ok.pitch === 'asfalto') ok.pitch = 'gramado';   // versão 1 tinha o asfalto como padrão
     if (ok.formation && !FORM[ok.formation]) delete ok.formation;
     if (ok.size && !SIZES[ok.size]) delete ok.size;
     if (ok.font && !FONTS[ok.font]) delete ok.font;
@@ -219,6 +234,7 @@ class Escalacao {
   salvar() {
     const S = this.state, o = {};
     GUARDAR.forEach((k) => { o[k] = S[k]; });
+    o.v = 2;
     try { localStorage.setItem(CHAVE_SALVA, JSON.stringify(o)); }
     catch (e) {
       // sem espaço: guarda sem as imagens enviadas
@@ -244,6 +260,9 @@ class Escalacao {
       if (w < 960 && w === this.state.vw && h < this.state.vh) return;
       this.setState({ vw: w, vh: h });
     });
+    document.addEventListener('pointerdown', (ev) => {
+      if (this.state.clubeAberto && !(ev.target.closest && ev.target.closest('.combo'))) this.setState({ clubeAberto: false });
+    });
     if (location.hash.startsWith('#e=')) {
       try {
         const obj = await this.decodificar(location.hash.slice(3));
@@ -259,19 +278,29 @@ class Escalacao {
     Promise.all([pega('dados/jogadores.json'), pega('dados/clubes.json')]).then(([jog, clubes]) => {
       const porId = {};
       jog.forEach((j) => { j._b = (' ' + tira(j.n + ' ' + (j.s || ''))).replace(/[^a-z0-9]+/g, ' '); porId[j.id] = j; });
+      // popularidade de cada clube: soma da fama (páginas na Wikipédia) dos seus jogadores
+      const pop = {};
+      jog.forEach((j) => { if (j.c) pop[j.c] = (pop[j.c] || 0) + (j.f || 0); });
       const porNome = {};
-      const lista = document.getElementById('lista-clubes');
-      const frag = document.createDocumentFragment();
-      Object.entries(clubes).sort((a, b) => a[1].n.localeCompare(b[1].n, 'pt-BR')).forEach(([k, c]) => {
+      const listaClubes = [];
+      Object.entries(clubes).sort((a, b) => (pop[b[0]] || 0) - (pop[a[0]] || 0)).forEach(([k, c]) => {
         if (!limpo(c.n)) return;
+        // times de base e reservas não entram na lista
+        if (/\b(u-?\d{2}|sub-?\d{2}|ii|b|reserves?|juniors?|youth)$/i.test(tira(c.nome || c.n)) || /\bu-?\d{2}\b/i.test(c.n)) return;
+        // o mesmo clube vindo de duas fontes ("Man City" e "Manchester City"): fica o mais popular
+        const base = (x) => tira(x).replace(/[^a-z0-9 ]+/g, ' ').split(' ').filter((w) => w && !['fc', 'cf', 'afc', 'sc', 'ac', 'ec', 'cr', 'se', 'fk', 'sk', 'club', 'clube', 'de', 'futebol', 'football', 'calcio', 'ssc'].includes(w)).join(' ');
+        const bases = [base(c.n), base(c.nome || '')].filter(Boolean);
+        if (bases.some((x) => porNome['~' + x])) return;
+        bases.forEach((x) => { porNome['~' + x] = k; });
         const chave = tira(c.n);
         if (porNome[chave]) return;
         porNome[chave] = k;
         if (c.nome && !porNome[tira(c.nome)]) porNome[tira(c.nome)] = k;
-        const o = document.createElement('option'); o.value = c.n; frag.appendChild(o);
+        const nomes = [tira(c.n), tira(c.nome || '')].filter(Boolean);
+        const palavras = (nomes.join(' ').replace(/[^a-z0-9]+/g, ' ')).split(' ').filter(Boolean);
+        listaClubes.push({ k, n: c.n, e: c.e, nomes, palavras });
       });
-      lista.appendChild(frag);
-      this.setState({ db: { jog, porId, clubes, porNome } });
+      this.setState({ db: { jog, porId, clubes, porNome, listaClubes } });
     }).catch(() => this.setState({ dbErro: true }));
   }
   carregarCreditos() {
@@ -288,9 +317,16 @@ class Escalacao {
         sel.__cheio = true;
         const dn = (() => { try { return new Intl.DisplayNames(['pt-BR'], { type: 'region' }); } catch (e) { return null; } })();
         const nomes = CODIGOS_PAISES.map((c) => [c, dn ? dn.of(c.toUpperCase()) : c.toUpperCase()]).concat(Object.entries(BANDEIRAS_ESPECIAIS));
+        nomes.forEach((x) => { if (x[0] === 'nl') x[1] = 'Holanda'; });
         nomes.sort((a, b) => a[1].localeCompare(b[1], 'pt-BR'));
         const vazio = document.createElement('option'); vazio.value = ''; vazio.textContent = 'Sem bandeira'; sel.appendChild(vazio);
-        nomes.forEach(([c, n]) => { const o = document.createElement('option'); o.value = c; o.textContent = n; sel.appendChild(o); });
+        const grupo = (rotulo, lista) => {
+          const g = document.createElement('optgroup'); g.label = rotulo;
+          lista.forEach(([c, n]) => { const o = document.createElement('option'); o.value = c; o.textContent = n; g.appendChild(o); });
+          sel.appendChild(g);
+        };
+        grupo('Mais comuns', nomes.filter((x) => TOP_PAISES.includes(x[0])));
+        grupo('Todos os outros', nomes.filter((x) => !TOP_PAISES.includes(x[0])));
       }
       if (sel.__v != null && sel.value !== sel.__v) sel.value = sel.__v;
     });
@@ -366,7 +402,8 @@ class Escalacao {
     GUARDAR.filter((k) => !NO_LINK.includes(k)).forEach((k) => { o[k] = S[k]; });
     o.edits = Object.fromEntries(Object.entries(S.edits || {}).map(([k, v]) => [k, Object.fromEntries(Object.entries(v).filter(([kk]) => kk !== 'foto'))]));
     if (S.preset === 'logo') { o.preset = 'custom'; o.customColors = Object.assign({}, S.colors); }
-    if (S.pitch === 'logo') o.pitch = 'asfalto';
+    if (S.pitch === 'logo') o.pitch = 'gramado';
+    o.v = 2;
     const bytes = new TextEncoder().encode(JSON.stringify(o));
     const b64 = (u8) => { let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000)); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
     if (window.CompressionStream) {
@@ -568,7 +605,7 @@ class Escalacao {
     };
     if (S.logoPal) PITCH.logo = { label: 'Do logo', fill: mixBlack(S.logoPal.fundo, 0.35), slab: mixBlack(S.logoPal.fundo, 0.7), line: 'rgba(255,255,255,0.85)', tex: 0, padrao: 'listras', alt: mixBlack(S.logoPal.fundo, 0.45) };
     const ORDEM_CAMPOS = ['asfalto', 'gramado', 'esquema', 'noite'].concat(S.logoPal ? ['logo'] : [], ['custom']);
-    const pst = PITCH[S.pitch] || PITCH.asfalto;
+    const pst = PITCH[S.pitch] || PITCH.gramado;
     const quad = (u0, v0, u1, v1) => line([[u0, v0], [u1, v0], [u1, v1], [u0, v1]]) + ' Z';
     const stripes = [];
     if (pst.padrao === 'listras') for (let i = 1; i < 12; i += 2) stripes.push({ d: quad(0, i / 12, 1, (i + 1) / 12), fill: pst.alt });
@@ -626,17 +663,17 @@ class Escalacao {
         showCrest: show.escudo && !!(f.clube && f.clube.e), crest: f.clube && f.clube.e ? 'escudos/' + f.clube.e + '.webp' : '',
         showBadge: show.escudo && !!f.clube && !f.clube.e && !f.aposentado,
         flag: f.bandeira ? 'bandeiras/' + f.bandeira + '.webp' : '', showFlag: show.bandeira && !!f.bandeira,
-        name: nomeVis, club: f.clube ? f.clube.tla : '', initials: iniciais(nomeVis || f.nomeAuto) || '?',
+        name: duasLinhas(nomeVis), nameAria: nomeVis || 'jogador', club: f.clube ? f.clube.tla : '', initials: iniciais(nomeVis || f.nomeAuto) || '?',
         wrapMin: show.nome && nomeVis ? '56px' : '10px', left: (x - 52) + 'px', top: (y - 71) + 'px', scale: ps,
         shirt: cl[0] === '#ffffff' ? '#eceff4' : cl[0], badgeBg: cl[0], badgeInk: cl[1], badgeRing: cl[2],
         showInitials: !(show.foto && f.foto), showName: show.nome && !!nomeVis,
         initialsBg: C.destaque, initialsInk: C.texto, labelBg: C.destaque, labelInk: C.texto, font: F.fam,
         bandColor: C.destaque, bandDark: mixBlack(C.destaque, 0.35), bandInk: C.texto,
-        fire: e === 'fire', ice: e === 'ice', frontIce: e === 'ice', fish: e === 'fish', crown: e === 'crown', star: e === 'star', captain: S.capitao === id,
+        fire: e === 'fire', ice: e === 'ice', frontIce: e === 'ice', fish: e === 'fish', wall: e === 'wall', goat: e === 'goat', crown: e === 'crown', star: e === 'star', captain: S.capitao === id,
         ring: S.sel === id && !S.exportando ? '2px dashed ' + (light ? '#14224f' : '#ffffff') : '0 solid transparent',
         cursor: drawing ? 'crosshair' : 'grab', pe: drawing ? 'none' : 'auto',
         down: (ev) => { ev.stopPropagation(); if (this.state.tool === 'move') set({ sel: id, drag: id }); },
-        pick: () => set({ sel: id, tab: ['jogadores', 'efeitos'].includes(this.state.tab) ? this.state.tab : 'jogadores' })
+        pick: () => set({ sel: id, clubeAberto: false, tab: ['jogadores', 'efeitos'].includes(this.state.tab) ? this.state.tab : 'jogadores' })
       };
     });
 
@@ -656,6 +693,11 @@ class Escalacao {
 
     // Jogador selecionado e edição
     const selF = fichas[S.sel] || fichas[slots[0]];
+    const editarClube = (c) => {
+      const slot = this.state.sel;
+      const ed = Object.assign({}, this.state.edits[slot], { clube: c ? { k: c.k } : { n: '' } });
+      this.setState({ edits: Object.assign({}, this.state.edits, { [slot]: ed }), clubeAberto: false });
+    };
     const editar = (mud) => {
       const slot = this.state.sel;
       const ed = Object.assign({}, this.state.edits[slot], mud);
@@ -664,6 +706,21 @@ class Escalacao {
       if (!Object.keys(ed).length) delete edits[slot];
       set({ edits });
     };
+    // Lista de clubes: os mais populares primeiro; só os que começam com o que foi digitado
+    let clubeOpcoes = [];
+    if (S.clubeAberto && DB) {
+      const b = tira(S.clubeBusca || '').trim();
+      const escolher = (c) => () => { editarClube(c); };
+      let achados;
+      if (!b) achados = DB.listaClubes.slice(0, 80);
+      else {
+        achados = DB.listaClubes.filter((c) => c.nomes.some((n) => n.startsWith(b)));
+        if (b.length >= 3) achados = achados.concat(DB.listaClubes.filter((c) => !achados.includes(c) && c.palavras.some((w) => w.startsWith(b))));
+        achados = achados.slice(0, 80);
+      }
+      clubeOpcoes = achados.map((c) => ({ n: c.n, temEscudo: !!c.e, escudo: c.e ? 'escudos/' + c.e + '.webp' : '', pick: escolher(c) }));
+      if (!b) clubeOpcoes.unshift({ n: 'Sem clube', temEscudo: false, escudo: '', pick: escolher(null) });
+    }
     const credits = S.creditos ? slots.map((s) => {
       const j = fichas[s].fotoCommons;
       const c = j && S.creditos[j.id];
@@ -700,7 +757,7 @@ class Escalacao {
       onLogoFile: (ev) => this.lerLogo(ev.target.files && ev.target.files[0]),
       onLogoOver: (ev) => ev.preventDefault(),
       onLogoDrop: (ev) => { ev.preventDefault(); this.lerLogo(ev.dataTransfer && ev.dataTransfer.files && ev.dataTransfer.files[0]); },
-      removeLogo: () => set(Object.assign({ logoData: null, logoPal: null }, S.preset === 'logo' ? { preset: 'eurao', colors: { fundo: PRESETS[0].fundo, destaque: PRESETS[0].destaque, texto: PRESETS[0].texto, titulo: PRESETS[0].titulo } } : {}, S.pitch === 'logo' ? { pitch: 'asfalto' } : {})),
+      removeLogo: () => set(Object.assign({ logoData: null, logoPal: null }, S.preset === 'logo' ? { preset: 'eurao', colors: { fundo: PRESETS[0].fundo, destaque: PRESETS[0].destaque, texto: PRESETS[0].texto, titulo: PRESETS[0].titulo } } : {}, S.pitch === 'logo' ? { pitch: 'gramado' } : {})),
       logoLivre: S.logoPos === 'livre', logoX: (S.logoXY.x * W) + 'px', logoY: (S.logoXY.y * H) + 'px', logoLivreH: S.logoTam + 'px',
       logoTam: String(S.logoTam), logoTamTxt: S.logoTam + ' px', onLogoTam: (ev) => set({ logoTam: Number(ev.target.value) || 20 }),
       titleClamp: wide ? 4 : 2, titleLinhas: wide ? 4 : 2,
@@ -740,10 +797,10 @@ class Escalacao {
       onUp: () => { const st = this.state; if (st.drag) { set({ drag: null }); return; } if (!st.draft) return; const d = st.draft; if (st.tool === 'heat') { const c = toUVlivre(d.x1, d.y1); const rx = Math.max(36, Math.abs(d.x2 - d.x1)), ry = Math.max(26, Math.abs(d.y2 - d.y1)); set({ draft: null, heats: st.heats.concat([{ c, ru: rx / (2 * halfAt(c[1])), rv: ry / ph }]), order: st.order.concat(['h']) }); } else if (Math.hypot(d.x2 - d.x1, d.y2 - d.y1) > 18) { set({ draft: null, arrows: st.arrows.concat([{ kind: st.tool, a: toUVlivre(d.x1, d.y1), b: toUVlivre(d.x2, d.y2) }]), order: st.order.concat(['a']) }); } else { set({ draft: null }); } },
       undo: () => { const st = this.state; const last = st.order[st.order.length - 1]; if (!last) return; set({ order: st.order.slice(0, -1), arrows: last === 'a' ? st.arrows.slice(0, -1) : st.arrows, heats: last === 'h' ? st.heats.slice(0, -1) : st.heats }); },
       clear: () => set({ arrows: [], heats: [], order: [] }),
-      fx: [['none', 'Nenhum'], ['fire', 'Em chamas'], ['ice', 'Gelado'], ['crown', 'Coroa'], ['star', 'Estrela'], ['fish', 'Peixe']].map(([id, label]) => ({ label, on: (S.fx[S.sel] || 'none') === id ? 'on' : '', pick: () => set({ fx: Object.assign({}, this.state.fx, { [this.state.sel]: id }) }) })),
+      fx: [['none', 'Nenhum'], ['fire', 'Chamas'], ['ice', 'Gelado'], ['wall', 'Paredão'], ['crown', 'Coroa'], ['star', 'Estrela'], ['goat', 'GOAT'], ['fish', 'Peixe']].map(([id, label]) => ({ label, on: (S.fx[S.sel] || 'none') === id ? 'on' : '', pick: () => set({ fx: Object.assign({}, this.state.fx, { [this.state.sel]: id }) }) })),
 
       // abas
-      tabs: TABS.map(([id, label]) => ({ label, on: S.tab === id ? 'on' : '', sel: S.tab === id ? 'true' : 'false', pick: () => { set({ tab: id }); this.irParaAbas(); } })),
+      tabs: TABS.map(([id, label]) => ({ label, on: S.tab === id ? 'on' : '', sel: S.tab === id ? 'true' : 'false', pick: () => { set({ tab: id, tool: 'move', draft: null, drag: null, clubeAberto: false }); this.irParaAbas(); } })),
       tabJog: S.tab === 'jogadores', tabFx: S.tab === 'efeitos', tabVis: S.tab === 'visual', tabMarca: S.tab === 'marca', tabExp: S.tab === 'exportar',
 
       // jogador selecionado
@@ -751,13 +808,26 @@ class Escalacao {
       selIniciais: iniciais(selF.nome || selF.nomeAuto) || '?', selTemFoto: !!selF.foto, selFoto: selF.foto || '', selBg: C.destaque, selInk: C.texto,
       query: S.query, onQuery: (ev) => set({ query: ev.target.value }), results, noResults: !!DB && q !== '' && results.length === 0,
       dbStatus: S.dbErro ? 'Não foi possível carregar o banco de jogadores. Recarregue a página.' : DB ? DB.jog.length.toLocaleString('pt-BR') + ' jogadores no banco, dos mais famosos aos menos.' : 'Carregando jogadores...',
-      edNome: selF.nome || '', onEdNome: (ev) => editar({ n: ev.target.value }),
+      edNome: selF.nome || '',
+      onEdNome: (ev) => {
+        const v = ev.target.value;
+        if (v.length > 24 || v.split(/\s+/).some((w) => w.length > 13)) { this.aviso('Até 24 letras, e até 13 numa palavra só.'); this.agendar(); return; }
+        editar({ n: v });
+      },
       edClube: selF.clube ? selF.clube.n : '',
       onEdClube: (ev) => {
         const v = ev.target.value;
         const k = this.state.db && this.state.db.porNome[tira(v.trim())];
         editar({ clube: k ? { k } : { n: v } });
+        set({ clubeAberto: true, clubeBusca: v });
       },
+      onClubeTecla: (ev) => {
+        if (ev.key === 'Escape') set({ clubeAberto: false });
+        if (ev.key === 'Enter' && this.state.clubeAberto && clubeOpcoes.length) { ev.preventDefault(); clubeOpcoes[0].pick(); }
+        if (ev.key === 'ArrowDown') { ev.preventDefault(); if (!this.state.clubeAberto) set({ clubeAberto: true, clubeBusca: '' }); setTimeout(() => { const b = this.raiz.querySelector('.combo-item'); if (b) b.focus(); }, 30); }
+      },
+      toggleClubes: () => set({ clubeAberto: !this.state.clubeAberto, clubeBusca: '' }),
+      clubeAberto: S.clubeAberto, clubeAbertoTxt: S.clubeAberto ? 'true' : 'false', clubeOpcoes, clubeVazio: S.clubeAberto && clubeOpcoes.length === 0,
       edPais: selF.bandeira || '', onEdPais: (ev) => editar({ b: ev.target.value || null }),
       fotoLabel: selF.ed.foto ? 'Trocar a foto enviada' : 'Enviar foto própria',
       onEdFoto: (ev) => { const f = ev.target.files && ev.target.files[0]; ev.target.value = ''; this.lerFoto(f, this.state.sel); },
