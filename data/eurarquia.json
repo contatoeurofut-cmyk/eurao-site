@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T15:26:59Z",
+ "atualizado": "2026-12-29T05:00:56Z",
  "temporada": "2026/27",
  "fonte": "football-data.org",
  "extrasAtualizado": null,
@@ -192,6 +192,23 @@
    "pos": 11
   },
   {
+   "id": 150519,
+   "nome": "Gabri Veiga",
+   "clube": "Porto",
+   "escudo": "https://crests.football-data.org/503.png",
+   "liga": "Liga Portugal",
+   "ligaOrdem": 5,
+   "pais": "Spain",
+   "bandeira": "es",
+   "gols": 9,
+   "assist": 8,
+   "ga": 17,
+   "jogos": 22,
+   "gaCL": 3,
+   "rosto": false,
+   "pos": 12
+  },
+  {
    "id": 169295,
    "nome": "Nusa",
    "clube": "RB Leipzig",
@@ -206,7 +223,7 @@
    "jogos": 20,
    "gaCL": 3,
    "rosto": false,
-   "pos": 12
+   "pos": 13
   },
   {
    "id": 1826,
@@ -223,7 +240,7 @@
    "jogos": 14,
    "gaCL": 0,
    "rosto": false,
-   "pos": 13
+   "pos": 14
   },
   {
    "id": 43285,
@@ -239,23 +256,6 @@
    "ga": 15,
    "jogos": 22,
    "gaCL": 7,
-   "rosto": false,
-   "pos": 14
-  },
-  {
-   "id": 150519,
-   "nome": "Gabri Veiga",
-   "clube": "Porto",
-   "escudo": "https://crests.football-data.org/503.png",
-   "liga": "Liga Portugal",
-   "ligaOrdem": 5,
-   "pais": "Spain",
-   "bandeira": "es",
-   "gols": 9,
-   "assist": 6,
-   "ga": 15,
-   "jogos": 21,
-   "gaCL": 3,
    "rosto": false,
    "pos": 15
   },
@@ -447,6 +447,189 @@
    "pos": 26
   }
  ],
- "ontem": {},
- "ontemData": null
+ "ontem": {
+  "37428": {
+   "pos": 1,
+   "gols": 29,
+   "assist": 4,
+   "jogos": 22,
+   "ga": 33
+  },
+  "3374": {
+   "pos": 2,
+   "gols": 25,
+   "assist": 6,
+   "jogos": 24,
+   "ga": 31
+  },
+  "202283": {
+   "pos": 3,
+   "gols": 15,
+   "assist": 15,
+   "jogos": 19,
+   "ga": 30
+  },
+  "7457": {
+   "pos": 4,
+   "gols": 19,
+   "assist": 5,
+   "jogos": 21,
+   "ga": 24
+  },
+  "38101": {
+   "pos": 5,
+   "gols": 22,
+   "assist": 1,
+   "jogos": 23,
+   "ga": 23
+  },
+  "67299": {
+   "pos": 6,
+   "gols": 18,
+   "assist": 5,
+   "jogos": 15,
+   "ga": 23
+  },
+  "3370": {
+   "pos": 7,
+   "gols": 8,
+   "assist": 13,
+   "jogos": 20,
+   "ga": 21
+  },
+  "214533": {
+   "pos": 8,
+   "gols": 12,
+   "assist": 8,
+   "jogos": 22,
+   "ga": 20
+  },
+  "203511": {
+   "pos": 9,
+   "gols": 8,
+   "assist": 10,
+   "jogos": 22,
+   "ga": 18
+  },
+  "8004": {
+   "pos": 10,
+   "gols": 8,
+   "assist": 10,
+   "jogos": 14,
+   "ga": 18
+  },
+  "32386": {
+   "pos": 11,
+   "gols": 15,
+   "assist": 2,
+   "jogos": 21,
+   "ga": 17
+  },
+  "169295": {
+   "pos": 12,
+   "gols": 8,
+   "assist": 8,
+   "jogos": 20,
+   "ga": 16
+  },
+  "1826": {
+   "pos": 13,
+   "gols": 14,
+   "assist": 2,
+   "jogos": 14,
+   "ga": 16
+  },
+  "43285": {
+   "pos": 14,
+   "gols": 13,
+   "assist": 2,
+   "jogos": 22,
+   "ga": 15
+  },
+  "150519": {
+   "pos": 15,
+   "gols": 9,
+   "assist": 6,
+   "jogos": 21,
+   "ga": 15
+  },
+  "252836": {
+   "pos": 16,
+   "gols": 13,
+   "assist": 1,
+   "jogos": 15,
+   "ga": 14
+  },
+  "113765": {
+   "pos": 17,
+   "gols": 10,
+   "assist": 4,
+   "jogos": 16,
+   "ga": 14
+  },
+  "552": {
+   "pos": 18,
+   "gols": 9,
+   "assist": 5,
+   "jogos": 14,
+   "ga": 14
+  },
+  "304": {
+   "pos": 19,
+   "gols": 11,
+   "assist": 1,
+   "jogos": 14,
+   "ga": 12
+  },
+  "182123": {
+   "pos": 20,
+   "gols": 8,
+   "assist": 4,
+   "jogos": 15,
+   "ga": 12
+  },
+  "246761": {
+   "pos": 21,
+   "gols": 3,
+   "assist": 9,
+   "jogos": 15,
+   "ga": 12
+  },
+  "7697": {
+   "pos": 22,
+   "gols": 9,
+   "assist": 3,
+   "jogos": 15,
+   "ga": 12
+  },
+  "131260": {
+   "pos": 23,
+   "gols": 6,
+   "assist": 5,
+   "jogos": 17,
+   "ga": 11
+  },
+  "120981": {
+   "pos": 24,
+   "gols": 9,
+   "assist": 1,
+   "jogos": 17,
+   "ga": 10
+  },
+  "171995": {
+   "pos": 25,
+   "gols": 7,
+   "assist": 2,
+   "jogos": 17,
+   "ga": 9
+  },
+  "217937": {
+   "pos": 26,
+   "gols": 5,
+   "assist": 2,
+   "jogos": 14,
+   "ga": 7
+  }
+ },
+ "ontemData": "2026-12-28"
 }
