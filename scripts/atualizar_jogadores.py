@@ -1,4 +1,4 @@
-"""Monta o banco de jogadores da Escalação (data/escalacao/).
+"""Monta o banco de jogadores da Escalação.
 
 Fontes, em ordem de confiança para cada informação:
   - Elenco atual de cada clube: Wikipédia em inglês (seção "Current squad"/"First-team squad"),
@@ -11,8 +11,9 @@ Fontes, em ordem de confiança para cada informação:
   - Além das 6 ligas, entram os jogadores mais famosos do Wikidata (inclusive aposentados),
     com o clube atual tirado da ficha da Wikipédia em inglês.
 
-Saídas em data/escalacao/: jogadores.json, clubes.json, creditos.json, relatorio.json e
-folhas de imagens (rostos-N.webp, escudos-N.webp). Roda no GitHub Actions toda semana.
+Saídas no site (site/escalacao/): dados/jogadores.json, dados/clubes.json, dados/creditos.json,
+uma foto por jogador em rostos/ e um escudo por clube em escudos/. O relatório fica em
+data/escalacao/relatorio.json. Roda no GitHub Actions toda semana.
 """
 import io
 import json
@@ -37,12 +38,12 @@ FAMOSOS_MAX = 3000
 DETECTOR = None
 RESERVA = None
 YUNET_URL = "https://github.com/opencv/opencv_zoo/raw/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx"
-VERSAO_RECORTE = 2
-ROSTO = 96          # pixels de cada rosto
+VERSAO_RECORTE = 3
+ROSTO = 128         # pixels de cada rosto (a imagem exportada usa até 116)
 ESCUDO = 64
-COLS = 16           # 16 x 16 = 256 imagens por folha
 RAIZ = Path(__file__).resolve().parent.parent
-SAIDA = RAIZ / "data" / "escalacao"
+SAIDA = RAIZ / "data" / "escalacao"          # relatório (não vai para o site)
+SITE = RAIZ / "site" / "escalacao"           # o que a página da Escalação carrega
 CACHE = RAIZ / "cache-escalacao"   # guardado entre execuções pelo actions/cache, fora do repositório
 FD = os.environ.get("FOOTBALL_DATA_API_KEY", "").strip()
 NOMES_COMUNS = set("""joao pedro lucas gabriel carlos jose juan luis luiz matheus mateus marcos marco bruno rafael
@@ -437,30 +438,30 @@ def baixar_fotos(fotos):
     return prontos, creditos
 
 
-def montar_folhas(prefixo, itens, lado, indice_path):
-    """itens: {chave: imagem PIL ou caminho}. Posições estáveis (só acrescenta), para as folhas antigas
-    não mudarem a cada semana."""
-    indice = json.loads(indice_path.read_text()) if indice_path.exists() else {}
-    for k in sorted(itens):
-        if k not in indice:
-            indice[k] = max(indice.values(), default=-1) + 1
-    por_folha = defaultdict(dict)
-    for k, pos in indice.items():
-        if k in itens:
-            por_folha[pos // (COLS * COLS)][pos % (COLS * COLS)] = itens[k]
-    for n, slots in por_folha.items():
-        folha = Image.new("RGBA", (COLS * lado, COLS * lado), (0, 0, 0, 0))
-        for s, im in slots.items():
-            if not hasattr(im, "size"):
-                im = Image.open(im)
-            folha.paste(im.convert("RGBA"), ((s % COLS) * lado, (s // COLS) * lado))
-        destino = SAIDA / f"{prefixo}-{n}.webp"
+def nome_arquivo(k):
+    return re.sub(r"[^A-Za-z0-9_-]", "_", k)
+
+
+def salvar_individuais(pasta, itens, qualidade):
+    """itens: {chave: imagem PIL ou caminho}. Um arquivo .webp por item; arquivos de quem saiu do banco são apagados."""
+    destino_pasta = SITE / pasta
+    destino_pasta.mkdir(parents=True, exist_ok=True)
+    nomes = {}
+    for k, im in itens.items():
+        if not hasattr(im, "size"):
+            im = Image.open(im)
         buf = io.BytesIO()
-        folha.save(buf, "WEBP", quality=80, method=6)
+        im.save(buf, "WEBP", quality=qualidade, method=6)
+        nome = nome_arquivo(k)
+        destino = destino_pasta / f"{nome}.webp"
         if not destino.exists() or destino.read_bytes() != buf.getvalue():
             destino.write_bytes(buf.getvalue())
-    indice_path.write_text(json.dumps(indice, sort_keys=True))
-    return {k: [indice[k] // (COLS * COLS), indice[k] % (COLS * COLS)] for k in itens}
+        nomes[k] = nome
+    validos = {f"{n}.webp" for n in nomes.values()}
+    for arq in destino_pasta.glob("*.webp"):
+        if arq.name not in validos:
+            arq.unlink()
+    return nomes
 
 
 def cores_do_escudo(im):
@@ -652,9 +653,10 @@ def main():
     # Fotos e escudos
     fotos = {q: fx[q]["img"] for q in todos if fx.get(q, {}).get("img")}
     prontos, creditos = baixar_fotos(fotos)
-    pos_rosto = montar_folhas("rostos", {q: c for q, (c, _) in prontos.items()}, ROSTO, SAIDA / "indice-rostos.json")
+    # só fotos em que um rosto foi encontrado vão para o site
+    pos_rosto = salvar_individuais("rostos", {q: c for q, (c, achou) in prontos.items() if achou}, 80)
     imgs_esc, cores = baixar_escudos({k: c for k, c in clubes.items() if c.get("crest")})
-    pos_escudo = montar_folhas("escudos", imgs_esc, ESCUDO, SAIDA / "indice-escudos.json")
+    pos_escudo = salvar_individuais("escudos", imgs_esc, 90)
 
     # Registros
     jogadores = []
@@ -684,8 +686,8 @@ def main():
                "a": ano(f.get("dob"))}
         if norm(busca) != norm(nome):
             reg["s"] = busca
-        if q in pos_rosto and prontos[q][1]:   # só fotos em que um rosto foi encontrado
-            reg["r"] = pos_rosto[q]
+        if q in pos_rosto:
+            reg["r"] = pos_rosto[q]   # nome do arquivo em rostos/
         if bandeira and bandeira not in CODIGOS_BANDEIRA:
             reg["b"] = None
         nasc = ano(f.get("dob"))
@@ -707,11 +709,14 @@ def main():
     for k in sorted(usados):
         c = clubes[k]
         saida_clubes[k] = {"n": c["curto"], "nome": c["nome"], "tla": c["tla"], "liga": c.get("liga"),
-                           "cores": cores.get(k, ["#8a8f9c"]), **({"e": pos_escudo[k]} if k in pos_escudo else {})}
+                           "cores": cores.get(k, ["#8a8f9c"]), **({"e": pos_escudo[k]} if k in pos_escudo else {})}   # nome do arquivo em escudos/
 
-    (SAIDA / "jogadores.json").write_text("[\n" + ",\n".join(json.dumps(j, ensure_ascii=False, separators=(",", ":")) for j in jogadores) + "\n]\n", encoding="utf-8")
-    (SAIDA / "clubes.json").write_text(json.dumps(saida_clubes, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
-    (SAIDA / "creditos.json").write_text(json.dumps(creditos, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+    dados = SITE / "dados"
+    dados.mkdir(parents=True, exist_ok=True)
+    (dados / "jogadores.json").write_text("[\n" + ",\n".join(json.dumps(j, ensure_ascii=False, separators=(",", ":")) for j in jogadores) + "\n]\n", encoding="utf-8")
+    (dados / "clubes.json").write_text(json.dumps(saida_clubes, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+    creditos = {q: c for q, c in creditos.items() if q in pos_rosto}
+    (dados / "creditos.json").write_text(json.dumps(creditos, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
     contagem = Counter(j.get("o", "wikipedia") for j in jogadores)
     relatorio["resumo"] = {
         "jogadores": len(jogadores), "com_foto": sum(1 for j in jogadores if "r" in j),

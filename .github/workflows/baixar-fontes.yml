@@ -1,0 +1,24 @@
+name: Baixar fontes da Escalação (uma vez)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fontes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python scripts/baixar_fontes.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/escalacao/fontes
+          git commit -m "Fontes da Escalação no próprio site"
+          git pull --rebase
+          git push

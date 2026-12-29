@@ -50,7 +50,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/escalacao
+          git add -A data/escalacao site/escalacao/dados site/escalacao/rostos site/escalacao/escudos
           if git diff --staged --quiet; then
             echo "Nada mudou."
           else
