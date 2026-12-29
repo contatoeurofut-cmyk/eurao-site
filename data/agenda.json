@@ -48,11 +48,11 @@
    "escudoMandante": "https://crests.football-data.org/73.png",
    "escudoVisitante": "https://crests.football-data.org/397.png",
    "competicao": "Premier League",
-   "encerrado": false,
-   "aoVivo": true,
-   "situacao": "IN_PLAY",
-   "golsMandante": null,
-   "golsVisitante": null,
+   "encerrado": true,
+   "aoVivo": false,
+   "situacao": "FINISHED",
+   "golsMandante": 1,
+   "golsVisitante": 1,
    "status": "confirmado",
    "video": "",
    "linha": 4
@@ -150,5 +150,5 @@
   "inter juventus mdbsxdb 16285159": 558453,
   "tottenham hotspur manchester city ri 16363765": 560731
  },
- "atualizado": "2026-12-29T20:22:10Z"
+ "atualizado": "2026-12-29T21:59:19Z"
 }
