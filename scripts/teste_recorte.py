@@ -38,5 +38,7 @@ for nome, arq in FOTOS.items():
     caixa = (int(x0), int(y0), int(x0 + lado), int(y0 + lado * 1.05))
     final = Image.new("RGBA", (caixa[2] - caixa[0], caixa[3] - caixa[1]), (0, 0, 0, 0))
     final.paste(corte.crop(caixa), (0, 0))
-    final.resize((300, int(300 * 1.05)), Image.LANCZOS).save(SAIDA / f"{nome}.png")
-    print(nome, "ok")
+    final = final.resize((300, int(300 * 1.05)), Image.LANCZOS)
+    buf = io.BytesIO(); final.save(buf, "WEBP", lossless=True)
+    import base64
+    print("IMG", nome, base64.b64encode(buf.getvalue()).decode())
