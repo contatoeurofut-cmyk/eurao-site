@@ -311,6 +311,9 @@ a.opt{text-decoration:none}
             <sc-if value="{{m.showInitials}}">
               <span style="position: absolute; left: 23px; top: 2px; width: 58px; height: 58px; border-radius: 50%; background: {{m.initialsBg}}; color: {{m.initialsInk}}; box-shadow: 0 0 0 2px #ffffff, 0 4px 10px rgba(0,0,0,0.35); display: flex; align-items: center; justify-content: center; font-family: {{m.font}}; font-weight: 800; font-size: 21px; letter-spacing: 0.02em">{{m.initials}}</span>
             </sc-if>
+            <sc-if value="{{m.showEmpty}}">
+              <span style="position: absolute; left: 23px; top: 2px; width: 58px; height: 58px; box-sizing: border-box; border-radius: 50%; border: 2px dashed rgba(255,255,255,0.85); background: rgba(255,255,255,0.12); display: flex; align-items: center; justify-content: center; color: #ffffff; font-family: 'Archivo', sans-serif; font-weight: 300; font-size: 32px; line-height: 1">+</span>
+            </sc-if>
             <sc-if value="{{m.wall}}">
               <svg class="escudo" aria-hidden="true" viewBox="0 0 84 84" style="position: absolute; left: 10px; top: -11px; width: 84px; height: 84px; overflow: visible; pointer-events: none">
                 <defs><clipPath id="escudoClip"><circle cx="42" cy="42" r="39"></circle></clipPath></defs>
@@ -611,6 +614,11 @@ a.opt{text-decoration:none}
             <button type="button" class="opt" onClick="{{criarJogador}}">Criar jogador que não está no banco</button>
           </div>
           <p class="nota">As mudanças valem só para a sua imagem.</p>
+        </section>
+
+        <section class="sec">
+          <button type="button" class="opt" onClick="{{limparTime}}" style="align-self: flex-start">{{limparLabel}}</button>
+          <p class="nota">Isto tira todos os jogadores da escalação.</p>
         </section>
 
         <section class="sec">

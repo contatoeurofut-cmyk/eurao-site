@@ -632,10 +632,10 @@ class Escalacao {
     // Quem está em cada posição: jogador do banco (trocado ou padrão) + edições do usuário
     const ficha = (slot) => {
       const sw = S.swap[slot];
-      const custom = sw === 'custom';
+      const custom = sw === 'custom' || sw === 'vazio';
       const real = !custom && DB ? DB.porId[sw || DEFAULTS[slot]] || null : null;
       const ed = S.edits[slot] || {};
-      const nomeAuto = custom ? 'Jogador' : real && limpo(real.n) ? rotulo(real) : (!sw ? NOMES_INICIAIS[slot] : '');
+      const nomeAuto = sw === 'vazio' ? '' : custom ? 'Jogador' : real && limpo(real.n) ? rotulo(real) : (!sw ? NOMES_INICIAIS[slot] : '');
       const nome = ed.n != null ? ed.n : nomeAuto;
       let clube = null;
       if (ed.clube) {
@@ -645,7 +645,8 @@ class Escalacao {
       const aposentado = !ed.clube && !!(real && real.ap && !clube);
       const bandeira = ed.b !== undefined ? ed.b : real ? real.b : null;
       const foto = ed.foto || (real && real.r ? 'rostos/' + real.r + '.webp' : null);
-      return { real, custom, ed, nome, nomeAuto, clube, aposentado, bandeira, foto, fotoCommons: !ed.foto && real && real.r ? real : null };
+      const vazio = sw === 'vazio' && !Object.keys(ed).length;
+      return { vazio, real, custom, ed, nome, nomeAuto, clube, aposentado, bandeira, foto, fotoCommons: !ed.foto && real && real.r ? real : null };
     };
     const slots = Object.keys(FORM[S.formation]);
     const fichas = {};
@@ -666,7 +667,7 @@ class Escalacao {
         name: duasLinhas(nomeVis), nameAria: nomeVis || 'jogador', club: f.clube ? f.clube.tla : '', initials: iniciais(nomeVis || f.nomeAuto) || '?',
         wrapMin: show.nome && nomeVis ? '56px' : '10px', left: (x - 52) + 'px', top: (y - 71) + 'px', scale: ps,
         shirt: cl[0] === '#ffffff' ? '#eceff4' : cl[0], badgeBg: cl[0], badgeInk: cl[1], badgeRing: cl[2],
-        showInitials: !(show.foto && f.foto), showName: show.nome && !!nomeVis,
+        showInitials: !f.vazio && !(show.foto && f.foto), showEmpty: f.vazio, showName: show.nome && !!nomeVis,
         initialsBg: C.destaque, initialsInk: C.texto, labelBg: C.destaque, labelInk: C.texto, font: F.fam,
         bandColor: C.destaque, bandDark: mixBlack(C.destaque, 0.35), bandInk: C.texto,
         fire: e === 'fire', ice: e === 'ice', frontIce: e === 'ice', fish: e === 'fish', wall: e === 'wall', goat: e === 'goat', wand: e === 'wand', hat: e === 'hat', crown: e === 'crown', star: e === 'star', captain: S.capitao === id,
@@ -804,7 +805,7 @@ class Escalacao {
       tabJog: S.tab === 'jogadores', tabFx: S.tab === 'efeitos', tabVis: S.tab === 'visual', tabMarca: S.tab === 'marca', tabExp: S.tab === 'exportar',
 
       // jogador selecionado
-      selName: (selF.nome || '').trim() || 'Sem nome', selClub: selF.clube ? selF.clube.n : selF.aposentado ? 'Aposentado' : 'Sem clube',
+      selName: selF.vazio ? 'Posição vazia' : (selF.nome || '').trim() || 'Sem nome', selClub: selF.vazio ? 'Busque um jogador abaixo' : selF.clube ? selF.clube.n : selF.aposentado ? 'Aposentado' : 'Sem clube',
       selIniciais: iniciais(selF.nome || selF.nomeAuto) || '?', selTemFoto: !!selF.foto, selFoto: selF.foto || '', selBg: C.destaque, selInk: C.texto,
       query: S.query, onQuery: (ev) => set({ query: ev.target.value }), results, noResults: !!DB && q !== '' && results.length === 0,
       dbStatus: S.dbErro ? 'Não foi possível carregar o banco de jogadores. Recarregue a página.' : DB ? DB.jog.length.toLocaleString('pt-BR') + ' jogadores no banco, dos mais famosos aos menos.' : 'Carregando jogadores...',
@@ -840,6 +841,22 @@ class Escalacao {
         setTimeout(() => { const el = this.raiz.querySelector('input[placeholder="Sem nome"]'); if (el) { el.focus(); el.select(); } }, 60);
       },
 
+      // limpar o time (com desfazer por alguns segundos)
+      limparLabel: S.limpou ? 'Desfazer a limpeza' : 'Limpar time',
+      limparTime: () => {
+        if (this.state.limpou && this._antesDeLimpar) {
+          clearTimeout(this._limpou);
+          set(Object.assign({}, this._antesDeLimpar, { limpou: false }));
+          return;
+        }
+        const st = this.state;
+        this._antesDeLimpar = { swap: st.swap, edits: st.edits, fx: st.fx, capitao: st.capitao };
+        const swap = {};
+        Object.keys(DEFAULTS).forEach((k) => { swap[k] = 'vazio'; });
+        set({ swap, edits: {}, fx: {}, capitao: null, limpou: true, query: '' });
+        clearTimeout(this._limpou);
+        this._limpou = setTimeout(() => this.setState({ limpou: false }), 10000);
+      },
       // exportar
       exportar: () => this.exportar(), expCls: S.exportando ? 'ocupado' : '',
       exportLabel: S.exportando ? 'Gerando imagem...' : ehToque() ? 'Criar imagem' : 'Baixar imagem',
