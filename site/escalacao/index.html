@@ -97,6 +97,8 @@ a{color:#00c7fe}a:hover{color:#fff}
 .modal-caixa{width:100%;max-width:520px;max-height:100%;display:flex;flex-direction:column;gap:12px}
 .modal-caixa img{display:block;max-width:100%;max-height:70vh;margin:0 auto;object-fit:contain;border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
 a.opt{text-decoration:none}
+.convite{padding:16px;border-radius:10px;border:1px solid rgba(0,255,153,.55);background:rgba(0,255,153,.07);gap:8px}
+.convite strong{font-size:17px;font-weight:800}
 .combo{position:relative;display:flex;flex-direction:column;gap:5px}
 .combo-linha{display:flex;gap:6px}
 .combo-seta{flex:none;width:44px;min-height:44px;border-radius:7px;border:1px solid rgba(255,255,255,.18);background:#0f1426;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
@@ -551,6 +553,14 @@ a.opt{text-decoration:none}
     <div class="conteudo">
 
       <sc-if value="{{tabJog}}">
+        <sc-if value="{{mostrarConvite}}">
+          <section class="sec convite">
+            <strong>Este é um time de exemplo.</strong>
+            <p class="nota" style="margin: 0">Monte o seu do zero ou troque só quem quiser.</p>
+            <button type="button" class="btn-exp" onClick="{{limparTime}}" style="align-self: flex-start">{{limparLabel}}</button>
+            <p class="nota" style="margin: 0">Isto tira todos os jogadores da escalação.</p>
+          </section>
+        </sc-if>
         <section class="sec cartao">
           <div class="sel-topo">
             <span class="sel-foto" style="background: {{selBg}}; color: {{selInk}}">

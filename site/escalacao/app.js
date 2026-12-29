@@ -843,6 +843,8 @@ class Escalacao {
 
       // limpar o time (com desfazer por alguns segundos)
       limparLabel: S.limpou ? 'Desfazer a limpeza' : 'Limpar time',
+      // primeira visita: o time ainda é o de exemplo, então o convite para limpar fica no alto
+      mostrarConvite: S.limpou || (!Object.keys(S.swap).length && !Object.keys(S.edits).length),
       limparTime: () => {
         if (this.state.limpou && this._antesDeLimpar) {
           clearTimeout(this._limpou);
