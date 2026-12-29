@@ -614,7 +614,7 @@ class Escalacao {
     const spot = P(0.5, 0.5);
 
     // Posições arrastadas ficam em frações do campo, para sobreviver às trocas de tamanho e título
-    const toImg = (ev) => { const b = ev.currentTarget.getBoundingClientRect(); return [(ev.clientX - b.left) * W / b.width, (ev.clientY - b.top) * H / b.height]; };
+    const toImg = (ev) => { const b = document.getElementById('palco').getBoundingClientRect(); return [(ev.clientX - b.left) * W / b.width, (ev.clientY - b.top) * H / b.height]; };
     const toUV = (x, y) => { const v = Math.max(0, Math.min(1, (y - pt) / ph)); const half = tw + (bw - tw) * v; return [Math.max(-0.05, Math.min(1.05, (x - cx) / (2 * half) + 0.5)), v]; };
     const halfAt = (v) => tw + (bw - tw) * v;
     const toUVlivre = (x, y) => { const v = (y - pt) / ph; return [(x - cx) / (2 * halfAt(v)) + 0.5, v]; };
@@ -669,10 +669,10 @@ class Escalacao {
         showInitials: !(show.foto && f.foto), showName: show.nome && !!nomeVis,
         initialsBg: C.destaque, initialsInk: C.texto, labelBg: C.destaque, labelInk: C.texto, font: F.fam,
         bandColor: C.destaque, bandDark: mixBlack(C.destaque, 0.35), bandInk: C.texto,
-        fire: e === 'fire', ice: e === 'ice', frontIce: e === 'ice', fish: e === 'fish', wall: e === 'wall', goat: e === 'goat', crown: e === 'crown', star: e === 'star', captain: S.capitao === id,
+        fire: e === 'fire', ice: e === 'ice', frontIce: e === 'ice', fish: e === 'fish', wall: e === 'wall', goat: e === 'goat', wand: e === 'wand', hat: e === 'hat', crown: e === 'crown', star: e === 'star', captain: S.capitao === id,
         ring: S.sel === id && !S.exportando ? '2px dashed ' + (light ? '#14224f' : '#ffffff') : '0 solid transparent',
         cursor: drawing ? 'crosshair' : 'grab', pe: drawing ? 'none' : 'auto',
-        down: (ev) => { ev.stopPropagation(); if (this.state.tool === 'move') set({ sel: id, drag: id }); },
+        down: (ev) => { ev.stopPropagation(); if (this.state.tool !== 'move') return; const [px, py] = toImg(ev); set({ sel: id, drag: id, dragOff: [px - x, py - y] }); },
         pick: () => set({ sel: id, clubeAberto: false, tab: ['jogadores', 'efeitos'].includes(this.state.tab) ? this.state.tab : 'jogadores' })
       };
     });
@@ -763,7 +763,7 @@ class Escalacao {
       titleClamp: wide ? 4 : 2, titleLinhas: wide ? 4 : 2,
       capOn: S.capitao && S.capitao === S.sel ? 'on' : '', toggleCap: () => set({ capitao: this.state.capitao === this.state.sel ? null : this.state.sel }),
       logoCursor: drawing ? 'crosshair' : 'move', logoPe: drawing ? 'none' : 'auto',
-      onLogoDown: (ev) => { ev.stopPropagation(); ev.preventDefault(); if (this.state.tool === 'move') set({ drag: 'logo' }); },
+      onLogoDown: (ev) => { ev.stopPropagation(); ev.preventDefault(); if (this.state.tool !== 'move') return; const [px, py] = toImg(ev); set({ drag: 'logo', dragOff: [px - this.state.logoXY.x * W, py - this.state.logoXY.y * H] }); },
       isPitchCustom: S.pitch === 'custom',
       pitchInputs: [['campo', 'Campo'], ['linhas', 'Linhas']].map(([k, label]) => ({ label, value: S.customPitch[k], set: setPitch(k) })),
       pitchToggles: [['liso', 'Liso'], ['listras', 'Listras'], ['colunas', 'Colunas'], ['xadrez', 'Xadrez']].map(([k, label]) => ({ label, on: S.customPitch.padrao === k ? 'on' : '', pick: setPadrao(k) })),
@@ -793,11 +793,11 @@ class Escalacao {
         .concat(S.draft && (S.tool === 'run' || S.tool === 'pass') ? [Object.assign({ kind: S.tool }, S.draft)] : [])
         .map((a) => ({ d: curve(a), dash: a.kind === 'pass' ? '8 8' : 'none', color: C.destaque })),
       onDown: (ev) => { if (!['run', 'pass', 'heat'].includes(this.state.tool)) return; const [x, y] = toImg(ev).map(Math.round); set({ draft: { x1: x, y1: y, x2: x, y2: y } }); },
-      onMove: (ev) => { const st = this.state; if (!st.drag && !st.draft) return; const [x, y] = toImg(ev).map(Math.round); if (st.drag === 'logo') set({ logoXY: { x: Math.max(0.03, Math.min(0.97, x / W)), y: Math.max(0.03, Math.min(0.97, y / H)) } }); else if (st.drag) set({ pos: Object.assign({}, st.pos, { [st.drag]: clampUV(toUV(x, y)) }) }); else set({ draft: Object.assign({}, st.draft, { x2: x, y2: y }) }); },
+      onMove: (ev) => { const st = this.state; if (!st.drag && !st.draft) return; let [x, y] = toImg(ev).map(Math.round); if (st.drag && st.dragOff) { x -= st.dragOff[0]; y -= st.dragOff[1]; } if (st.drag === 'logo') set({ logoXY: { x: Math.max(0.03, Math.min(0.97, x / W)), y: Math.max(0.03, Math.min(0.97, y / H)) } }); else if (st.drag) set({ pos: Object.assign({}, st.pos, { [st.drag]: clampUV(toUV(x, y)) }) }); else set({ draft: Object.assign({}, st.draft, { x2: x, y2: y }) }); },
       onUp: () => { const st = this.state; if (st.drag) { set({ drag: null }); return; } if (!st.draft) return; const d = st.draft; if (st.tool === 'heat') { const c = toUVlivre(d.x1, d.y1); const rx = Math.max(36, Math.abs(d.x2 - d.x1)), ry = Math.max(26, Math.abs(d.y2 - d.y1)); set({ draft: null, heats: st.heats.concat([{ c, ru: rx / (2 * halfAt(c[1])), rv: ry / ph }]), order: st.order.concat(['h']) }); } else if (Math.hypot(d.x2 - d.x1, d.y2 - d.y1) > 18) { set({ draft: null, arrows: st.arrows.concat([{ kind: st.tool, a: toUVlivre(d.x1, d.y1), b: toUVlivre(d.x2, d.y2) }]), order: st.order.concat(['a']) }); } else { set({ draft: null }); } },
       undo: () => { const st = this.state; const last = st.order[st.order.length - 1]; if (!last) return; set({ order: st.order.slice(0, -1), arrows: last === 'a' ? st.arrows.slice(0, -1) : st.arrows, heats: last === 'h' ? st.heats.slice(0, -1) : st.heats }); },
       clear: () => set({ arrows: [], heats: [], order: [] }),
-      fx: [['none', 'Nenhum'], ['fire', 'Chamas'], ['ice', 'Gelado'], ['wall', 'Paredão'], ['crown', 'Coroa'], ['star', 'Estrela'], ['goat', 'GOAT'], ['fish', 'Peixe']].map(([id, label]) => ({ label, on: (S.fx[S.sel] || 'none') === id ? 'on' : '', pick: () => set({ fx: Object.assign({}, this.state.fx, { [this.state.sel]: id }) }) })),
+      fx: [['none', 'Nenhum'], ['fire', 'Chamas'], ['ice', 'Gelado'], ['wall', 'Paredão'], ['crown', 'Coroa'], ['hat', 'Cartola'], ['star', 'Estrela'], ['wand', 'Varinha'], ['goat', 'GOAT'], ['fish', 'Peixe']].map(([id, label]) => ({ label, on: (S.fx[S.sel] || 'none') === id ? 'on' : '', pick: () => set({ fx: Object.assign({}, this.state.fx, { [this.state.sel]: id }) }) })),
 
       // abas
       tabs: TABS.map(([id, label]) => ({ label, on: S.tab === id ? 'on' : '', sel: S.tab === id ? 'true' : 'false', pick: () => { set({ tab: id, tool: 'move', draft: null, drag: null, clubeAberto: false }); this.irParaAbas(); } })),
