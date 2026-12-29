@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Créditos das fotos | Escalação | Eurão</title>
+<meta name="description" content="Autores e licenças das fotos de jogadores usadas na Escalação do Eurão.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="../fontes/fontes.css">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#080b16;color:#fff;font-family:'Archivo',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  main{max-width:780px;margin:0 auto;padding:40px 20px 80px}
+  a{color:#00c7fe}a:hover{color:#fff}
+  .voltar{font-size:14px;font-weight:700}
+  h1{margin:22px 0 12px;font-size:40px;line-height:1;font-weight:900;font-stretch:110%}
+  p{margin:0 0 12px;font-size:15px;line-height:1.55;color:rgba(255,255,255,.78)}
+  input{width:100%;min-height:46px;margin:18px 0 8px;padding:0 12px;border-radius:8px;border:1px solid rgba(255,255,255,.2);background:#0f1426;color:#fff;font:500 16px 'Archivo',sans-serif}
+  .conta{font-size:13px;color:rgba(255,255,255,.55);margin-bottom:12px}
+  ul{list-style:none;margin:0;padding:0}
+  li{padding:10px 0;border-top:1px solid rgba(255,255,255,.08);font-size:14px;line-height:1.45;color:rgba(255,255,255,.72)}
+  li strong{color:#fff;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+  <a class="voltar" href="../">← Voltar à Escalação</a>
+  <h1>Créditos das fotos</h1>
+  <p>As fotos dos jogadores na Escalação vêm do <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>. Cada foto foi recortada em círculo em volta do rosto. Abaixo estão o autor e a licença de cada uma; o link leva à página original da foto.</p>
+  <p>Bandeiras: <a href="https://github.com/lipis/flag-icons">flag-icons</a> (licença MIT). Escudos: football-data.org.</p>
+  <input type="search" id="busca" placeholder="Buscar jogador ou fotógrafo" autocomplete="off">
+  <div class="conta" id="conta">Carregando...</div>
+  <ul id="lista"></ul>
+</main>
+<script>
+(async () => {
+  const tira = (x) => (x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const [jog, cred] = await Promise.all([fetch('../dados/jogadores.json').then((r) => r.json()), fetch('../dados/creditos.json').then((r) => r.json())]);
+  const itens = jog.filter((j) => cred[j.id]).map((j) => {
+    const c = cred[j.id];
+    return { nome: j.n, autor: c[1] || 'autor não informado', licenca: c[2] || 'licença indicada no Commons', url: c[3], busca: tira(j.n + ' ' + (c[1] || '')) };
+  }).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
+  const lista = document.getElementById('lista'), conta = document.getElementById('conta');
+  const mostrar = (q) => {
+    const t = tira(q.trim());
+    const achados = t ? itens.filter((i) => i.busca.includes(t)) : itens;
+    lista.textContent = '';
+    const frag = document.createDocumentFragment();
+    achados.slice(0, 400).forEach((i) => {
+      const li = document.createElement('li');
+      const s = document.createElement('strong'); s.textContent = i.nome;
+      const a = document.createElement('a'); a.href = i.url; a.rel = 'noopener'; a.textContent = 'foto';
+      li.append(s, ': ', a, ' de ' + i.autor + ' (' + i.licenca + ')');
+      frag.appendChild(li);
+    });
+    lista.appendChild(frag);
+    conta.textContent = achados.length.toLocaleString('pt-BR') + ' fotos' + (achados.length > 400 ? ', mostrando as 400 primeiras. Busque um nome para achar os demais.' : '');
+  };
+  document.getElementById('busca').addEventListener('input', (e) => mostrar(e.target.value));
+  mostrar('');
+})().catch(() => { document.getElementById('conta').textContent = 'Não foi possível carregar os créditos.'; });
+</script>
+</body>
+</html>
