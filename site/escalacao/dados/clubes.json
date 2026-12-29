@@ -1,0 +1,4850 @@
+{
+"fd1": {
+"cores": [
+"#101010",
+"#f01010"
+],
+"e": "fd1",
+"liga": "BL1",
+"n": "1. FC Köln",
+"nome": "1. FC Köln",
+"tla": "KOE"
+},
+"fd10": {
+"cores": [
+"#f03030",
+"#f01010"
+],
+"e": "fd10",
+"liga": "BL1",
+"n": "Stuttgart",
+"nome": "VfB Stuttgart",
+"tla": "VFB"
+},
+"fd100": {
+"cores": [
+"#901030",
+"#f0b010"
+],
+"e": "fd100",
+"liga": "SA",
+"n": "Roma",
+"nome": "AS Roma",
+"tla": "ROM"
+},
+"fd102": {
+"cores": [
+"#1070b0",
+"#101010"
+],
+"e": "fd102",
+"liga": "SA",
+"n": "Atalanta",
+"nome": "Atalanta BC",
+"tla": "ATA"
+},
+"fd103": {
+"cores": [
+"#103050",
+"#b01030"
+],
+"e": "fd103",
+"liga": "SA",
+"n": "Bologna",
+"nome": "Bologna FC 1909",
+"tla": "BOL"
+},
+"fd104": {
+"cores": [
+"#b01030",
+"#103050"
+],
+"e": "fd104",
+"liga": "SA",
+"n": "Cagliari",
+"nome": "Cagliari Calcio",
+"tla": "CAG"
+},
+"fd1044": {
+"cores": [
+"#101010",
+"#d01030"
+],
+"e": "fd1044",
+"liga": "PL",
+"n": "Bournemouth",
+"nome": "AFC Bournemouth",
+"tla": "BOU"
+},
+"fd1045": {
+"cores": [
+"#101030",
+"#101050"
+],
+"e": "fd1045",
+"liga": "FL1",
+"n": "Paris FC",
+"nome": "Paris FC",
+"tla": "PFC"
+},
+"fd107": {
+"cores": [
+"#901030",
+"#103050"
+],
+"e": "fd107",
+"liga": "SA",
+"n": "Genoa",
+"nome": "Genoa CFC",
+"tla": "GEN"
+},
+"fd1076": {
+"cores": [
+"#b0b0b0",
+"#909090"
+],
+"e": "fd1076",
+"liga": "PL",
+"n": "Coventry City",
+"nome": "Coventry City FC",
+"tla": "COV"
+},
+"fd108": {
+"cores": [
+"#1010b0",
+"#101010"
+],
+"e": "fd108",
+"liga": "SA",
+"n": "Inter",
+"nome": "FC Internazionale Milano",
+"tla": "INT"
+},
+"fd109": {
+"cores": [
+"#101010"
+],
+"e": "fd109",
+"liga": "SA",
+"n": "Juventus",
+"nome": "Juventus FC",
+"tla": "JUV"
+},
+"fd110": {
+"cores": [
+"#f0d070",
+"#f0d090"
+],
+"e": "fd110",
+"liga": "SA",
+"n": "Lazio",
+"nome": "SS Lazio",
+"tla": "LAZ"
+},
+"fd112": {
+"cores": [
+"#f0d010",
+"#b0b030"
+],
+"e": "fd112",
+"liga": "SA",
+"n": "Parma",
+"nome": "Parma Calcio 1913",
+"tla": "PAR"
+},
+"fd113": {
+"cores": [
+"#10b0f0",
+"#10b0d0"
+],
+"e": "fd113",
+"liga": "SA",
+"n": "Napoli",
+"nome": "SSC Napoli",
+"tla": "NAP"
+},
+"fd115": {
+"cores": [
+"#d0d0d0",
+"#b09050"
+],
+"e": "fd115",
+"liga": "SA",
+"n": "Udinese",
+"nome": "Udinese Calcio",
+"tla": "UDI"
+},
+"fd12": {
+"cores": [
+"#109090",
+"#90d0d0"
+],
+"e": "fd12",
+"liga": "BL1",
+"n": "Bremen",
+"nome": "SV Werder Bremen",
+"tla": "SVW"
+},
+"fd15": {
+"cores": [
+"#b01010",
+"#d01010"
+],
+"e": "fd15",
+"liga": "BL1",
+"n": "Mainz",
+"nome": "1. FSV Mainz 05",
+"tla": "M05"
+},
+"fd16": {
+"cores": [
+"#b03030",
+"#f09030"
+],
+"e": "fd16",
+"liga": "BL1",
+"n": "Augsburg",
+"nome": "FC Augsburg",
+"tla": "FCA"
+},
+"fd17": {
+"cores": [
+"#101010",
+"#707070"
+],
+"e": "fd17",
+"liga": "BL1",
+"n": "Freiburg",
+"nome": "SC Freiburg",
+"tla": "SCF"
+},
+"fd1765": {
+"cores": [
+"#901030",
+"#105030"
+],
+"e": "fd1765",
+"liga": "BSA",
+"n": "Fluminense",
+"nome": "Fluminense FC",
+"tla": "FLU"
+},
+"fd1766": {
+"cores": [
+"#101010",
+"#909090"
+],
+"e": "fd1766",
+"liga": "BSA",
+"n": "Mineiro",
+"nome": "CA Mineiro",
+"tla": "CAM"
+},
+"fd1767": {
+"cores": [
+"#101010",
+"#b0b0b0"
+],
+"e": "fd1767",
+"liga": "BSA",
+"n": "Grêmio",
+"nome": "Grêmio FBPA",
+"tla": "FBP"
+},
+"fd1768": {
+"cores": [
+"#101010",
+"#f01010"
+],
+"e": "fd1768",
+"liga": "BSA",
+"n": "Paranaense",
+"nome": "CA Paranaense",
+"tla": "CAP"
+},
+"fd1769": {
+"cores": [
+"#107030",
+"#b0d0b0"
+],
+"e": "fd1769",
+"liga": "BSA",
+"n": "Palmeiras",
+"nome": "SE Palmeiras",
+"tla": "PAL"
+},
+"fd1770": {
+"cores": [
+"#101010",
+"#d0d0d0"
+],
+"e": "fd1770",
+"liga": "BSA",
+"n": "Botafogo",
+"nome": "Botafogo FR",
+"tla": "BOT"
+},
+"fd1771": {
+"cores": [
+"#1050b0",
+"#105090"
+],
+"e": "fd1771",
+"liga": "BSA",
+"n": "Cruzeiro",
+"nome": "Cruzeiro EC",
+"tla": "CRU"
+},
+"fd1772": {
+"cores": [
+"#70b070",
+"#50b050"
+],
+"e": "fd1772",
+"liga": "BSA",
+"n": "Chapecoense",
+"nome": "Chapecoense AF",
+"tla": "CHA"
+},
+"fd1776": {
+"cores": [
+"#101010",
+"#f01030"
+],
+"e": "fd1776",
+"liga": "BSA",
+"n": "São Paulo",
+"nome": "São Paulo FC",
+"tla": "PAU"
+},
+"fd1777": {
+"cores": [
+"#105090",
+"#90b0d0"
+],
+"e": "fd1777",
+"liga": "BSA",
+"n": "Bahia",
+"nome": "EC Bahia",
+"tla": "BAH"
+},
+"fd1779": {
+"cores": [
+"#707070",
+"#505050"
+],
+"e": "fd1779",
+"liga": "BSA",
+"n": "Corinthians",
+"nome": "SC Corinthians Paulista",
+"tla": "COR"
+},
+"fd1780": {
+"cores": [
+"#101010",
+"#b0b0b0"
+],
+"e": "fd1780",
+"liga": "BSA",
+"n": "Vasco da Gama",
+"nome": "CR Vasco da Gama",
+"tla": "VAS"
+},
+"fd1782": {
+"cores": [
+"#f01010",
+"#101010"
+],
+"e": "fd1782",
+"liga": "BSA",
+"n": "Vitória",
+"nome": "EC Vitória",
+"tla": "VIT"
+},
+"fd1783": {
+"cores": [
+"#f01010",
+"#101010"
+],
+"e": "fd1783",
+"liga": "BSA",
+"n": "Flamengo",
+"nome": "CR Flamengo",
+"tla": "FLA"
+},
+"fd18": {
+"cores": [
+"#101010",
+"#707070"
+],
+"e": "fd18",
+"liga": "BL1",
+"n": "M'gladbach",
+"nome": "Borussia Mönchengladbach",
+"tla": "BMG"
+},
+"fd19": {
+"cores": [
+"#f01010",
+"#f05050"
+],
+"e": "fd19",
+"liga": "BL1",
+"n": "Frankfurt",
+"nome": "Eintracht Frankfurt",
+"tla": "SGE"
+},
+"fd1903": {
+"cores": [
+"#d0d0d0",
+"#907010"
+],
+"e": "fd1903",
+"liga": "PPL",
+"n": "SL Benfica",
+"nome": "Sport Lisboa e Benfica",
+"tla": "BEN"
+},
+"fd1909": {
+"cores": [
+"#f0f010",
+"#101010"
+],
+"e": "fd1909",
+"liga": "DED",
+"n": "Cambuur",
+"nome": "SC Cambuur-Leeuwarden",
+"tla": "CAM"
+},
+"fd1912": {
+"cores": [
+"#f01030",
+"#1070d0"
+],
+"e": "fd1912",
+"liga": "DED",
+"n": "Telstar",
+"nome": "Telstar 1963",
+"tla": "TEL"
+},
+"fd1915": {
+"cores": [
+"#101010",
+"#f01010"
+],
+"e": "fd1915",
+"liga": "DED",
+"n": "NEC",
+"nome": "NEC",
+"tla": "NEC"
+},
+"fd1920": {
+"cores": [
+"#101010",
+"#107050"
+],
+"e": "fd1920",
+"liga": "DED",
+"n": "Sittard",
+"nome": "Fortuna Sittard",
+"tla": "SIT"
+},
+"fd2": {
+"cores": [
+"#1050b0",
+"#90b0d0"
+],
+"e": "fd2",
+"liga": "BL1",
+"n": "Hoffenheim",
+"nome": "TSG 1899 Hoffenheim",
+"tla": "TSG"
+},
+"fd263": {
+"cores": [
+"#103090",
+"#101090"
+],
+"e": "fd263",
+"liga": "PD",
+"n": "Alavés",
+"nome": "Deportivo Alavés",
+"tla": "ALA"
+},
+"fd28": {
+"cores": [
+"#f01010",
+"#f0f0b0"
+],
+"e": "fd28",
+"liga": "BL1",
+"n": "Union Berlin",
+"nome": "1. FC Union Berlin",
+"tla": "UNB"
+},
+"fd285": {
+"cores": [
+"#f0d070",
+"#d01030"
+],
+"e": "fd285",
+"liga": "PD",
+"n": "Elche",
+"nome": "Elche CF",
+"tla": "ELC"
+},
+"fd29": {
+"cores": [
+"#3070b0",
+"#909090"
+],
+"e": "fd29",
+"liga": "BL1",
+"n": "SC Paderborn",
+"nome": "SC Paderborn 07",
+"tla": "SCP"
+},
+"fd3": {
+"cores": [
+"#f01010",
+"#b0b0b0"
+],
+"e": "fd3",
+"liga": "BL1",
+"n": "Leverkusen",
+"nome": "Bayer 04 Leverkusen",
+"tla": "B04"
+},
+"fd322": {
+"cores": [
+"#101010",
+"#f0b010"
+],
+"e": "fd322",
+"liga": "PL",
+"n": "Hull City",
+"nome": "Hull City AFC",
+"tla": "HUL"
+},
+"fd341": {
+"cores": [
+"#f0f010",
+"#f0d010"
+],
+"e": "fd341",
+"liga": "PL",
+"n": "Leeds United",
+"nome": "Leeds United FC",
+"tla": "LEE"
+},
+"fd349": {
+"cores": [
+"#f07070",
+"#103090"
+],
+"e": "fd349",
+"liga": "PL",
+"n": "Ipswich Town",
+"nome": "Ipswich Town FC",
+"tla": "IPS"
+},
+"fd351": {
+"cores": [
+"#f03030",
+"#f01010"
+],
+"e": "fd351",
+"liga": "PL",
+"n": "Nottingham",
+"nome": "Nottingham Forest FC",
+"tla": "NOT"
+},
+"fd354": {
+"cores": [
+"#105090",
+"#d0d0d0"
+],
+"e": "fd354",
+"liga": "PL",
+"n": "Crystal Palace",
+"nome": "Crystal Palace FC",
+"tla": "CRY"
+},
+"fd397": {
+"cores": [
+"#1050b0",
+"#5090d0"
+],
+"e": "fd397",
+"liga": "PL",
+"n": "Brighton Hove",
+"nome": "Brighton & Hove Albion FC",
+"tla": "BHA"
+},
+"fd4": {
+"cores": [
+"#f0f010",
+"#101010"
+],
+"e": "fd4",
+"liga": "BL1",
+"n": "Dortmund",
+"nome": "Borussia Dortmund",
+"tla": "BVB"
+},
+"fd402": {
+"cores": [
+"#f01010",
+"#909090"
+],
+"e": "fd402",
+"liga": "PL",
+"n": "Brentford",
+"nome": "Brentford FC",
+"tla": "BRE"
+},
+"fd4241": {
+"cores": [
+"#90b0b0",
+"#b0d0d0"
+],
+"e": "fd4241",
+"liga": "BSA",
+"n": "Coritiba",
+"nome": "Coritiba FBC",
+"tla": "COR"
+},
+"fd4286": {
+"cores": [
+"#d01030",
+"#505070"
+],
+"e": "fd4286",
+"liga": "BSA",
+"n": "Bragantino",
+"nome": "RB Bragantino",
+"tla": "RBB"
+},
+"fd4287": {
+"cores": [
+"#101030",
+"#103030"
+],
+"e": "fd4287",
+"liga": "BSA",
+"n": "Clube do Remo",
+"nome": "Clube do Remo",
+"tla": "CRE"
+},
+"fd4364": {
+"cores": [
+"#f0f010",
+"#d0d010"
+],
+"e": "fd4364",
+"liga": "BSA",
+"n": "Mirassol",
+"nome": "Mirassol FC",
+"tla": "MIR"
+},
+"fd454": {
+"cores": [
+"#101010",
+"#505050"
+],
+"e": "fd454",
+"liga": "SA",
+"n": "Venezia FC",
+"nome": "Venezia FC",
+"tla": "VEN"
+},
+"fd470": {
+"cores": [
+"#5070b0",
+"#1050b0"
+],
+"e": "fd470",
+"liga": "SA",
+"n": "Frosinone",
+"nome": "Frosinone Calcio",
+"tla": "FRO"
+},
+"fd471": {
+"cores": [
+"#301010",
+"#101010"
+],
+"e": "fd471",
+"liga": "SA",
+"n": "Sassuolo",
+"nome": "US Sassuolo Calcio",
+"tla": "SAS"
+},
+"fd496": {
+"cores": [
+"#101010",
+"#905010"
+],
+"e": "fd496",
+"liga": "PPL",
+"n": "Rio Ave",
+"nome": "Rio Ave FC",
+"tla": "RIO"
+},
+"fd498": {
+"cores": [
+"#107050",
+"#107030"
+],
+"e": "fd498",
+"liga": "PPL",
+"n": "Sporting CP",
+"nome": "Sporting Clube de Portugal",
+"tla": "SPO"
+},
+"fd5": {
+"cores": [
+"#d01030",
+"#1070b0"
+],
+"e": "fd5",
+"liga": "BL1",
+"n": "Bayern",
+"nome": "FC Bayern München",
+"tla": "FCB"
+},
+"fd503": {
+"cores": [
+"#1070b0",
+"#105090"
+],
+"e": "fd503",
+"liga": "PPL",
+"n": "Porto",
+"nome": "FC Porto",
+"tla": "FCP"
+},
+"fd511": {
+"cores": [
+"#303050",
+"#301050"
+],
+"e": "fd511",
+"liga": "FL1",
+"n": "Toulouse",
+"nome": "Toulouse FC",
+"tla": "TOU"
+},
+"fd512": {
+"cores": [
+"#f01030",
+"#d01030"
+],
+"e": "fd512",
+"liga": "FL1",
+"n": "Brest",
+"nome": "Stade Brestois 29",
+"tla": "BRE"
+},
+"fd516": {
+"cores": [
+"#1050b0",
+"#1070b0"
+],
+"e": "fd516",
+"liga": "FL1",
+"n": "Marseille",
+"nome": "Olympique de Marseille",
+"tla": "MAR"
+},
+"fd519": {
+"cores": [
+"#1050b0",
+"#3070b0"
+],
+"e": "fd519",
+"liga": "FL1",
+"n": "Auxerre",
+"nome": "AJ Auxerre",
+"tla": "AJA"
+},
+"fd521": {
+"cores": [
+"#d01010",
+"#303070"
+],
+"e": "fd521",
+"liga": "FL1",
+"n": "Lille",
+"nome": "Lille OSC",
+"tla": "LIL"
+},
+"fd522": {
+"cores": [
+"#b09070",
+"#b09050"
+],
+"e": "fd522",
+"liga": "FL1",
+"n": "Nice",
+"nome": "OGC Nice",
+"tla": "NIC"
+},
+"fd523": {
+"cores": [
+"#103090",
+"#d01010"
+],
+"e": "fd523",
+"liga": "FL1",
+"n": "Olympique Lyon",
+"nome": "Olympique Lyonnais",
+"tla": "LYO"
+},
+"fd524": {
+"cores": [
+"#103070",
+"#105090"
+],
+"e": "fd524",
+"liga": "FL1",
+"n": "PSG",
+"nome": "Paris Saint-Germain FC",
+"tla": "PSG"
+},
+"fd525": {
+"cores": [
+"#f09010",
+"#303030"
+],
+"e": "fd525",
+"liga": "FL1",
+"n": "Lorient",
+"nome": "FC Lorient",
+"tla": "FCL"
+},
+"fd529": {
+"cores": [
+"#101010",
+"#d03030"
+],
+"e": "fd529",
+"liga": "FL1",
+"n": "Stade Rennais",
+"nome": "Stade Rennais FC 1901",
+"tla": "REN"
+},
+"fd531": {
+"cores": [
+"#1070b0",
+"#70b0d0"
+],
+"e": "fd531",
+"liga": "FL1",
+"n": "Troyes",
+"nome": "ES Troyes AC",
+"tla": "ETR"
+},
+"fd532": {
+"cores": [
+"#101010",
+"#d0d0d0"
+],
+"e": "fd532",
+"liga": "FL1",
+"n": "Angers SCO",
+"nome": "Angers SCO",
+"tla": "ANG"
+},
+"fd533": {
+"cores": [
+"#103050",
+"#90d0f0"
+],
+"e": "fd533",
+"liga": "FL1",
+"n": "Le Havre",
+"nome": "Le Havre AC",
+"tla": "HAC"
+},
+"fd5335": {
+"cores": [
+"#101010",
+"#309030"
+],
+"e": "fd5335",
+"liga": "PD",
+"n": "Santander",
+"nome": "Real Racing Club de Santander",
+"tla": "SAN"
+},
+"fd535": {
+"cores": [
+"#f01010",
+"#101010"
+],
+"e": "fd535",
+"liga": "FL1",
+"n": "Le Mans",
+"nome": "Le Mans FC",
+"tla": "LMF"
+},
+"fd546": {
+"cores": [
+"#f0f010",
+"#f01030"
+],
+"e": "fd546",
+"liga": "FL1",
+"n": "RC Lens",
+"nome": "Racing Club de Lens",
+"tla": "RCL"
+},
+"fd548": {
+"cores": [
+"#d01010",
+"#d0b010"
+],
+"e": "fd548",
+"liga": "FL1",
+"n": "Monaco",
+"nome": "AS Monaco FC",
+"tla": "ASM"
+},
+"fd5527": {
+"cores": [
+"#101010",
+"#301010"
+],
+"e": "fd5527",
+"liga": "PPL",
+"n": "Acad. Viseu",
+"nome": "Académico de Viseu FC",
+"tla": "ACV"
+},
+"fd5529": {
+"cores": [
+"#d0b030",
+"#9050b0"
+],
+"e": "fd5529",
+"liga": "PPL",
+"n": "CD Nacional",
+"nome": "CD Nacional",
+"tla": "CDN"
+},
+"fd5530": {
+"cores": [
+"#d03030",
+"#105070"
+],
+"e": "fd5530",
+"liga": "PPL",
+"n": "Santa Clara",
+"nome": "CD Santa Clara",
+"tla": "CD "
+},
+"fd5531": {
+"cores": [
+"#1010d0",
+"#f0f010"
+],
+"e": "fd5531",
+"liga": "PPL",
+"n": "Famalicão",
+"nome": "FC Famalicão",
+"tla": "FAM"
+},
+"fd5533": {
+"cores": [
+"#103070",
+"#105090"
+],
+"e": "fd5533",
+"liga": "PPL",
+"n": "Gil Vicente",
+"nome": "Gil Vicente FC",
+"tla": "GIL"
+},
+"fd5543": {
+"cores": [
+"#101010",
+"#909090"
+],
+"e": "fd5543",
+"liga": "PPL",
+"n": "Vitória SC",
+"nome": "Vitória SC",
+"tla": "GUI"
+},
+"fd5575": {
+"cores": [
+"#103010",
+"#901010"
+],
+"e": "fd5575",
+"liga": "PPL",
+"n": "Marítimo",
+"nome": "CS Marítimo",
+"tla": "CSM"
+},
+"fd558": {
+"cores": [
+"#f03050",
+"#90d0f0"
+],
+"e": "fd558",
+"liga": "PD",
+"n": "Celta",
+"nome": "RC Celta de Vigo",
+"tla": "CEL"
+},
+"fd559": {
+"cores": [
+"#d01010",
+"#d01030"
+],
+"e": "fd559",
+"liga": "PD",
+"n": "Sevilla FC",
+"nome": "Sevilla FC",
+"tla": "SEV"
+},
+"fd560": {
+"cores": [
+"#f0d0d0",
+"#f0f0d0"
+],
+"e": "fd560",
+"liga": "PD",
+"n": "Deportivo",
+"nome": "RC Deportivo La Coruña",
+"tla": "DEP"
+},
+"fd5613": {
+"cores": [
+"#707050",
+"#505030"
+],
+"e": "fd5613",
+"liga": "PPL",
+"n": "Braga",
+"nome": "Sporting Clube de Braga",
+"tla": "SCB"
+},
+"fd57": {
+"cores": [
+"#d01050",
+"#d03030"
+],
+"e": "fd57",
+"liga": "PL",
+"n": "Arsenal",
+"nome": "Arsenal FC",
+"tla": "ARS"
+},
+"fd576": {
+"cores": [
+"#1090d0",
+"#d01010"
+],
+"e": "fd576",
+"liga": "FL1",
+"n": "Strasbourg",
+"nome": "RC Strasbourg Alsace",
+"tla": "RC "
+},
+"fd58": {
+"cores": [
+"#90b0f0",
+"#f0f010"
+],
+"e": "fd58",
+"liga": "PL",
+"n": "Aston Villa",
+"nome": "Aston Villa FC",
+"tla": "AVL"
+},
+"fd582": {
+"cores": [
+"#1050b0",
+"#b0b050"
+],
+"e": "fd582",
+"liga": "PPL",
+"n": "Estoril Praia",
+"nome": "GD Estoril Praia",
+"tla": "EST"
+},
+"fd583": {
+"cores": [
+"#b09010",
+"#b0b030"
+],
+"e": "fd583",
+"liga": "PPL",
+"n": "Moreirense",
+"nome": "Moreirense FC",
+"tla": "MOR"
+},
+"fd586": {
+"cores": [
+"#701030",
+"#701010"
+],
+"e": "fd586",
+"liga": "SA",
+"n": "Torino",
+"nome": "Torino FC",
+"tla": "TOR"
+},
+"fd5890": {
+"cores": [
+"#105090",
+"#307090"
+],
+"e": "fd5890",
+"liga": "SA",
+"n": "Lecce",
+"nome": "US Lecce",
+"tla": "USL"
+},
+"fd5911": {
+"cores": [
+"#f01030",
+"#f03050"
+],
+"e": "fd5911",
+"liga": "SA",
+"n": "Monza",
+"nome": "AC Monza",
+"tla": "MON"
+},
+"fd6": {
+"cores": [
+"#105090",
+"#103090"
+],
+"e": "fd6",
+"liga": "BL1",
+"n": "Schalke",
+"nome": "FC Schalke 04",
+"tla": "S04"
+},
+"fd61": {
+"cores": [
+"#105090",
+"#103090"
+],
+"e": "fd61",
+"liga": "PL",
+"n": "Chelsea",
+"nome": "Chelsea FC",
+"tla": "CHE"
+},
+"fd62": {
+"cores": [
+"#305090",
+"#7090b0"
+],
+"e": "fd62",
+"liga": "PL",
+"n": "Everton",
+"nome": "Everton FC",
+"tla": "EVE"
+},
+"fd63": {
+"cores": [
+"#101010",
+"#909090"
+],
+"e": "fd63",
+"liga": "PL",
+"n": "Fulham",
+"nome": "Fulham FC",
+"tla": "FUL"
+},
+"fd64": {
+"cores": [
+"#70d0d0",
+"#90d0d0"
+],
+"e": "fd64",
+"liga": "PL",
+"n": "Liverpool",
+"nome": "Liverpool FC",
+"tla": "LIV"
+},
+"fd65": {
+"cores": [
+"#305090",
+"#507090"
+],
+"e": "fd65",
+"liga": "PL",
+"n": "Man City",
+"nome": "Manchester City FC",
+"tla": "MCI"
+},
+"fd66": {
+"cores": [
+"#d01010",
+"#f09010"
+],
+"e": "fd66",
+"liga": "PL",
+"n": "Man United",
+"nome": "Manchester United FC",
+"tla": "MUN"
+},
+"fd6618": {
+"cores": [
+"#101010",
+"#707070"
+],
+"e": "fd6618",
+"liga": "PPL",
+"n": "Casa Pia",
+"nome": "Casa Pia AC",
+"tla": "CAS"
+},
+"fd666": {
+"cores": [
+"#f01030",
+"#f01010"
+],
+"e": "fd666",
+"liga": "DED",
+"n": "Twente",
+"nome": "FC Twente '65",
+"tla": "TWE"
+},
+"fd6684": {
+"cores": [
+"#f01010",
+"#f07070"
+],
+"e": "fd6684",
+"liga": "BSA",
+"n": "Internacional",
+"nome": "SC Internacional",
+"tla": "SCI"
+},
+"fd6685": {
+"cores": [
+"#101010",
+"#301010"
+],
+"e": "fd6685",
+"liga": "BSA",
+"n": "Santos",
+"nome": "Santos FC",
+"tla": "SAN"
+},
+"fd67": {
+"cores": [
+"#10b0f0",
+"#909090"
+],
+"e": "fd67",
+"liga": "PL",
+"n": "Newcastle",
+"nome": "Newcastle United FC",
+"tla": "NEW"
+},
+"fd670": {
+"cores": [
+"#101010",
+"#f01010"
+],
+"e": "fd670",
+"liga": "DED",
+"n": "Excelsior",
+"nome": "SBV Excelsior",
+"tla": "EXC"
+},
+"fd672": {
+"cores": [
+"#b03030",
+"#101050"
+],
+"e": "fd672",
+"liga": "DED",
+"n": "Willem II",
+"nome": "Willem II Tilburg",
+"tla": "WII"
+},
+"fd673": {
+"cores": [
+"#3070b0",
+"#105090"
+],
+"e": "fd673",
+"liga": "DED",
+"n": "Heerenveen",
+"nome": "SC Heerenveen",
+"tla": "HEE"
+},
+"fd674": {
+"cores": [
+"#f01010",
+"#f0d0b0"
+],
+"e": "fd674",
+"liga": "DED",
+"n": "PSV",
+"nome": "PSV",
+"tla": "PSV"
+},
+"fd675": {
+"cores": [
+"#101010",
+"#d0d0d0"
+],
+"e": "fd675",
+"liga": "DED",
+"n": "Feyenoord",
+"nome": "Feyenoord Rotterdam",
+"tla": "FEY"
+},
+"fd676": {
+"cores": [
+"#f01010",
+"#105090"
+],
+"e": "fd676",
+"liga": "DED",
+"n": "Utrecht",
+"nome": "FC Utrecht",
+"tla": "UTR"
+},
+"fd677": {
+"cores": [
+"#107050",
+"#309070"
+],
+"e": "fd677",
+"liga": "DED",
+"n": "Groningen",
+"nome": "FC Groningen",
+"tla": "GRO"
+},
+"fd678": {
+"cores": [
+"#d0d0d0",
+"#b0b0b0"
+],
+"e": "fd678",
+"liga": "DED",
+"n": "Ajax",
+"nome": "AFC Ajax",
+"tla": "AJA"
+},
+"fd680": {
+"cores": [
+"#107030",
+"#103010"
+],
+"e": "fd680",
+"liga": "DED",
+"n": "Den Haag",
+"nome": "ADO Den Haag",
+"tla": "ADO"
+},
+"fd6806": {
+"cores": [
+"#d0d0d0",
+"#b0b0b0"
+],
+"e": "fd6806",
+"liga": "DED",
+"n": "Sparta",
+"nome": "Sparta Rotterdam",
+"tla": "SPA"
+},
+"fd682": {
+"cores": [
+"#d01030",
+"#101010"
+],
+"e": "fd682",
+"liga": "DED",
+"n": "AZ",
+"nome": "AZ",
+"tla": "AZ"
+},
+"fd684": {
+"cores": [
+"#70d0f0",
+"#1050b0"
+],
+"e": "fd684",
+"liga": "DED",
+"n": "Zwolle",
+"nome": "PEC Zwolle",
+"tla": "ZWO"
+},
+"fd7": {
+"cores": [
+"#103090",
+"#101010"
+],
+"e": "fd7",
+"liga": "BL1",
+"n": "HSV",
+"nome": "Hamburger SV",
+"tla": "HSV"
+},
+"fd71": {
+"cores": [
+"#101010",
+"#d03030"
+],
+"e": "fd71",
+"liga": "PL",
+"n": "Sunderland",
+"nome": "Sunderland AFC",
+"tla": "SUN"
+},
+"fd712": {
+"cores": [
+"#f0f010",
+"#90b0d0"
+],
+"e": "fd712",
+"liga": "PPL",
+"n": "Arouca",
+"nome": "FC Arouca",
+"tla": "FCA"
+},
+"fd718": {
+"cores": [
+"#f0d010",
+"#d01030"
+],
+"e": "fd718",
+"liga": "DED",
+"n": "Go Ahead",
+"nome": "Go Ahead Eagles",
+"tla": "GOA"
+},
+"fd719": {
+"cores": [
+"#101010",
+"#303030"
+],
+"e": "fd719",
+"liga": "BL1",
+"n": "Elversberg",
+"nome": "SV 07 Elversberg",
+"tla": "ELV"
+},
+"fd721": {
+"cores": [
+"#707090",
+"#d0d0d0"
+],
+"e": "fd721",
+"liga": "BL1",
+"n": "RB Leipzig",
+"nome": "RB Leipzig",
+"tla": "RBL"
+},
+"fd73": {
+"cores": [
+"#101050",
+"#103050"
+],
+"e": "fd73",
+"liga": "PL",
+"n": "Tottenham",
+"nome": "Tottenham Hotspur FC",
+"tla": "TOT"
+},
+"fd7397": {
+"cores": [
+"#103070",
+"#105070"
+],
+"e": "fd7397",
+"liga": "SA",
+"n": "Como 1907",
+"nome": "Como 1907",
+"tla": "COM"
+},
+"fd77": {
+"cores": [
+"#505050",
+"#d0d0d0"
+],
+"e": "fd77",
+"liga": "PD",
+"n": "Athletic",
+"nome": "Athletic Club",
+"tla": "ATH"
+},
+"fd78": {
+"cores": [
+"#303070",
+"#f01010"
+],
+"e": "fd78",
+"liga": "PD",
+"n": "Atleti",
+"nome": "Club Atlético de Madrid",
+"tla": "ATL"
+},
+"fd7822": {
+"cores": [
+"#f0f050",
+"#b0b030"
+],
+"e": "fd7822",
+"liga": "PPL",
+"n": "Alverca",
+"nome": "FC Alverca",
+"tla": "ALV"
+},
+"fd79": {
+"cores": [
+"#103070",
+"#d01030"
+],
+"e": "fd79",
+"liga": "PD",
+"n": "Osasuna",
+"nome": "CA Osasuna",
+"tla": "OSA"
+},
+"fd80": {
+"cores": [
+"#f01030",
+"#3070b0"
+],
+"e": "fd80",
+"liga": "PD",
+"n": "Espanyol",
+"nome": "RCD Espanyol de Barcelona",
+"tla": "ESP"
+},
+"fd81": {
+"cores": [
+"#f0b010",
+"#105090"
+],
+"e": "fd81",
+"liga": "PD",
+"n": "Barça",
+"nome": "FC Barcelona",
+"tla": "FCB"
+},
+"fd82": {
+"cores": [
+"#105090",
+"#109050"
+],
+"e": "fd82",
+"liga": "PD",
+"n": "Getafe",
+"nome": "Getafe CF",
+"tla": "GET"
+},
+"fd84": {
+"cores": [
+"#d09010",
+"#b0d0f0"
+],
+"e": "fd84",
+"liga": "PD",
+"n": "Málaga",
+"nome": "Málaga CF",
+"tla": "MAL"
+},
+"fd86": {
+"cores": [
+"#f0b010",
+"#f0d010"
+],
+"e": "fd86",
+"liga": "PD",
+"n": "Real Madrid",
+"nome": "Real Madrid CF",
+"tla": "RMA"
+},
+"fd87": {
+"cores": [
+"#d0b030",
+"#d0b050"
+],
+"e": "fd87",
+"liga": "PD",
+"n": "Rayo Vallecano",
+"nome": "Rayo Vallecano de Madrid",
+"tla": "RAY"
+},
+"fd88": {
+"cores": [
+"#101010",
+"#b01030"
+],
+"e": "fd88",
+"liga": "PD",
+"n": "Levante",
+"nome": "Levante UD",
+"tla": "LEV"
+},
+"fd90": {
+"cores": [
+"#109050",
+"#30b070"
+],
+"e": "fd90",
+"liga": "PD",
+"n": "Real Betis",
+"nome": "Real Betis Balompié",
+"tla": "BET"
+},
+"fd9136": {
+"cores": [
+"#10b050",
+"#f05030"
+],
+"e": "fd9136",
+"liga": "PPL",
+"n": "Amadora",
+"nome": "CF Estrela da Amadora",
+"tla": "AMA"
+},
+"fd92": {
+"cores": [
+"#103090",
+"#f0b010"
+],
+"e": "fd92",
+"liga": "PD",
+"n": "Real Sociedad",
+"nome": "Real Sociedad de Fútbol",
+"tla": "RSO"
+},
+"fd94": {
+"cores": [
+"#105090",
+"#f0f070"
+],
+"e": "fd94",
+"liga": "PD",
+"n": "Villarreal",
+"nome": "Villarreal CF",
+"tla": "VIL"
+},
+"fd95": {
+"cores": [
+"#101010",
+"#f0f030"
+],
+"e": "fd95",
+"liga": "PD",
+"n": "Valencia",
+"nome": "Valencia CF",
+"tla": "VAL"
+},
+"fd98": {
+"cores": [
+"#101010",
+"#d01010"
+],
+"e": "fd98",
+"liga": "SA",
+"n": "Milan",
+"nome": "AC Milan",
+"tla": "MIL"
+},
+"fd99": {
+"cores": [
+"#503070",
+"#503090"
+],
+"e": "fd99",
+"liga": "SA",
+"n": "Fiorentina",
+"nome": "ACF Fiorentina",
+"tla": "FIO"
+},
+"wdBirgunjUnited": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Birgunj United",
+"nome": "Birgunj United",
+"tla": "BIR"
+},
+"wdCaravaca": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Caravaca",
+"nome": "Caravaca",
+"tla": "CAR"
+},
+"wdEichinghofen": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Eichinghofen",
+"nome": "Eichinghofen",
+"tla": "EIC"
+},
+"wdHT16": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "HT 16",
+"nome": "HT 16",
+"tla": "HT"
+},
+"wdInterdeSanCarlos": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Inter de San Carlos",
+"nome": "Inter de San Carlos",
+"tla": "INT"
+},
+"wdMTJPravenec": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "MTJ Pravenec",
+"nome": "MTJ Pravenec",
+"tla": "MTJ"
+},
+"wdNone": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "None",
+"nome": "None",
+"tla": "NON"
+},
+"wdQ101859": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "VfL Wolfsburg",
+"nome": "VfL Wolfsburg",
+"tla": "VFL"
+},
+"wdQ1023227": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tondela",
+"nome": "Tondela",
+"tla": "TON"
+},
+"wdQ1023532": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Atlas",
+"nome": "Atlas",
+"tla": "ATL"
+},
+"wdQ102720": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Hertha BSC",
+"nome": "Hertha BSC",
+"tla": "HER"
+},
+"wdQ10292312": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Novorizontino",
+"nome": "Novorizontino",
+"tla": "NOV"
+},
+"wdQ10308": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Zaragoza",
+"nome": "Zaragoza",
+"tla": "ZAR"
+},
+"wdQ1041788": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Urawa Red Diamonds",
+"nome": "Urawa Red Diamonds",
+"tla": "URA"
+},
+"wdQ1045524": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Montedio Yamagata",
+"nome": "Montedio Yamagata",
+"tla": "MON"
+},
+"wdQ10467": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Barcelona B",
+"nome": "Barcelona B",
+"tla": "BAR"
+},
+"wdQ1047535": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kyoto Sanga",
+"nome": "Kyoto Sanga",
+"tla": "KYO"
+},
+"wdQ1051203": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Qatar SC",
+"nome": "Qatar SC",
+"tla": "QAT"
+},
+"wdQ1051238": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sagan Tosu",
+"nome": "Sagan Tosu",
+"tla": "SAG"
+},
+"wdQ1056948": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al Duhail",
+"nome": "Al Duhail",
+"tla": "ALD"
+},
+"wdQ105861": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "VfL Bochum",
+"nome": "VfL Bochum",
+"tla": "VFL"
+},
+"wdQ1062259": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Yokohama FC",
+"nome": "Yokohama FC",
+"tla": "YOK"
+},
+"wdQ1069091": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tochigi SC",
+"nome": "Tochigi SC",
+"tla": "TOC"
+},
+"wdQ107176250": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Auckland United",
+"nome": "Auckland United",
+"tla": "AUC"
+},
+"wdQ107222614": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Goczałkowice-Zdrój",
+"nome": "Goczałkowice-Zdrój",
+"tla": "GOC"
+},
+"wdQ107337028": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Ittifaq",
+"nome": "Al-Ittifaq",
+"tla": "ALI"
+},
+"wdQ109266159": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kanchanaburi Power",
+"nome": "Kanchanaburi Power",
+"tla": "KAN"
+},
+"wdQ1103168": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tijuana",
+"nome": "Tijuana",
+"tla": "TIJ"
+},
+"wdQ11198990": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Tiamo Hirakata",
+"nome": "FC Tiamo Hirakata",
+"tla": "FCT"
+},
+"wdQ11198999": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Imabari",
+"nome": "FC Imabari",
+"tla": "FCI"
+},
+"wdQ112072621": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Elbasani",
+"nome": "Elbasani",
+"tla": "ELB"
+},
+"wdQ11283587": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Azul Claro Numazu",
+"nome": "Azul Claro Numazu",
+"tla": "AZU"
+},
+"wdQ113412230": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Rodina-2 Moscow",
+"nome": "Rodina-2 Moscow",
+"tla": "ROD"
+},
+"wdQ1139095": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Wydad AC",
+"nome": "Wydad AC",
+"tla": "WYD"
+},
+"wdQ1140538": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Víkingur Reykjavík",
+"nome": "Víkingur Reykjavík",
+"tla": "VIK"
+},
+"wdQ1143000": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Pumas UNAM",
+"nome": "Pumas UNAM",
+"tla": "PUM"
+},
+"wdQ1145693": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Matsumoto Yamaga FC",
+"nome": "Matsumoto Yamaga FC",
+"tla": "MAT"
+},
+"wdQ115822651": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Gulf United",
+"nome": "Gulf United",
+"tla": "GUL"
+},
+"wdQ118945347": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "San Diego FC",
+"nome": "San Diego FC",
+"tla": "SAN"
+},
+"wdQ11945": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Girona",
+"nome": "Girona",
+"tla": "GIR"
+},
+"wdQ11979": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Las Palmas",
+"nome": "Las Palmas",
+"tla": "LAS"
+},
+"wdQ12247491": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Neom",
+"nome": "Neom",
+"tla": "NEO"
+},
+"wdQ123717355": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Auckland FC",
+"nome": "Auckland FC",
+"tla": "AUC"
+},
+"wdQ123925120": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "San Antonio Bulo Bulo",
+"nome": "San Antonio Bulo Bulo",
+"tla": "SAN"
+},
+"wdQ125216774": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "United",
+"nome": "United",
+"tla": "UNI"
+},
+"wdQ125954440": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Salto del Guairá",
+"nome": "Club Salto del Guairá",
+"tla": "CLU"
+},
+"wdQ12637860": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Stupčanica",
+"nome": "Stupčanica",
+"tla": "STU"
+},
+"wdQ1276685": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Lyon",
+"nome": "Lyon",
+"tla": "LYO"
+},
+"wdQ128020": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "The Strongest",
+"nome": "The Strongest",
+"tla": "THE"
+},
+"wdQ129485707": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Palm City",
+"nome": "Palm City",
+"tla": "PAL"
+},
+"wdQ129673": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Ulsan HD",
+"nome": "Ulsan HD",
+"tla": "ULS"
+},
+"wdQ130493288": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Arabian Falcons",
+"nome": "Arabian Falcons",
+"tla": "ARA"
+},
+"wdQ131209": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Austria Wien",
+"nome": "Austria Wien",
+"tla": "AUS"
+},
+"wdQ131378": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "APOEL",
+"nome": "APOEL",
+"tla": "APO"
+},
+"wdQ131425581": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Real Oruro",
+"nome": "Real Oruro",
+"tla": "REA"
+},
+"wdQ131606011": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Guangzhou Dandelion",
+"nome": "Guangzhou Dandelion",
+"tla": "GUA"
+},
+"wdQ1322654": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Alajuelense",
+"nome": "Alajuelense",
+"tla": "ALA"
+},
+"wdQ133933852": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Banaat FC",
+"nome": "Banaat FC",
+"tla": "BAN"
+},
+"wdQ1342155": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Fujieda MYFC",
+"nome": "Fujieda MYFC",
+"tla": "FUJ"
+},
+"wdQ1349814": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Ravenna",
+"nome": "Ravenna",
+"tla": "RAV"
+},
+"wdQ1366905": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Machida Zelvia",
+"nome": "Machida Zelvia",
+"tla": "MAC"
+},
+"wdQ138248": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sint-Truiden",
+"nome": "Sint-Truiden",
+"tla": "SIN"
+},
+"wdQ1386893": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "BG Pathum United",
+"nome": "BG Pathum United",
+"tla": "BGP"
+},
+"wdQ1398111": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Fatih Karagümrük",
+"nome": "Fatih Karagümrük",
+"tla": "FAT"
+},
+"wdQ141045": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kitchee",
+"nome": "Kitchee",
+"tla": "KIT"
+},
+"wdQ141931": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Dynamo Dresden",
+"nome": "Dynamo Dresden",
+"tla": "DYN"
+},
+"wdQ1457": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sampdoria",
+"nome": "Sampdoria",
+"tla": "SAM"
+},
+"wdQ15214308": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Orlando City",
+"nome": "Orlando City",
+"tla": "ORL"
+},
+"wdQ1536543": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tampines Rovers FC",
+"nome": "Tampines Rovers FC",
+"tla": "TAM"
+},
+"wdQ1536956": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Ankara Keçiörengücü",
+"nome": "Ankara Keçiörengücü",
+"tla": "ANK"
+},
+"wdQ15786": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "1. FC Nürnberg",
+"nome": "1. FC Nürnberg",
+"tla": "FCN"
+},
+"wdQ15799": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "River Plate",
+"nome": "River Plate",
+"tla": "RIV"
+},
+"wdQ1608208": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Jurong",
+"nome": "Jurong",
+"tla": "JUR"
+},
+"wdQ16243716": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bengaluru",
+"nome": "Bengaluru",
+"tla": "BEN"
+},
+"wdQ16320": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Peñarol",
+"nome": "Peñarol",
+"tla": "PEN"
+},
+"wdQ1633710": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Irtysh Omsk",
+"nome": "Irtysh Omsk",
+"tla": "IRT"
+},
+"wdQ1635767": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Wollongong Wolves",
+"nome": "Wollongong Wolves",
+"tla": "WOL"
+},
+"wdQ16412528": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "JK Tallinna Kalev II",
+"nome": "JK Tallinna Kalev II",
+"tla": "JKT"
+},
+"wdQ167615": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "CF Montréal",
+"nome": "CF Montréal",
+"tla": "CFM"
+},
+"wdQ16836317": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Atlanta United",
+"nome": "Atlanta United",
+"tla": "ATL"
+},
+"wdQ16838884": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Everton U18",
+"nome": "Everton U18",
+"tla": "EVE"
+},
+"wdQ16844931": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Inter Miami",
+"nome": "Inter Miami",
+"tla": "INT"
+},
+"wdQ16844935": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Miami United",
+"nome": "Miami United",
+"tla": "MIA"
+},
+"wdQ16848949": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Cesena",
+"nome": "Cesena",
+"tla": "CES"
+},
+"wdQ16932": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kashima Antlers",
+"nome": "Kashima Antlers",
+"tla": "KAS"
+},
+"wdQ169985": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Pohang Steelers",
+"nome": "Pohang Steelers",
+"tla": "POH"
+},
+"wdQ170105": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Stuttgarter Kickers",
+"nome": "Stuttgarter Kickers",
+"tla": "STU"
+},
+"wdQ170703": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Boca Juniors",
+"nome": "Boca Juniors",
+"tla": "BOC"
+},
+"wdQ172476": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bordeaux",
+"nome": "Bordeaux",
+"tla": "BOR"
+},
+"wdQ172567": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Beşiktaş",
+"nome": "Beşiktaş",
+"tla": "BES"
+},
+"wdQ172803": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Dinamo Zagreb",
+"nome": "Dinamo Zagreb",
+"tla": "DIN"
+},
+"wdQ172969": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Shakhtar Donetsk",
+"nome": "Shakhtar Donetsk",
+"tla": "SHA"
+},
+"wdQ173009": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FK Crvena zvezda",
+"nome": "FK Crvena zvezda",
+"tla": "FKC"
+},
+"wdQ17442894": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Pafos",
+"nome": "Pafos",
+"tla": "PAF"
+},
+"wdQ17497": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Dynamo Moscow",
+"nome": "Dynamo Moscow",
+"tla": "DYN"
+},
+"wdQ17508490": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Rīgas FS",
+"nome": "Rīgas FS",
+"tla": "RIG"
+},
+"wdQ176371": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "CSKA Moscow",
+"nome": "CSKA Moscow",
+"tla": "CSK"
+},
+"wdQ1770361": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Jong Ajax",
+"nome": "Jong Ajax",
+"tla": "JON"
+},
+"wdQ179075": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Dynamo Kyiv",
+"nome": "Dynamo Kyiv",
+"tla": "DYN"
+},
+"wdQ181216": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Hajduk Split",
+"nome": "Hajduk Split",
+"tla": "HAJ"
+},
+"wdQ1815297": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Dunkerque",
+"nome": "Dunkerque",
+"tla": "DUN"
+},
+"wdQ18380286": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Los Angeles FC",
+"nome": "Los Angeles FC",
+"tla": "LOS"
+},
+"wdQ18520": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Luton Town",
+"nome": "Luton Town",
+"tla": "LUT"
+},
+"wdQ18636563": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Melbourne Victory VPL",
+"nome": "Melbourne Victory VPL",
+"tla": "MEL"
+},
+"wdQ18659": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Swansea City",
+"nome": "Swansea City",
+"tla": "SWA"
+},
+"wdQ18662": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Cardiff City",
+"nome": "Cardiff City",
+"tla": "CAR"
+},
+"wdQ186785": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Rosenborg",
+"nome": "Rosenborg",
+"tla": "ROS"
+},
+"wdQ18721": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Norwich City",
+"nome": "Norwich City",
+"tla": "NOR"
+},
+"wdQ18723": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Queens Park Rangers",
+"nome": "Queens Park Rangers",
+"tla": "QUE"
+},
+"wdQ18732": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Southampton",
+"nome": "Southampton",
+"tla": "SOU"
+},
+"wdQ18747": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "West Ham United",
+"nome": "West Ham United",
+"tla": "WES"
+},
+"wdQ18750": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Wigan Athletic",
+"nome": "Wigan Athletic",
+"tla": "WIG"
+},
+"wdQ188430": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Copenhagen",
+"nome": "Copenhagen",
+"tla": "COP"
+},
+"wdQ189671": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Basel",
+"nome": "FC Basel",
+"tla": "FCB"
+},
+"wdQ190561": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Standard Liège",
+"nome": "Standard Liège",
+"tla": "STA"
+},
+"wdQ190916": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Club Brugge",
+"nome": "Club Brugge",
+"tla": "CLU"
+},
+"wdQ192253": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Slovan Bratislava",
+"nome": "Slovan Bratislava",
+"tla": "SLO"
+},
+"wdQ192641": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Trabzonspor",
+"nome": "Trabzonspor",
+"tla": "TRA"
+},
+"wdQ193377": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Caen",
+"nome": "Caen",
+"tla": "CAE"
+},
+"wdQ193481": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sparta Prague",
+"nome": "Sparta Prague",
+"tla": "SPA"
+},
+"wdQ19442": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Barnsley",
+"nome": "Barnsley",
+"tla": "BAR"
+},
+"wdQ19444": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Birmingham City",
+"nome": "Birmingham City",
+"tla": "BIR"
+},
+"wdQ19446": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Blackburn Rovers",
+"nome": "Blackburn Rovers",
+"tla": "BLA"
+},
+"wdQ19458": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Burnley",
+"nome": "Burnley",
+"tla": "BUR"
+},
+"wdQ19500": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Wolverhampton Wanderers",
+"nome": "Wolverhampton Wanderers",
+"tla": "WOL"
+},
+"wdQ19584": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Crawley Town",
+"nome": "Crawley Town",
+"tla": "CRA"
+},
+"wdQ19593": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Celtic",
+"nome": "Celtic",
+"tla": "CEL"
+},
+"wdQ19607": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sheffield United",
+"nome": "Sheffield United",
+"tla": "SHE"
+},
+"wdQ196107": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Vancouver Whitecaps",
+"nome": "Vancouver Whitecaps",
+"tla": "VAN"
+},
+"wdQ19613395": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Çorum",
+"nome": "Çorum",
+"tla": "COR"
+},
+"wdQ19626": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Shrewsbury Town",
+"nome": "Shrewsbury Town",
+"tla": "SHR"
+},
+"wdQ19628": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Olympiacos",
+"nome": "Olympiacos",
+"tla": "OLY"
+},
+"wdQ201567": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "IFK Göteborg",
+"nome": "IFK Göteborg",
+"tla": "IFK"
+},
+"wdQ201584": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "AEK Athens",
+"nome": "AEK Athens",
+"tla": "AEK"
+},
+"wdQ203573": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bursaspor",
+"nome": "Bursaspor",
+"tla": "BUR"
+},
+"wdQ204220": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Red Bull New York",
+"nome": "Red Bull New York",
+"tla": "RED"
+},
+"wdQ204357": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "LA Galaxy",
+"nome": "LA Galaxy",
+"tla": "LAG"
+},
+"wdQ20472948": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bodrum",
+"nome": "Bodrum",
+"tla": "BOD"
+},
+"wdQ204888": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "PAOK",
+"nome": "PAOK",
+"tla": "PAO"
+},
+"wdQ205732": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Debreceni VSC",
+"nome": "Debreceni VSC",
+"tla": "DEB"
+},
+"wdQ20683986": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Cringila Lions",
+"nome": "Cringila Lions",
+"tla": "CRI"
+},
+"wdQ207373": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Colo-Colo",
+"nome": "Colo-Colo",
+"tla": "COL"
+},
+"wdQ20740338": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Nizhny Novgorod",
+"nome": "FC Nizhny Novgorod",
+"tla": "FCN"
+},
+"wdQ208396": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Ferencváros",
+"nome": "Ferencváros",
+"tla": "FER"
+},
+"wdQ209619": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "OFK Beograd",
+"nome": "OFK Beograd",
+"tla": "OFK"
+},
+"wdQ20978061": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Villarreal CF Youth",
+"nome": "Villarreal CF Youth",
+"tla": "VIL"
+},
+"wdQ20984268": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Đồng Nai City",
+"nome": "Đồng Nai City",
+"tla": "ONG"
+},
+"wdQ210025": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Nordsjælland",
+"nome": "Nordsjælland",
+"tla": "NOR"
+},
+"wdQ21066986": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Orlando Pride",
+"nome": "Orlando Pride",
+"tla": "ORL"
+},
+"wdQ211906": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Brøndby",
+"nome": "Brøndby",
+"tla": "BRN"
+},
+"wdQ213161": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Čukarički",
+"nome": "Čukarički",
+"tla": "CUK"
+},
+"wdQ214940": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Estudiantes",
+"nome": "Estudiantes",
+"tla": "EST"
+},
+"wdQ214978": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Independiente",
+"nome": "Independiente",
+"tla": "IND"
+},
+"wdQ215163": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Vélez Sarsfield",
+"nome": "Vélez Sarsfield",
+"tla": "VEL"
+},
+"wdQ216032": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Genk",
+"nome": "Genk",
+"tla": "GEN"
+},
+"wdQ21652498": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Iwaki FC",
+"nome": "Iwaki FC",
+"tla": "IWA"
+},
+"wdQ217644": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Juventud",
+"nome": "Juventud",
+"tla": "JUV"
+},
+"wdQ218883": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Urawa Red Diamonds",
+"nome": "Urawa Red Diamonds",
+"tla": "URA"
+},
+"wdQ221671": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Slovan Liberec",
+"nome": "Slovan Liberec",
+"tla": "SLO"
+},
+"wdQ22661551": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Okinawa SV",
+"nome": "Okinawa SV",
+"tla": "OKI"
+},
+"wdQ2268833": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Beerschot",
+"nome": "Beerschot",
+"tla": "BEE"
+},
+"wdQ22815363": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kochi United",
+"nome": "Kochi United",
+"tla": "KOC"
+},
+"wdQ2308515": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Patro Eisden",
+"nome": "Patro Eisden",
+"tla": "PAT"
+},
+"wdQ2369822": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Serbian White Eagles",
+"nome": "Serbian White Eagles",
+"tla": "SER"
+},
+"wdQ24074158": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Cracovia",
+"nome": "Cracovia",
+"tla": "CRA"
+},
+"wdQ2422811": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Chelsea",
+"nome": "Chelsea",
+"tla": "CHE"
+},
+"wdQ2453706": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sampaio Corrêa F.C.",
+"nome": "Sampaio Corrêa F.C.",
+"tla": "SAM"
+},
+"wdQ247731": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kaizer Chiefs",
+"nome": "Kaizer Chiefs",
+"tla": "KAI"
+},
+"wdQ248188": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Milton Keynes Dons",
+"nome": "Milton Keynes Dons",
+"tla": "MIL"
+},
+"wdQ24828730": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sporting San José",
+"nome": "Sporting San José",
+"tla": "SPO"
+},
+"wdQ2494171": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Dynamo Makhachkala",
+"nome": "Dynamo Makhachkala",
+"tla": "DYN"
+},
+"wdQ249662": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Nagoya Grampus",
+"nome": "Nagoya Grampus",
+"tla": "NAG"
+},
+"wdQ255296": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Vasas SC",
+"nome": "Vasas SC",
+"tla": "VAS"
+},
+"wdQ2593147": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Manchester United U18",
+"nome": "Manchester United U18",
+"tla": "MAN"
+},
+"wdQ2620016": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Abha",
+"nome": "Abha",
+"tla": "ABH"
+},
+"wdQ2636005": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al Shabab",
+"nome": "Al Shabab",
+"tla": "ALS"
+},
+"wdQ2655899": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Riyadh",
+"nome": "Al-Riyadh",
+"tla": "ALR"
+},
+"wdQ2674": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Palermo",
+"nome": "Palermo",
+"tla": "PAL"
+},
+"wdQ271574": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Oviedo",
+"nome": "Oviedo",
+"tla": "OVI"
+},
+"wdQ2783054": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "INAC Kobe Leonessa",
+"nome": "INAC Kobe Leonessa",
+"tla": "INA"
+},
+"wdQ283545": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al Sadd",
+"nome": "Al Sadd",
+"tla": "ALS"
+},
+"wdQ283760": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Arabi",
+"nome": "Al-Arabi",
+"tla": "ALA"
+},
+"wdQ283767": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al Wahda",
+"nome": "Al Wahda",
+"tla": "ALW"
+},
+"wdQ284452": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al Ahli",
+"nome": "Al Ahli",
+"tla": "ALA"
+},
+"wdQ286191": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Qadsiah",
+"nome": "Al-Qadsiah",
+"tla": "ALQ"
+},
+"wdQ286801": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sharjah FC",
+"nome": "Sharjah FC",
+"tla": "SHA"
+},
+"wdQ28693099": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Nankatsu SC",
+"nome": "Nankatsu SC",
+"tla": "NAN"
+},
+"wdQ28802449": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Gyeongju KHNP WFC",
+"nome": "Gyeongju KHNP WFC",
+"tla": "GYE"
+},
+"wdQ288031": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Negeri Sembilan",
+"nome": "Negeri Sembilan",
+"tla": "NEG"
+},
+"wdQ290893": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Santos de Guápiles",
+"nome": "Santos de Guápiles",
+"tla": "SAN"
+},
+"wdQ290940": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "São Caetano",
+"nome": "São Caetano",
+"tla": "SAO"
+},
+"wdQ29108": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Zenit Saint Petersburg",
+"nome": "Zenit Saint Petersburg",
+"tla": "ZEN"
+},
+"wdQ291471": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "AEL Limassol",
+"nome": "AEL Limassol",
+"tla": "AEL"
+},
+"wdQ2917880": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Salamanca UDS",
+"nome": "Salamanca UDS",
+"tla": "SAL"
+},
+"wdQ2946174": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Atlético Cearense",
+"nome": "Atlético Cearense",
+"tla": "ATL"
+},
+"wdQ2980003": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sportivo San Lorenzo",
+"nome": "Sportivo San Lorenzo",
+"tla": "SPO"
+},
+"wdQ298217": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Avellino",
+"nome": "Avellino",
+"tla": "AVE"
+},
+"wdQ30115942": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Toluca",
+"nome": "Toluca",
+"tla": "TOL"
+},
+"wdQ3029309": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "V-Varen Nagasaki",
+"nome": "V-Varen Nagasaki",
+"tla": "VVA"
+},
+"wdQ3071871": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "NTV Beleza",
+"nome": "NTV Beleza",
+"tla": "NTV"
+},
+"wdQ308683": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Chicago Fire",
+"nome": "Chicago Fire",
+"tla": "CHI"
+},
+"wdQ309480": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Ittihad",
+"nome": "Al-Ittihad",
+"tla": "ALI"
+},
+"wdQ3109914": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Goiatuba",
+"nome": "Goiatuba",
+"tla": "GOI"
+},
+"wdQ311268": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al Rayyan",
+"nome": "Al Rayyan",
+"tla": "ALR"
+},
+"wdQ31198354": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Vukovar 1991",
+"nome": "Vukovar 1991",
+"tla": "VUK"
+},
+"wdQ31660": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sepahan",
+"nome": "Sepahan",
+"tla": "SEP"
+},
+"wdQ3180821": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Verspah Oita",
+"nome": "Verspah Oita",
+"tla": "VER"
+},
+"wdQ318307": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Rosario Central",
+"nome": "Rosario Central",
+"tla": "ROS"
+},
+"wdQ32358": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tractor",
+"nome": "Tractor",
+"tla": "TRA"
+},
+"wdQ324589": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Lanús",
+"nome": "Lanús",
+"tla": "LAN"
+},
+"wdQ328313": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Houston Dynamo",
+"nome": "Houston Dynamo",
+"tla": "HOU"
+},
+"wdQ328655": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Śląsk Wrocław",
+"nome": "Śląsk Wrocław",
+"tla": "SLA"
+},
+"wdQ332524": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Junior",
+"nome": "Junior",
+"tla": "JUN"
+},
+"wdQ332527": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Independiente Medellín",
+"nome": "Independiente Medellín",
+"tla": "IND"
+},
+"wdQ332605": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Atlético Nacional",
+"nome": "Atlético Nacional",
+"tla": "ATL"
+},
+"wdQ335190": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Vardar",
+"nome": "Vardar",
+"tla": "VAR"
+},
+"wdQ337485": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "AFAD Djékanou",
+"nome": "AFAD Djékanou",
+"tla": "AFA"
+},
+"wdQ3775566": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Deportivo Maipú",
+"nome": "Deportivo Maipú",
+"tla": "DEP"
+},
+"wdQ383358": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Albirex Niigata",
+"nome": "Albirex Niigata",
+"tla": "ALB"
+},
+"wdQ3844288": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Manchester City",
+"nome": "Manchester City",
+"tla": "MAN"
+},
+"wdQ385074": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Oita Trinita",
+"nome": "Oita Trinita",
+"tla": "OIT"
+},
+"wdQ385496": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Omiya Ardija",
+"nome": "Omiya Ardija",
+"tla": "OMI"
+},
+"wdQ3916541": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Fukushima United",
+"nome": "Fukushima United",
+"tla": "FUK"
+},
+"wdQ39183": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Zlín",
+"nome": "FC Zlín",
+"tla": "FCZ"
+},
+"wdQ391984": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Millonarios",
+"nome": "Millonarios",
+"tla": "MIL"
+},
+"wdQ391987": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "América de Cali",
+"nome": "América de Cali",
+"tla": "AME"
+},
+"wdQ4122219": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Panathinaikos",
+"nome": "Panathinaikos",
+"tla": "PAN"
+},
+"wdQ4210742": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kamatamare Sanuki",
+"nome": "Kamatamare Sanuki",
+"tla": "KAM"
+},
+"wdQ424943": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Ahli",
+"nome": "Al-Ahli",
+"tla": "ALA"
+},
+"wdQ428211": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Gharafa",
+"nome": "Al-Gharafa",
+"tla": "ALG"
+},
+"wdQ429630": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al Jazira",
+"nome": "Al Jazira",
+"tla": "ALJ"
+},
+"wdQ429789": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al Kharaitiyat",
+"nome": "Al Kharaitiyat",
+"tla": "ALK"
+},
+"wdQ43375974": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Volos",
+"nome": "Volos",
+"tla": "VOL"
+},
+"wdQ44305": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Koper",
+"nome": "Koper",
+"tla": "KOP"
+},
+"wdQ44441": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Ahli",
+"nome": "Al-Ahli",
+"tla": "ALA"
+},
+"wdQ44897": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Espérance de Tunis",
+"nome": "Espérance de Tunis",
+"tla": "ESP"
+},
+"wdQ457163": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Columbus Crew",
+"nome": "Columbus Crew",
+"tla": "COL"
+},
+"wdQ4654456": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Chifure AS Elfen Saitama",
+"nome": "Chifure AS Elfen Saitama",
+"tla": "CHI"
+},
+"wdQ4712581": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Albirex Niigata Ladies",
+"nome": "Albirex Niigata Ladies",
+"tla": "ALB"
+},
+"wdQ482764": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Nassr",
+"nome": "Al-Nassr",
+"tla": "ALN"
+},
+"wdQ48938": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Dagenham & Redbridge",
+"nome": "Dagenham & Redbridge",
+"tla": "DAG"
+},
+"wdQ48945": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Northampton Town",
+"nome": "Northampton Town",
+"tla": "NOR"
+},
+"wdQ48946": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Oxford United",
+"nome": "Oxford United",
+"tla": "OXF"
+},
+"wdQ495299": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Galatasaray",
+"nome": "Galatasaray",
+"tla": "GAL"
+},
+"wdQ503321": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Guadalajara",
+"nome": "Guadalajara",
+"tla": "GUA"
+},
+"wdQ513237": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kocaelispor",
+"nome": "Kocaelispor",
+"tla": "KOC"
+},
+"wdQ520066": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al Wasl",
+"nome": "Al Wasl",
+"tla": "ALW"
+},
+"wdQ522899": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Barcelona",
+"nome": "Barcelona",
+"tla": "BAR"
+},
+"wdQ538793": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "IFK Värnamo",
+"nome": "IFK Värnamo",
+"tla": "IFK"
+},
+"wdQ5399130": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Primavera",
+"nome": "Primavera",
+"tla": "PRI"
+},
+"wdQ540384": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bayern Munich",
+"nome": "Bayern Munich",
+"tla": "BAY"
+},
+"wdQ54818167": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Manchester United",
+"nome": "Manchester United",
+"tla": "MAN"
+},
+"wdQ55632216": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Slavia Prague B",
+"nome": "Slavia Prague B",
+"tla": "SLA"
+},
+"wdQ560392": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Hanoi FC",
+"nome": "Hanoi FC",
+"tla": "HAN"
+},
+"wdQ5612030": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Grulla Morioka",
+"nome": "Grulla Morioka",
+"tla": "GRU"
+},
+"wdQ568276": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bonner SC",
+"nome": "Bonner SC",
+"tla": "BON"
+},
+"wdQ572957": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Alianza Lima",
+"nome": "Alianza Lima",
+"tla": "ALI"
+},
+"wdQ575370": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "San Jose Earthquakes",
+"nome": "San Jose Earthquakes",
+"tla": "SAN"
+},
+"wdQ576285": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Albacete",
+"nome": "Albacete",
+"tla": "ALB"
+},
+"wdQ581423": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Hradec Králové",
+"nome": "Hradec Králové",
+"tla": "HRA"
+},
+"wdQ58446904": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Afturelding",
+"nome": "Afturelding",
+"tla": "AFT"
+},
+"wdQ5857189": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Deusto",
+"nome": "Deusto",
+"tla": "DEU"
+},
+"wdQ588085": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Liverpool",
+"nome": "Liverpool",
+"tla": "LIV"
+},
+"wdQ59645": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Ryukyu",
+"nome": "FC Ryukyu",
+"tla": "FCR"
+},
+"wdQ602482": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Cienciano",
+"nome": "Cienciano",
+"tla": "CIE"
+},
+"wdQ602515": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sportivo Luqueño",
+"nome": "Sportivo Luqueño",
+"tla": "SPO"
+},
+"wdQ603060": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sport Boys",
+"nome": "Sport Boys",
+"tla": "SPO"
+},
+"wdQ603101": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Nacional",
+"nome": "Nacional",
+"tla": "NAC"
+},
+"wdQ60997259": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Criacao Shinjuku",
+"nome": "Criacao Shinjuku",
+"tla": "CRI"
+},
+"wdQ620499": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tokyo Verdy",
+"nome": "Tokyo Verdy",
+"tla": "TOK"
+},
+"wdQ621120": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Portimonense",
+"nome": "Portimonense",
+"tla": "POR"
+},
+"wdQ630279": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Sanfrecce Hiroshima",
+"nome": "Sanfrecce Hiroshima",
+"tla": "SAN"
+},
+"wdQ639723": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "BK Häcken",
+"nome": "BK Häcken",
+"tla": "BKH"
+},
+"wdQ646204": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "JEF United Chiba",
+"nome": "JEF United Chiba",
+"tla": "JEF"
+},
+"wdQ65070115": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "London City Lionesses",
+"nome": "London City Lionesses",
+"tla": "LON"
+},
+"wdQ6519167": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Leicester City",
+"nome": "Leicester City",
+"tla": "LEI"
+},
+"wdQ6601875": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Fenerbahçe",
+"nome": "Fenerbahçe",
+"tla": "FEN"
+},
+"wdQ663400": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Deportivo Cali",
+"nome": "Deportivo Cali",
+"tla": "DEP"
+},
+"wdQ66642491": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "St. Louis City SC",
+"nome": "St. Louis City SC",
+"tla": "STL"
+},
+"wdQ678582": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Switzerland U21s",
+"nome": "Switzerland U21s",
+"tla": "SWI"
+},
+"wdQ68171390": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Lusail",
+"nome": "Lusail",
+"tla": "LUS"
+},
+"wdQ692856": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Shonan Bellmare",
+"nome": "Shonan Bellmare",
+"tla": "SHO"
+},
+"wdQ6965231": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Nara Club",
+"nome": "Nara Club",
+"tla": "NAR"
+},
+"wdQ7069287": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Diriyah",
+"nome": "Al-Diriyah",
+"tla": "ALD"
+},
+"wdQ727918": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Motor Lublin",
+"nome": "Motor Lublin",
+"tla": "MOT"
+},
+"wdQ72844": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Ettifaq",
+"nome": "Al-Ettifaq",
+"tla": "ALE"
+},
+"wdQ731550": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Dravograd",
+"nome": "Dravograd",
+"tla": "DRA"
+},
+"wdQ732002": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Royal Antwerp",
+"nome": "Royal Antwerp",
+"tla": "ROY"
+},
+"wdQ732929": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Newcastle Jets",
+"nome": "Newcastle Jets",
+"tla": "NEW"
+},
+"wdQ736937": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Pachuca",
+"nome": "Pachuca",
+"tla": "PAC"
+},
+"wdQ737727": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Nitra",
+"nome": "Nitra",
+"tla": "NIT"
+},
+"wdQ737753": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Universidad de Chile",
+"nome": "Universidad de Chile",
+"tla": "UNI"
+},
+"wdQ738423": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Gamba Osaka",
+"nome": "Gamba Osaka",
+"tla": "GAM"
+},
+"wdQ7387169": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "SC Sagamihara",
+"nome": "SC Sagamihara",
+"tla": "SCS"
+},
+"wdQ73965": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al Hilal",
+"nome": "Al Hilal",
+"tla": "ALH"
+},
+"wdQ740568": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kaisar",
+"nome": "Kaisar",
+"tla": "KAI"
+},
+"wdQ748725": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Melbourne City",
+"nome": "Melbourne City",
+"tla": "MEL"
+},
+"wdQ757320": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Asteras Tripolis",
+"nome": "Asteras Tripolis",
+"tla": "AST"
+},
+"wdQ757470": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Atlético Tucumán",
+"nome": "Atlético Tucumán",
+"tla": "ATL"
+},
+"wdQ757754": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Atromitos",
+"nome": "Atromitos",
+"tla": "ATR"
+},
+"wdQ760736": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Laval",
+"nome": "Laval",
+"tla": "LAV"
+},
+"wdQ767073": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Semen Padang",
+"nome": "Semen Padang",
+"tla": "SEM"
+},
+"wdQ768253": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Monterrey",
+"nome": "Monterrey",
+"tla": "MON"
+},
+"wdQ769512": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bosnia and Herzegovina U21",
+"nome": "Bosnia and Herzegovina U21",
+"tla": "BOS"
+},
+"wdQ770740": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Eibar",
+"nome": "Eibar",
+"tla": "EIB"
+},
+"wdQ778887": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Gifu",
+"nome": "FC Gifu",
+"tla": "FCG"
+},
+"wdQ780539": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Atlético Madrid B",
+"nome": "Atlético Madrid B",
+"tla": "ATL"
+},
+"wdQ7811989": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tochigi City FC",
+"nome": "Tochigi City FC",
+"tla": "TOC"
+},
+"wdQ791164": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Avispa Fukuoka",
+"nome": "Avispa Fukuoka",
+"tla": "AVI"
+},
+"wdQ791554": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bayern Munich U17",
+"nome": "Bayern Munich U17",
+"tla": "BAY"
+},
+"wdQ797521": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Fajr Sepasi",
+"nome": "Fajr Sepasi",
+"tla": "FAJ"
+},
+"wdQ7985296": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "West Ham United",
+"nome": "West Ham United",
+"tla": "WES"
+},
+"wdQ806495": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bangkok United",
+"nome": "Bangkok United",
+"tla": "BAN"
+},
+"wdQ80886": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Tigre",
+"nome": "Tigre",
+"tla": "TIG"
+},
+"wdQ812719": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Sailiya",
+"nome": "Al-Sailiya",
+"tla": "ALS"
+},
+"wdQ812723": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Nasr",
+"nome": "Al-Nasr",
+"tla": "ALN"
+},
+"wdQ812760": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Al-Shamal",
+"nome": "Al-Shamal",
+"tla": "ALS"
+},
+"wdQ815890": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Wellington Phoenix",
+"nome": "Wellington Phoenix",
+"tla": "WEL"
+},
+"wdQ818624": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Trelleborgs FF",
+"nome": "Trelleborgs FF",
+"tla": "TRE"
+},
+"wdQ823384": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Shimizu S-Pulse",
+"nome": "Shimizu S-Pulse",
+"tla": "SHI"
+},
+"wdQ824450": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Levadiakos",
+"nome": "Levadiakos",
+"tla": "LEV"
+},
+"wdQ824850": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Gaziantep",
+"nome": "Gaziantep",
+"tla": "GAZ"
+},
+"wdQ833050": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "HNK Šibenik",
+"nome": "HNK Šibenik",
+"tla": "HNK"
+},
+"wdQ836991": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Pogoń Szczecin",
+"nome": "Pogoń Szczecin",
+"tla": "POG"
+},
+"wdQ8408": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Modena",
+"nome": "Modena",
+"tla": "MOD"
+},
+"wdQ844271": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Vissel Kobe",
+"nome": "Vissel Kobe",
+"tla": "VIS"
+},
+"wdQ844931": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kashiwa Reysol",
+"nome": "Kashiwa Reysol",
+"tla": "KAS"
+},
+"wdQ8455": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Pro Vercelli",
+"nome": "Pro Vercelli",
+"tla": "PRO"
+},
+"wdQ847587": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Salernitana",
+"nome": "Salernitana",
+"tla": "SAL"
+},
+"wdQ849221": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bohemians 1905",
+"nome": "Bohemians 1905",
+"tla": "BOH"
+},
+"wdQ854932": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Yokohama F·Marinos",
+"nome": "Yokohama F·Marinos",
+"tla": "YOK"
+},
+"wdQ855401": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Júbilo Iwata",
+"nome": "Júbilo Iwata",
+"tla": "JUB"
+},
+"wdQ855809": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Cerezo Osaka",
+"nome": "Cerezo Osaka",
+"tla": "CER"
+},
+"wdQ856119": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Leganés",
+"nome": "Leganés",
+"tla": "LEG"
+},
+"wdQ856619": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "FC Tokyo",
+"nome": "FC Tokyo",
+"tla": "FCT"
+},
+"wdQ857938": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Başakşehir",
+"nome": "Başakşehir",
+"tla": "BAS"
+},
+"wdQ862851": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Foolad",
+"nome": "Foolad",
+"tla": "FOO"
+},
+"wdQ8639": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Hellas Verona",
+"nome": "Hellas Verona",
+"tla": "HEL"
+},
+"wdQ868579": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Gold Coast United FC",
+"nome": "Gold Coast United FC",
+"tla": "GOL"
+},
+"wdQ868582": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Saprissa",
+"nome": "Saprissa",
+"tla": "SAP"
+},
+"wdQ874016": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Kawasaki Frontale",
+"nome": "Kawasaki Frontale",
+"tla": "KAW"
+},
+"wdQ876568": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "MVV",
+"nome": "MVV",
+"tla": "MVV"
+},
+"wdQ8835": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Mallorca",
+"nome": "Mallorca",
+"tla": "MAL"
+},
+"wdQ9213729": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Hwacheon KSPO WFC",
+"nome": "Hwacheon KSPO WFC",
+"tla": "HWA"
+},
+"wdQ959086": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Lokomotiva",
+"nome": "Lokomotiva",
+"tla": "LOK"
+},
+"wdQ96694506": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "HB Køge",
+"nome": "HB Køge",
+"tla": "HBK"
+},
+"wdQ994701": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Bayern Munich II",
+"nome": "Bayern Munich II",
+"tla": "BAY"
+},
+"wdQ995069": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Novi Pazar",
+"nome": "Novi Pazar",
+"tla": "NOV"
+},
+"wdRinkebyUnited": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Rinkeby United",
+"nome": "Rinkeby United",
+"tla": "RIN"
+},
+"wdSVTiefenbach": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "SV Tiefenbach",
+"nome": "SV Tiefenbach",
+"tla": "SVT"
+},
+"wdSanCataldo": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "San Cataldo",
+"nome": "San Cataldo",
+"tla": "SAN"
+},
+"wdTrebujena": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "Trebujena",
+"nome": "Trebujena",
+"tla": "TRE"
+},
+"wdvacant": {
+"cores": [
+"#8a8f9c"
+],
+"liga": null,
+"n": "vacant",
+"nome": "vacant",
+"tla": "VAC"
+}
+}
