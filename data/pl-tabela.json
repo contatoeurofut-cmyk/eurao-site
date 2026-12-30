@@ -28,20 +28,20 @@
    "escudo": "https://crests.football-data.org/397.png"
   },
   {
-   "cod": "LEE",
+   "cod": "LIV",
    "pos": 4,
+   "pts": 33,
+   "j": 18,
+   "sg": 10,
+   "escudo": "https://crests.football-data.org/64.png"
+  },
+  {
+   "cod": "LEE",
+   "pos": 5,
    "pts": 30,
    "j": 18,
    "sg": 13,
    "escudo": "https://crests.football-data.org/341.png"
-  },
-  {
-   "cod": "LIV",
-   "pos": 5,
-   "pts": 30,
-   "j": 17,
-   "sg": 7,
-   "escudo": "https://crests.football-data.org/64.png"
   },
   {
    "cod": "BRE",
@@ -52,20 +52,20 @@
    "escudo": "https://crests.football-data.org/402.png"
   },
   {
-   "cod": "AVL",
+   "cod": "CHE",
    "pos": 7,
-   "pts": 28,
-   "j": 17,
-   "sg": 8,
-   "escudo": "https://crests.football-data.org/58.png"
+   "pts": 29,
+   "j": 18,
+   "sg": 7,
+   "escudo": "https://crests.football-data.org/61.png"
   },
   {
-   "cod": "CHE",
+   "cod": "AVL",
    "pos": 8,
-   "pts": 26,
-   "j": 17,
-   "sg": 3,
-   "escudo": "https://crests.football-data.org/61.png"
+   "pts": 28,
+   "j": 18,
+   "sg": 5,
+   "escudo": "https://crests.football-data.org/58.png"
   },
   {
    "cod": "NEW",
@@ -148,20 +148,20 @@
    "escudo": "https://crests.football-data.org/63.png"
   },
   {
-   "cod": "IPS",
-   "pos": 19,
-   "pts": 13,
-   "j": 17,
-   "sg": -17,
-   "escudo": "https://crests.football-data.org/349.png"
-  },
-  {
    "cod": "CRY",
-   "pos": 20,
+   "pos": 19,
    "pts": 13,
    "j": 18,
    "sg": -18,
    "escudo": "https://crests.football-data.org/354.png"
+  },
+  {
+   "cod": "IPS",
+   "pos": 20,
+   "pts": 13,
+   "j": 18,
+   "sg": -21,
+   "escudo": "https://crests.football-data.org/349.png"
   }
  ],
  "historico": [
@@ -596,11 +596,11 @@
     "ARS": 1,
     "MCI": 2,
     "BHA": 3,
-    "LEE": 4,
-    "LIV": 5,
+    "LIV": 4,
+    "LEE": 5,
     "BRE": 6,
-    "AVL": 7,
-    "CHE": 8,
+    "CHE": 7,
+    "AVL": 8,
     "NEW": 9,
     "BOU": 10,
     "HUL": 11,
@@ -611,11 +611,11 @@
     "SUN": 16,
     "COV": 17,
     "FUL": 18,
-    "IPS": 19,
-    "CRY": 20
+    "CRY": 19,
+    "IPS": 20
    }
   }
  ],
- "atualizado": "2026-12-30T21:49:59Z",
- "verificado": "2026-12-30T21:49:59Z"
+ "atualizado": "2026-12-30T22:48:20Z",
+ "verificado": "2026-12-30T22:48:20Z"
 }
