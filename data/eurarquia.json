@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T05:00:56Z",
+ "atualizado": "2026-12-30T03:52:30Z",
  "temporada": "2026/27",
  "fonte": "football-data.org",
  "extrasAtualizado": null,
@@ -73,6 +73,23 @@
    "pos": 4
   },
   {
+   "id": 67299,
+   "nome": "Pavlidis",
+   "clube": "SL Benfica",
+   "escudo": "https://crests.football-data.org/1903.png",
+   "liga": "Liga Portugal",
+   "ligaOrdem": 5,
+   "pais": "Greece",
+   "bandeira": "gr",
+   "gols": 19,
+   "assist": 5,
+   "ga": 24,
+   "jogos": 16,
+   "gaCL": 0,
+   "rosto": false,
+   "pos": 5
+  },
+  {
    "id": 38101,
    "nome": "Haaland",
    "clube": "Man City",
@@ -84,25 +101,8 @@
    "gols": 22,
    "assist": 1,
    "ga": 23,
-   "jogos": 23,
+   "jogos": 24,
    "gaCL": 6,
-   "rosto": false,
-   "pos": 5
-  },
-  {
-   "id": 67299,
-   "nome": "Pavlidis",
-   "clube": "SL Benfica",
-   "escudo": "https://crests.football-data.org/1903.png",
-   "liga": "Liga Portugal",
-   "ligaOrdem": 5,
-   "pais": "Greece",
-   "bandeira": "gr",
-   "gols": 18,
-   "assist": 5,
-   "ga": 23,
-   "jogos": 15,
-   "gaCL": 0,
    "rosto": false,
    "pos": 6
   },
@@ -186,7 +186,7 @@
    "gols": 15,
    "assist": 2,
    "ga": 17,
-   "jogos": 21,
+   "jogos": 22,
    "gaCL": 6,
    "rosto": false,
    "pos": 11
@@ -311,6 +311,23 @@
    "pos": 18
   },
   {
+   "id": 182123,
+   "nome": "Prestianni",
+   "clube": "SL Benfica",
+   "escudo": "https://crests.football-data.org/1903.png",
+   "liga": "Liga Portugal",
+   "ligaOrdem": 5,
+   "pais": "Argentina",
+   "bandeira": "ar",
+   "gols": 9,
+   "assist": 5,
+   "ga": 14,
+   "jogos": 16,
+   "gaCL": 0,
+   "rosto": false,
+   "pos": 19
+  },
+  {
    "id": 304,
    "nome": "Füllkrug",
    "clube": "Bremen",
@@ -323,23 +340,6 @@
    "assist": 1,
    "ga": 12,
    "jogos": 14,
-   "gaCL": 0,
-   "rosto": false,
-   "pos": 19
-  },
-  {
-   "id": 182123,
-   "nome": "Prestianni",
-   "clube": "SL Benfica",
-   "escudo": "https://crests.football-data.org/1903.png",
-   "liga": "Liga Portugal",
-   "ligaOrdem": 5,
-   "pais": "Argentina",
-   "bandeira": "ar",
-   "gols": 8,
-   "assist": 4,
-   "ga": 12,
-   "jogos": 15,
    "gaCL": 0,
    "rosto": false,
    "pos": 20
@@ -424,7 +424,7 @@
    "gols": 7,
    "assist": 2,
    "ga": 9,
-   "jogos": 17,
+   "jogos": 18,
    "gaCL": 0,
    "rosto": false,
    "pos": 25
@@ -525,32 +525,32 @@
    "jogos": 21,
    "ga": 17
   },
-  "169295": {
+  "150519": {
    "pos": 12,
+   "gols": 9,
+   "assist": 8,
+   "jogos": 22,
+   "ga": 17
+  },
+  "169295": {
+   "pos": 13,
    "gols": 8,
    "assist": 8,
    "jogos": 20,
    "ga": 16
   },
   "1826": {
-   "pos": 13,
+   "pos": 14,
    "gols": 14,
    "assist": 2,
    "jogos": 14,
    "ga": 16
   },
   "43285": {
-   "pos": 14,
+   "pos": 15,
    "gols": 13,
    "assist": 2,
    "jogos": 22,
-   "ga": 15
-  },
-  "150519": {
-   "pos": 15,
-   "gols": 9,
-   "assist": 6,
-   "jogos": 21,
    "ga": 15
   },
   "252836": {
@@ -631,5 +631,5 @@
    "ga": 7
   }
  },
- "ontemData": "2026-12-28"
+ "ontemData": "2026-12-29"
 }
