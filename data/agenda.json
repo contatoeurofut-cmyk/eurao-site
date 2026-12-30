@@ -54,7 +54,7 @@
    "golsMandante": 1,
    "golsVisitante": 1,
    "status": "confirmado",
-   "video": "",
+   "video": "https://youtu.be/BjFYri3zpio",
    "linha": 4
   },
   {
@@ -72,7 +72,7 @@
    "situacao": "TIMED",
    "golsMandante": null,
    "golsVisitante": null,
-   "status": "planejado",
+   "status": "confirmado",
    "video": "",
    "linha": 5
   },
@@ -150,5 +150,5 @@
   "inter juventus mdbsxdb 16285159": 558453,
   "tottenham hotspur manchester city ri 16363765": 560731
  },
- "atualizado": "2026-12-29T21:59:19Z"
+ "atualizado": "2026-12-30T01:00:39Z"
 }
