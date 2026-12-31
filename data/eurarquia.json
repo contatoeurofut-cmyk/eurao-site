@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T03:52:30Z",
+ "atualizado": "2026-12-31T03:52:03Z",
  "temporada": "2026/27",
  "fonte": "football-data.org",
  "extrasAtualizado": null,
@@ -390,7 +390,7 @@
    "gols": 6,
    "assist": 5,
    "ga": 11,
-   "jogos": 17,
+   "jogos": 18,
    "gaCL": 0,
    "rosto": false,
    "pos": 23
@@ -476,18 +476,18 @@
    "jogos": 21,
    "ga": 24
   },
-  "38101": {
+  "67299": {
    "pos": 5,
+   "gols": 19,
+   "assist": 5,
+   "jogos": 16,
+   "ga": 24
+  },
+  "38101": {
+   "pos": 6,
    "gols": 22,
    "assist": 1,
-   "jogos": 23,
-   "ga": 23
-  },
-  "67299": {
-   "pos": 6,
-   "gols": 18,
-   "assist": 5,
-   "jogos": 15,
+   "jogos": 24,
    "ga": 23
   },
   "3370": {
@@ -522,7 +522,7 @@
    "pos": 11,
    "gols": 15,
    "assist": 2,
-   "jogos": 21,
+   "jogos": 22,
    "ga": 17
   },
   "150519": {
@@ -574,18 +574,18 @@
    "jogos": 14,
    "ga": 14
   },
-  "304": {
+  "182123": {
    "pos": 19,
+   "gols": 9,
+   "assist": 5,
+   "jogos": 16,
+   "ga": 14
+  },
+  "304": {
+   "pos": 20,
    "gols": 11,
    "assist": 1,
    "jogos": 14,
-   "ga": 12
-  },
-  "182123": {
-   "pos": 20,
-   "gols": 8,
-   "assist": 4,
-   "jogos": 15,
    "ga": 12
   },
   "246761": {
@@ -620,7 +620,7 @@
    "pos": 25,
    "gols": 7,
    "assist": 2,
-   "jogos": 17,
+   "jogos": 18,
    "ga": 9
   },
   "217937": {
@@ -631,5 +631,5 @@
    "ga": 7
   }
  },
- "ontemData": "2026-12-29"
+ "ontemData": "2026-12-30"
 }
