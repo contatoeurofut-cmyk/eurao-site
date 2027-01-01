@@ -28,20 +28,20 @@
    "escudo": "https://crests.football-data.org/397.png"
   },
   {
-   "cod": "LIV",
+   "cod": "LEE",
    "pos": 4,
+   "pts": 33,
+   "j": 19,
+   "sg": 15,
+   "escudo": "https://crests.football-data.org/341.png"
+  },
+  {
+   "cod": "LIV",
+   "pos": 5,
    "pts": 33,
    "j": 18,
    "sg": 10,
    "escudo": "https://crests.football-data.org/64.png"
-  },
-  {
-   "cod": "LEE",
-   "pos": 5,
-   "pts": 30,
-   "j": 18,
-   "sg": 13,
-   "escudo": "https://crests.football-data.org/341.png"
   },
   {
    "cod": "BRE",
@@ -111,8 +111,8 @@
    "cod": "EVE",
    "pos": 14,
    "pts": 19,
-   "j": 18,
-   "sg": -7,
+   "j": 19,
+   "sg": -9,
    "escudo": "https://crests.football-data.org/62.png"
   },
   {
@@ -616,6 +616,6 @@
    }
   }
  ],
- "atualizado": "2027-01-01T16:53:52Z",
- "verificado": "2027-01-01T21:44:23Z"
+ "atualizado": "2027-01-01T22:44:17Z",
+ "verificado": "2027-01-01T22:44:17Z"
 }
