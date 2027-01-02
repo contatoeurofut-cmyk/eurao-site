@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T03:54:32Z",
+ "atualizado": "2027-01-02T03:45:30Z",
  "temporada": "2026/27",
  "fonte": "football-data.org",
  "extrasAtualizado": null,
@@ -424,7 +424,7 @@
    "gols": 7,
    "assist": 2,
    "ga": 9,
-   "jogos": 18,
+   "jogos": 19,
    "gaCL": 0,
    "rosto": false,
    "pos": 25
@@ -631,5 +631,5 @@
    "ga": 7
   }
  },
- "ontemData": "2026-12-31"
+ "ontemData": "2027-01-01"
 }
